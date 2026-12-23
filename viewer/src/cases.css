@@ -1,0 +1,834 @@
+main {
+  min-width: 0;
+}
+.caseFrame {
+  display: grid;
+  grid-template-columns: 243px minmax(0, 1fr);
+  gap: 38px;
+  margin: 22px 0 35px;
+}
+.rail {
+  min-width: 0;
+  border-right: 1px solid #c3c7b8;
+  padding: 19px 22px 0 0;
+  position: sticky;
+  top: 0;
+  align-self: start;
+}
+.rail h2 {
+  font: 600 23px var(--serif);
+  letter-spacing: -0.6px;
+  margin-bottom: 22px;
+}
+.rail select,
+.rail input {
+  display: block;
+  width: 100%;
+  min-height: 42px;
+  margin-bottom: 9px;
+  font-size: 14px;
+  letter-spacing: -0.2px;
+}
+.rail .smallSelect {
+  display: none;
+}
+.railList {
+  overflow-y: auto;
+  max-height: min(61vh, 665px);
+  padding: 2px;
+  scrollbar-width: thin;
+  scrollbar-color: #afbdad transparent;
+}
+.railList a {
+  display: block;
+  text-decoration: none;
+  line-height: 1.4;
+  padding: 13px 14px;
+  margin: 0 0 3px;
+  position: relative;
+  border-left: 3px solid transparent;
+}
+.railList a:hover {
+  background: #ecefe4;
+}
+.railList a:focus-visible {
+  outline-offset: -3px;
+}
+.railList a[aria-current] {
+  background: var(--green);
+  color: var(--paper);
+  border-color: var(--green);
+}
+.railList a[aria-current] .eyeline {
+  color: #ebf1de;
+}
+.railList strong {
+  display: block;
+  font-size: 14px;
+  margin-top: 4px;
+}
+.eyeline,
+.claimLabel {
+  font: 500 11.5px/1.45 var(--mono);
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: #4b6257;
+}
+.pointer {
+  position: absolute;
+  right: 12px;
+  top: calc(50% - 15px);
+  font-size: 22px;
+}
+.railEnd {
+  margin-top: 15px;
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.railEnd b {
+  color: var(--ink);
+}
+.railEnd p {
+  margin-top: 5px;
+}
+.caseBody {
+  min-width: 0;
+  padding-bottom: 14px;
+}
+.caseBody :is(h1, h2, h3, p, b, code, dd, dt) {
+  overflow-wrap: anywhere;
+}
+.caseHead,
+.arrows,
+.caseName,
+.miniHeading,
+.steps,
+.vTop,
+.vFooter,
+.claimHead,
+.stepFoot,
+.recordBar,
+.routeLine,
+.workflowRow h3,
+.claimTools {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 13px;
+}
+.arrows {
+  gap: 2px;
+  flex-shrink: 0;
+  font: 12px var(--mono);
+  color: var(--muted);
+}
+.arrows a {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  color: var(--green);
+}
+.arrows a:hover,
+.topics button:hover {
+  background: var(--sage);
+}
+.caseName {
+  margin: 8px 0 23px;
+  flex-wrap: wrap;
+}
+.caseName h1 {
+  font-size: clamp(36px, 3.75vw, 60px);
+  letter-spacing: -0.047em;
+  margin-bottom: 9px;
+}
+.caseName p {
+  color: var(--muted);
+  font-size: 15px;
+}
+.switcher,
+.topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  background: #e6eadf;
+  padding: 4px;
+  border-radius: 4px;
+  max-width: 100%;
+}
+.switcher a,
+.topics button {
+  font-size: 13px;
+  font-weight: 600;
+  min-height: 36px;
+  padding: 9px 12px;
+  color: #395448;
+  text-decoration: none;
+  flex: 1 1 auto;
+  text-align: center;
+  white-space: nowrap;
+  border-radius: 2px;
+}
+.switcher a:hover {
+  color: var(--rust);
+}
+.switcher [aria-current],
+.topics [aria-pressed="true"] {
+  background: #fffef9;
+  box-shadow: 0 1px 4px #142f2a1f;
+  color: var(--green);
+}
+.steps {
+  border-block: 1px solid var(--line);
+  margin-bottom: 22px;
+  gap: 0;
+}
+.steps a {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 65px;
+  font-size: 14px;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.steps a:not(:last-child):after {
+  content: "";
+  height: 1px;
+  background: #b2beae;
+  flex: 1;
+  min-width: 8px;
+  margin-right: 10px;
+}
+.steps a span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e4e9db;
+  width: 28px;
+  height: 26px;
+  font: 13px var(--mono);
+  border-radius: 3px;
+}
+.steps a[aria-current] {
+  font-weight: 700;
+  color: var(--green);
+}
+.steps a[aria-current] span {
+  background: var(--green);
+  color: var(--paper);
+}
+.steps a:last-child {
+  flex-grow: 0;
+}
+.paper {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  border: 1px solid #a4b399;
+  background: #fffdf7;
+}
+.paper.full {
+  display: block;
+}
+.sourcePaper,
+.listingPaper {
+  padding: 22px 25px;
+  min-width: 0;
+}
+.sourcePaper {
+  background: #ebefe4;
+  border-right: 1px solid #b5c2b1;
+}
+.paper.full .sourcePaper {
+  border: 0;
+}
+.miniHeading {
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+  line-height: 1.25;
+  font-size: 15px;
+}
+.fields {
+  margin: 0;
+  font: 13px/1.55 var(--mono);
+  color: var(--ink);
+}
+.fields div {
+  display: grid;
+  grid-template-columns: 42% 1fr;
+  gap: 12px;
+  padding: 3px 0;
+}
+.fields dd,
+.fields dt {
+  margin: 0;
+}
+.fields dt {
+  color: var(--muted);
+}
+.listingText {
+  font: 19px/1.55 var(--sans);
+  letter-spacing: -0.3px;
+}
+.listingPaper li {
+  margin: 8px 0;
+}
+.listingPaper h3,
+.supplierNotes h3 {
+  font: 600 23px var(--serif);
+  margin: 18px 0 10px;
+}
+.paper.full .fields div {
+  border-bottom: 1px solid var(--line);
+  padding: 9px 0;
+  font-size: 15px;
+  grid-template-columns: min(240px, 38%) minmax(0, 1fr);
+}
+.paper.full .supplierNotes p {
+  margin-top: 12px;
+}
+mark {
+  background: #ffe7a7;
+  color: #392506;
+  border-bottom: 2px solid #b47516;
+  padding: 1px 2px;
+}
+.quoted {
+  font-size: 15px;
+  margin-top: 12px;
+}
+.quoted b {
+  margin-right: 6px;
+}
+.textBtn,
+.stepFoot > a:not(.cta) {
+  display: inline-flex;
+  align-items: center;
+  color: var(--green);
+  font-size: 14px;
+  font-weight: 600;
+  min-height: 40px;
+  margin-top: 10px;
+  gap: 8px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.textBtn:hover {
+  color: var(--rust);
+}
+.sourcePaper .textBtn,
+.listingPaper .textBtn {
+  margin-bottom: -8px;
+}
+.verification {
+  margin-top: 28px;
+}
+.claimHead h2,
+.routePaper h2 {
+  font: 600 clamp(24px, 2vw, 33px)/1.1 var(--serif);
+  letter-spacing: -0.7px;
+}
+.claimHead {
+  flex-wrap: wrap;
+}
+.ruleLine {
+  color: #475e54;
+  margin: 9px 0 16px;
+  font-size: 15px;
+}
+.ruleLine b {
+  color: var(--ink);
+}
+.verdicts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+.verdicts.m3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.verdicts.m1 {
+  grid-template-columns: 1fr;
+}
+.verdict {
+  border: 1px solid #b7c2b0;
+  background: #fffdf7;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.vTop,
+.vFooter {
+  padding: 14px 18px;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.vTop {
+  border-bottom: 1px solid var(--line);
+}
+.vTop h3 {
+  font-size: 16px;
+  letter-spacing: -0.4px;
+  line-height: 1.25;
+}
+.outcome {
+  font-size: 13px;
+  padding: 4px 8px;
+  letter-spacing: -0.15px;
+}
+.good {
+  color: #12503d;
+}
+.bad,
+.rust {
+  color: #913714;
+}
+.outcome.good {
+  background: #deeddf;
+}
+.outcome.bad {
+  background: #f9e4d5;
+}
+.decisionContent {
+  flex: 1;
+  padding: 17px 18px;
+}
+.decisionContent .eyeline {
+  display: block;
+  margin-bottom: 6px;
+}
+.claimLabel {
+  display: block;
+  margin: 4px 0 14px;
+  text-transform: none;
+  font-size: 12px;
+  letter-spacing: -0.1px;
+  overflow-wrap: anywhere;
+}
+.claimText {
+  font-size: 17px;
+  line-height: 1.45;
+  font-weight: 600;
+}
+.proof,
+.matchNote {
+  font-size: 15px;
+  line-height: 1.5;
+}
+.matchNote,
+.claimCount {
+  margin-top: 12px;
+}
+.claimCount {
+  font-size: 13px;
+}
+.vFooter {
+  border-top: 1px solid var(--line);
+  font: 12px/1.5 var(--mono);
+}
+.vFooter button {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font: 600 14px var(--sans);
+  color: var(--green);
+}
+.chosenVerdict .vTop {
+  box-shadow: inset 0 3px var(--green);
+}
+.evidenceGroup {
+  margin-top: 24px;
+}
+.fullEvidence,
+.repetitions details {
+  border-top: 1px solid #b3c0ad;
+  scroll-margin-top: 20px;
+}
+.fullEvidence summary,
+.repetitions summary {
+  padding: 18px 2px;
+  font-weight: 600;
+  font-size: 16px;
+}
+.fullEvidence summary span {
+  float: right;
+  font-size: 14px;
+  color: var(--muted);
+}
+.fullEvidence[open] {
+  padding-bottom: 17px;
+}
+.recordBar,
+.trace {
+  padding: 12px 16px;
+  border-left: 3px solid var(--green);
+  background: #e9eddf;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+.trace {
+  border-top: 1px solid var(--line);
+  line-height: 1.7;
+}
+.claimTools {
+  margin: 15px 0;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: flex-start;
+}
+.claimTools input,
+.claimTools select {
+  display: block;
+  width: 100%;
+  margin-top: 5px;
+}
+.claimTools span {
+  font: 13px var(--mono);
+  padding: 0 0 12px 6px;
+}
+.claimItem {
+  display: grid;
+  grid-template-columns: 170px minmax(0, 1fr) minmax(130px, 20%);
+  gap: 12px;
+  border-top: 1px solid var(--line);
+  padding: 15px 0;
+}
+.claimItem span {
+  font-size: 14px;
+  font-weight: 600;
+}
+.claimItem code {
+  font-size: 13px;
+  text-align: right;
+}
+.claimItem p {
+  color: var(--muted);
+  font-size: 15px;
+  margin: 3px 0;
+}
+.empty {
+  padding: 20px 0;
+  color: var(--muted);
+}
+.repetitions h3 {
+  margin: 24px 0 12px;
+  font: 600 24px var(--serif);
+}
+pre {
+  padding: 19px;
+  background: #eff0e7;
+  font: 13px/1.65 var(--mono);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.routeLine,
+.workflowRow {
+  padding: 18px 0;
+  border-block-start: 1px solid var(--line);
+  flex-wrap: wrap;
+}
+.workflowRow h3 {
+  font: 600 24px var(--serif);
+}
+.workflowRow h3 a {
+  font: 600 15px var(--sans);
+  color: var(--green);
+}
+.workflowRow p,
+.workflowRow li {
+  margin: 9px 0;
+}
+.stepFoot {
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+  margin-top: 18px;
+}
+.stepFoot .cta {
+  gap: 12px;
+  margin: 0;
+  text-decoration: none;
+}
+.stepFoot > a:not(.cta) {
+  margin: 0;
+}
+@media (max-width: 1240px) {
+  .caseFrame {
+    grid-template-columns: 216px minmax(0, 1fr);
+    gap: 26px;
+  }
+  .sourcePaper,
+  .listingPaper {
+    padding: 18px;
+  }
+  .verdicts {
+    gap: 12px;
+  }
+  .vTop,
+  .vFooter,
+  .decisionContent {
+    padding: 14px;
+  }
+  .paper {
+    grid-template-columns: minmax(0, 43%) minmax(0, 57%);
+  }
+  .caseName h1 {
+    font-size: 38px;
+  }
+  .listingText {
+    font-size: 17px;
+  }
+  .fields {
+    font-size: 12px;
+  }
+  .verdicts.m3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .m3 .verdict:last-child {
+    grid-column: 1/-1;
+  }
+}
+@media (max-width: 1000px) {
+  .caseFrame {
+    display: block;
+    margin-top: 20px;
+  }
+  .rail {
+    border: 0;
+    padding: 0;
+    position: static;
+    margin: 0 0 11px;
+  }
+  .railList,
+  .rail .skip,
+  .rail h2,
+  .rail input,
+  .railEnd {
+    display: none;
+  }
+  .rail .smallSelect {
+    display: block;
+  }
+  .selectors {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+  }
+  .rail select {
+    margin-bottom: 0;
+    width: 100%;
+  }
+  .steps a {
+    font-size: 13px;
+  }
+  .caseBody {
+    padding: 0;
+  }
+  .caseName {
+    gap: 15px;
+    margin: 5px 0 18px;
+  }
+  .caseName h1 {
+    font-size: 35px;
+  }
+  .arrows a {
+    height: 42px;
+    width: 34px;
+  }
+  .claimItem {
+    grid-template-columns: 120px 1fr;
+  }
+}
+@media (max-width: 720px) {
+  .paper,
+  .verdicts,
+  .verdicts.m3 {
+    display: flex;
+    flex-direction: column;
+  }
+  .sourcePaper {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .switcher {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+  }
+  .switcher a,
+  .topics button {
+    font-size: 14px;
+    min-height: 42px;
+    padding: 10px 8px;
+    display: grid;
+    place-items: center;
+  }
+  .steps {
+    margin-bottom: 17px;
+    justify-content: space-between;
+    gap: 4px;
+  }
+  .steps a {
+    min-height: 48px;
+    font-size: 12px;
+    gap: 1px;
+    flex: none;
+  }
+  .steps a span,
+  .steps a:not(:last-child):after {
+    display: none;
+  }
+  .steps a[aria-current] {
+    box-shadow: inset 0 -3px var(--green);
+  }
+  .fields div {
+    grid-template-columns: 35% minmax(0, 1fr);
+  }
+  .fields,
+  .paper.full .fields div {
+    font-size: 13px;
+  }
+  .listingText {
+    font-size: 17px;
+  }
+  .miniHeading {
+    font-size: 15px;
+    margin-bottom: 12px;
+  }
+  .claimTools label {
+    width: 100%;
+  }
+  .claimItem {
+    display: block;
+  }
+  .claimItem span {
+    display: block;
+    margin-bottom: 5px;
+  }
+  .claimItem code {
+    display: block;
+    text-align: left;
+  }
+  .claimHead h2 {
+    font-size: 25px;
+  }
+  .claimHead {
+    gap: 10px;
+  }
+  .verification {
+    margin-top: 23px;
+  }
+  .ruleLine {
+    font-size: 14px;
+  }
+  .caseHead {
+    padding-top: 4px;
+    gap: 5px;
+  }
+  .selectors {
+    grid-template-columns: 100%;
+    gap: 6px;
+  }
+  .rail select {
+    font-size: 16px;
+    min-height: 44px;
+  }
+  .miniHeading .eyeline {
+    font-size: 10px;
+  }
+  .claimText {
+    font-size: 16px;
+  }
+  .vFooter button {
+    padding: 7px 0;
+  }
+  .fullEvidence summary {
+    font-size: 14px;
+  }
+  .fullEvidence summary span {
+    float: none;
+    display: block;
+    padding: 4px 0 0 17px;
+  }
+  .routeLine {
+    display: grid;
+    gap: 6px;
+  }
+  .stepFoot .cta {
+    font-size: 14px;
+    padding: 10px;
+  }
+  .stepFoot > a:not(.cta) {
+    font-size: 13px;
+  }
+  .arrows {
+    font-size: 11px;
+  }
+  .arrows a {
+    width: 36px;
+  }
+  .caseName p {
+    font-size: 14px;
+  }
+  .recordBar {
+    gap: 4px;
+  }
+  .topics button {
+    font-size: 14px;
+  }
+  .textBtn {
+    min-height: 44px;
+  }
+}
+@media (max-width: 350px) {
+  .steps a {
+    font-size: 11px;
+  }
+  .stepFoot a .arrow {
+    width: 15px;
+  }
+  .stepFoot .cta {
+    gap: 3px;
+  }
+  .sourcePaper,
+  .listingPaper {
+    padding: 14px;
+  }
+  .fields div {
+    gap: 7px;
+  }
+  .caseFrame .switcher a {
+    font-size: 13px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .stage {
+    animation: arrive 0.2s ease-out;
+  }
+}
+
+.caseHead .eyeline {
+  font: 500 14px/1.45 var(--sans);
+  letter-spacing: normal;
+  text-transform: none;
+}
+.decisionContent .proof b {
+  font: 600 14px var(--sans);
+  color: var(--ink);
+}
+@media (max-width: 600px) {
+  .caseHead .eyeline {
+    font-size: 13px;
+    text-wrap: balance;
+  }
+}
+.caseLocalDate {
+  margin-inline-start: 1em;
+}
+@media (max-width: 720px) {
+  .caseLocalDate {
+    display: block;
+    margin: 0;
+  }
+}

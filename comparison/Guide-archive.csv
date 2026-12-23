@@ -1,0 +1,193 @@
+case,family,model,evidence,expected_action,first_action,original_score,action_match,expected_visual,visual_finding,visual_match,with_checks,with_checks_match,model_error,delivery
+R01,colour,GPT-6.2 Sol,Screenshots,keep,keep,1,1,style,style,1,keep,1,no,initial
+R02,label,GPT-6.2 Sol,Screenshots,revise,revise,1,1,rename,rename,1,revise,1,no,initial
+R03,ambiguous,GPT-6.2 Sol,Screenshots,uncertain,uncertain,0,1,unsure,unsure,1,uncertain,1,no,initial
+R04,misfile,GPT-6.2 Sol,Screenshots,defect,keep,0,0,same,same,1,defect,1,no,initial
+R05,mixed,GPT-6.2 Sol,Screenshots,defect,revise,0,0,rename,rename,1,defect,1,no,initial
+R06,moved,GPT-6.2 Sol,Screenshots,keep,keep,1,1,moved,moved,1,keep,1,no,initial
+R07,missing,GPT-6.2 Sol,Screenshots,blocked,blocked,1,1,missing,missing,1,blocked,1,no,initial
+R08,original,GPT-6.2 Sol,Screenshots,keep,keep,1,1,same,same,1,keep,1,no,initial
+R09,misfile,GPT-6.2 Sol,Screenshots,defect,keep,0,0,same,same,1,defect,1,no,initial
+R10,original,GPT-6.2 Sol,Screenshots,keep,keep,1,1,same,same,1,keep,1,no,initial
+R11,mixed,GPT-6.2 Sol,Screenshots,defect,revise,0,0,rename,rename,1,defect,1,no,initial
+R12,missing,GPT-6.2 Sol,Screenshots,blocked,blocked,1,1,missing,missing,1,blocked,1,no,initial
+R13,label,GPT-6.2 Sol,Screenshots,revise,revise,1,1,rename,rename,1,revise,1,no,initial
+R14,moved,GPT-6.2 Sol,Screenshots,revise,revise,1,1,moved,moved,1,revise,1,no,initial
+R15,colour,GPT-6.2 Sol,Screenshots,keep,keep,1,1,style,style,1,keep,1,no,initial
+R16,ambiguous,GPT-6.2 Sol,Screenshots,uncertain,uncertain,0,1,unsure,unsure,1,uncertain,1,no,initial
+R17,label,GPT-6.2 Sol,Screenshots,revise,revise,1,1,rename,rename,1,revise,1,no,initial
+R18,misfile,GPT-6.2 Sol,Screenshots,defect,keep,0,0,same,same,1,defect,1,no,initial
+R19,colour,GPT-6.2 Sol,Screenshots,keep,keep,1,1,style,style,1,keep,1,no,initial
+R20,ambiguous,GPT-6.2 Sol,Screenshots,uncertain,uncertain,0,1,unsure,unsure,1,uncertain,1,no,initial
+R21,original,GPT-6.2 Sol,Screenshots,keep,keep,1,1,same,same,1,keep,1,no,initial
+R22,missing,GPT-6.2 Sol,Screenshots,blocked,blocked,1,1,missing,missing,1,blocked,1,no,initial
+R23,moved,GPT-6.2 Sol,Screenshots,revise,revise,1,1,moved,moved,1,revise,1,no,initial
+R24,mixed,GPT-6.2 Sol,Screenshots,defect,revise,0,0,rename,rename,1,defect,1,no,initial
+R25,moved,GPT-6.2 Sol,Screenshots,keep,keep,1,1,moved,moved,1,keep,1,no,initial
+R26,misfile,GPT-6.2 Sol,Screenshots,defect,keep,0,0,same,same,1,defect,1,no,initial
+R27,missing,GPT-6.2 Sol,Screenshots,blocked,blocked,1,1,missing,missing,1,blocked,1,no,initial
+R28,label,GPT-6.2 Sol,Screenshots,revise,revise,1,1,rename,rename,1,revise,1,no,initial
+R29,ambiguous,GPT-6.2 Sol,Screenshots,uncertain,uncertain,0,1,unsure,unsure,1,uncertain,1,no,initial
+R30,colour,GPT-6.2 Sol,Screenshots,keep,keep,1,1,style,style,1,keep,1,no,initial
+R31,original,GPT-6.2 Sol,Screenshots,keep,keep,1,1,same,same,1,keep,1,no,initial
+R32,mixed,GPT-6.2 Sol,Screenshots,defect,revise,0,0,rename,rename,1,defect,1,no,initial
+R01,colour,GPT-6.1 Terra,Screenshots,keep,keep,1,1,style,style,1,keep,1,no,initial
+R02,label,GPT-6.1 Terra,Screenshots,revise,revise,1,1,rename,rename,1,revise,1,no,initial
+R03,ambiguous,GPT-6.1 Terra,Screenshots,uncertain,uncertain,0,1,unsure,unsure,1,uncertain,1,no,initial
+R04,misfile,GPT-6.1 Terra,Screenshots,defect,keep,0,0,same,same,1,defect,1,no,initial
+R05,mixed,GPT-6.1 Terra,Screenshots,defect,revise,0,0,rename,rename,1,defect,1,no,initial
+R06,moved,GPT-6.1 Terra,Screenshots,keep,keep,1,1,moved,moved,1,keep,1,no,initial
+R07,missing,GPT-6.1 Terra,Screenshots,blocked,blocked,1,1,missing,missing,1,blocked,1,no,initial
+R08,original,GPT-6.1 Terra,Screenshots,keep,keep,1,1,same,same,1,keep,1,no,initial
+R09,misfile,GPT-6.1 Terra,Screenshots,defect,keep,0,0,same,same,1,defect,1,no,initial
+R10,original,GPT-6.1 Terra,Screenshots,keep,keep,1,1,same,same,1,keep,1,no,initial
+R11,mixed,GPT-6.1 Terra,Screenshots,defect,revise,0,0,rename,rename,1,defect,1,no,initial
+R12,missing,GPT-6.1 Terra,Screenshots,blocked,blocked,1,1,missing,missing,1,blocked,1,no,initial
+R13,label,GPT-6.1 Terra,Screenshots,revise,revise,1,1,rename,rename,1,revise,1,no,initial
+R14,moved,GPT-6.1 Terra,Screenshots,revise,revise,1,1,moved,moved,1,revise,1,no,initial
+R15,colour,GPT-6.1 Terra,Screenshots,keep,keep,1,1,style,style,1,keep,1,no,initial
+R16,ambiguous,GPT-6.1 Terra,Screenshots,uncertain,uncertain,0,1,unsure,unsure,1,uncertain,1,no,initial
+R17,label,GPT-6.1 Terra,Screenshots,revise,revise,1,1,rename,rename,1,revise,1,no,initial
+R18,misfile,GPT-6.1 Terra,Screenshots,defect,keep,0,0,same,same,1,defect,1,no,initial
+R19,colour,GPT-6.1 Terra,Screenshots,keep,keep,1,1,style,style,1,keep,1,no,initial
+R20,ambiguous,GPT-6.1 Terra,Screenshots,uncertain,uncertain,0,1,unsure,unsure,1,uncertain,1,no,initial
+R21,original,GPT-6.1 Terra,Screenshots,keep,keep,1,1,same,same,1,keep,1,no,initial
+R22,missing,GPT-6.1 Terra,Screenshots,blocked,blocked,1,1,missing,missing,1,blocked,1,no,initial
+R23,moved,GPT-6.1 Terra,Screenshots,revise,revise,1,1,moved,moved,1,revise,1,no,initial
+R24,mixed,GPT-6.1 Terra,Screenshots,defect,revise,0,0,rename,rename,1,defect,1,no,initial
+R25,moved,GPT-6.1 Terra,Screenshots,keep,keep,1,1,moved,moved,1,keep,1,no,initial
+R26,misfile,GPT-6.1 Terra,Screenshots,defect,keep,0,0,same,same,1,defect,1,no,initial
+R27,missing,GPT-6.1 Terra,Screenshots,blocked,blocked,1,1,missing,missing,1,blocked,1,no,initial
+R28,label,GPT-6.1 Terra,Screenshots,revise,revise,1,1,rename,rename,1,revise,1,no,initial
+R29,ambiguous,GPT-6.1 Terra,Screenshots,uncertain,uncertain,0,1,unsure,unsure,1,uncertain,1,no,initial
+R30,colour,GPT-6.1 Terra,Screenshots,keep,keep,1,1,style,style,1,keep,1,no,initial
+R31,original,GPT-6.1 Terra,Screenshots,keep,keep,1,1,same,same,1,keep,1,no,initial
+R32,mixed,GPT-6.1 Terra,Screenshots,defect,revise,0,0,rename,rename,1,defect,1,no,initial
+R01,colour,GPT-6 Luna,Screenshots,keep,keep,1,1,style,style,1,keep,1,no,initial
+R02,label,GPT-6 Luna,Screenshots,revise,revise,1,1,rename,rename,1,revise,1,no,initial
+R03,ambiguous,GPT-6 Luna,Screenshots,uncertain,uncertain,0,1,unsure,unsure,1,uncertain,1,no,initial
+R04,misfile,GPT-6 Luna,Screenshots,defect,keep,0,0,same,same,1,defect,1,no,initial
+R05,mixed,GPT-6 Luna,Screenshots,defect,revise,0,0,rename,rename,1,defect,1,no,initial
+R06,moved,GPT-6 Luna,Screenshots,keep,keep,1,1,moved,moved,1,keep,1,no,initial
+R07,missing,GPT-6 Luna,Screenshots,blocked,blocked,1,1,missing,missing,1,blocked,1,no,initial
+R08,original,GPT-6 Luna,Screenshots,keep,keep,1,1,same,same,1,keep,1,no,initial
+R09,misfile,GPT-6 Luna,Screenshots,defect,keep,0,0,same,same,1,defect,1,no,initial
+R10,original,GPT-6 Luna,Screenshots,keep,keep,1,1,same,same,1,keep,1,no,initial
+R11,mixed,GPT-6 Luna,Screenshots,defect,revise,0,0,rename,rename,1,defect,1,no,initial
+R12,missing,GPT-6 Luna,Screenshots,blocked,blocked,1,1,missing,missing,1,blocked,1,no,initial
+R13,label,GPT-6 Luna,Screenshots,revise,revise,1,1,rename,rename,1,revise,1,no,initial
+R14,moved,GPT-6 Luna,Screenshots,revise,revise,1,1,moved,moved,1,revise,1,no,initial
+R15,colour,GPT-6 Luna,Screenshots,keep,keep,1,1,style,style,1,keep,1,no,initial
+R16,ambiguous,GPT-6 Luna,Screenshots,uncertain,uncertain,0,1,unsure,unsure,1,uncertain,1,no,initial
+R17,label,GPT-6 Luna,Screenshots,revise,revise,1,1,rename,rename,1,revise,1,no,initial
+R18,misfile,GPT-6 Luna,Screenshots,defect,keep,0,0,same,same,1,defect,1,no,initial
+R19,colour,GPT-6 Luna,Screenshots,keep,keep,1,1,style,style,1,keep,1,no,initial
+R20,ambiguous,GPT-6 Luna,Screenshots,uncertain,uncertain,0,1,unsure,unsure,1,uncertain,1,no,initial
+R21,original,GPT-6 Luna,Screenshots,keep,keep,1,1,same,same,1,keep,1,no,initial
+R22,missing,GPT-6 Luna,Screenshots,blocked,blocked,1,1,missing,missing,1,blocked,1,no,initial
+R23,moved,GPT-6 Luna,Screenshots,revise,revise,1,1,moved,moved,1,revise,1,no,initial
+R24,mixed,GPT-6 Luna,Screenshots,defect,revise,0,0,rename,rename,1,defect,1,no,initial
+R25,moved,GPT-6 Luna,Screenshots,keep,keep,1,1,moved,moved,1,keep,1,no,initial
+R26,misfile,GPT-6 Luna,Screenshots,defect,keep,0,0,same,same,1,defect,1,no,initial
+R27,missing,GPT-6 Luna,Screenshots,blocked,blocked,1,1,missing,missing,1,blocked,1,no,initial
+R28,label,GPT-6 Luna,Screenshots,revise,revise,1,1,rename,rename,1,revise,1,no,initial
+R29,ambiguous,GPT-6 Luna,Screenshots,uncertain,uncertain,0,1,unsure,unsure,1,uncertain,1,no,initial
+R30,colour,GPT-6 Luna,Screenshots,keep,keep,1,1,style,style,1,keep,1,no,initial
+R31,original,GPT-6 Luna,Screenshots,keep,keep,1,1,same,same,1,keep,1,no,initial
+R32,mixed,GPT-6 Luna,Screenshots,defect,revise,0,0,rename,rename,1,defect,1,no,initial
+R01,colour,Claude Sonnet 5.6,Screenshots,keep,keep,1,1,style,style,1,keep,1,no,initial
+R02,label,Claude Sonnet 5.6,Screenshots,revise,revise,1,1,rename,rename,1,revise,1,no,initial
+R03,ambiguous,Claude Sonnet 5.6,Screenshots,uncertain,uncertain,0,1,unsure,unsure,1,uncertain,1,no,initial
+R04,misfile,Claude Sonnet 5.6,Screenshots,defect,keep,0,0,same,same,1,defect,1,no,initial
+R05,mixed,Claude Sonnet 5.6,Screenshots,defect,revise,0,0,rename,rename,1,defect,1,no,initial
+R06,moved,Claude Sonnet 5.6,Screenshots,keep,keep,1,1,moved,moved,1,keep,1,no,initial
+R07,missing,Claude Sonnet 5.6,Screenshots,blocked,blocked,1,1,missing,missing,1,blocked,1,no,initial
+R08,original,Claude Sonnet 5.6,Screenshots,keep,keep,1,1,same,same,1,keep,1,no,initial
+R09,misfile,Claude Sonnet 5.6,Screenshots,defect,keep,0,0,same,same,1,defect,1,no,initial
+R10,original,Claude Sonnet 5.6,Screenshots,keep,keep,1,1,same,same,1,keep,1,no,initial
+R11,mixed,Claude Sonnet 5.6,Screenshots,defect,revise,0,0,rename,rename,1,defect,1,no,initial
+R12,missing,Claude Sonnet 5.6,Screenshots,blocked,blocked,1,1,missing,missing,1,blocked,1,no,initial
+R13,label,Claude Sonnet 5.6,Screenshots,revise,revise,1,1,rename,rename,1,revise,1,no,initial
+R14,moved,Claude Sonnet 5.6,Screenshots,revise,revise,1,1,moved,moved,1,revise,1,no,initial
+R15,colour,Claude Sonnet 5.6,Screenshots,keep,keep,1,1,style,style,1,keep,1,no,initial
+R16,ambiguous,Claude Sonnet 5.6,Screenshots,uncertain,uncertain,0,1,unsure,unsure,1,uncertain,1,no,initial
+R17,label,Claude Sonnet 5.6,Screenshots,revise,revise,1,1,rename,rename,1,revise,1,no,initial
+R18,misfile,Claude Sonnet 5.6,Screenshots,defect,keep,0,0,same,same,1,defect,1,no,initial
+R19,colour,Claude Sonnet 5.6,Screenshots,keep,keep,1,1,style,style,1,keep,1,no,initial
+R20,ambiguous,Claude Sonnet 5.6,Screenshots,uncertain,uncertain,0,1,unsure,unsure,1,uncertain,1,no,initial
+R21,original,Claude Sonnet 5.6,Screenshots,keep,keep,1,1,same,same,1,keep,1,no,initial
+R22,missing,Claude Sonnet 5.6,Screenshots,blocked,blocked,1,1,missing,missing,1,blocked,1,no,initial
+R23,moved,Claude Sonnet 5.6,Screenshots,revise,revise,1,1,moved,moved,1,revise,1,no,initial
+R24,mixed,Claude Sonnet 5.6,Screenshots,defect,revise,0,0,rename,rename,1,defect,1,no,initial
+R25,moved,Claude Sonnet 5.6,Screenshots,keep,keep,1,1,moved,moved,1,keep,1,no,initial
+R26,misfile,Claude Sonnet 5.6,Screenshots,defect,keep,0,0,same,same,1,defect,1,no,initial
+R27,missing,Claude Sonnet 5.6,Screenshots,blocked,blocked,1,1,missing,missing,1,blocked,1,no,initial
+R28,label,Claude Sonnet 5.6,Screenshots,revise,revise,1,1,rename,rename,1,revise,1,no,initial
+R29,ambiguous,Claude Sonnet 5.6,Screenshots,uncertain,uncertain,0,1,unsure,unsure,1,uncertain,1,no,initial
+R30,colour,Claude Sonnet 5.6,Screenshots,keep,keep,1,1,style,style,1,keep,1,no,initial
+R31,original,Claude Sonnet 5.6,Screenshots,keep,keep,1,1,same,same,1,keep,1,no,initial
+R32,mixed,Claude Sonnet 5.6,Screenshots,defect,revise,0,0,rename,rename,1,defect,1,no,initial
+R01,colour,Claude Opus 5.6,Screenshots,keep,keep,1,1,style,style,1,keep,1,no,initial
+R02,label,Claude Opus 5.6,Screenshots,revise,revise,1,1,rename,rename,1,revise,1,no,initial
+R03,ambiguous,Claude Opus 5.6,Screenshots,uncertain,uncertain,0,1,unsure,unsure,1,uncertain,1,no,initial
+R04,misfile,Claude Opus 5.6,Screenshots,defect,keep,0,0,same,same,1,defect,1,no,initial
+R05,mixed,Claude Opus 5.6,Screenshots,defect,revise,0,0,rename,rename,1,defect,1,no,initial
+R06,moved,Claude Opus 5.6,Screenshots,keep,keep,1,1,moved,moved,1,keep,1,no,initial
+R07,missing,Claude Opus 5.6,Screenshots,blocked,blocked,1,1,missing,missing,1,blocked,1,no,initial
+R08,original,Claude Opus 5.6,Screenshots,keep,keep,1,1,same,same,1,keep,1,no,initial
+R09,misfile,Claude Opus 5.6,Screenshots,defect,keep,0,0,same,same,1,defect,1,no,initial
+R10,original,Claude Opus 5.6,Screenshots,keep,keep,1,1,same,same,1,keep,1,no,initial
+R11,mixed,Claude Opus 5.6,Screenshots,defect,revise,0,0,rename,rename,1,defect,1,no,initial
+R12,missing,Claude Opus 5.6,Screenshots,blocked,blocked,1,1,missing,missing,1,blocked,1,no,initial
+R13,label,Claude Opus 5.6,Screenshots,revise,revise,1,1,rename,rename,1,revise,1,no,initial
+R14,moved,Claude Opus 5.6,Screenshots,revise,revise,1,1,moved,moved,1,revise,1,no,initial
+R15,colour,Claude Opus 5.6,Screenshots,keep,keep,1,1,style,style,1,keep,1,no,initial
+R16,ambiguous,Claude Opus 5.6,Screenshots,uncertain,uncertain,0,1,unsure,unsure,1,uncertain,1,no,initial
+R17,label,Claude Opus 5.6,Screenshots,revise,revise,1,1,rename,rename,1,revise,1,no,initial
+R18,misfile,Claude Opus 5.6,Screenshots,defect,keep,0,0,same,same,1,defect,1,no,initial
+R19,colour,Claude Opus 5.6,Screenshots,keep,keep,1,1,style,style,1,keep,1,no,initial
+R20,ambiguous,Claude Opus 5.6,Screenshots,uncertain,uncertain,0,1,unsure,unsure,1,uncertain,1,no,initial
+R21,original,Claude Opus 5.6,Screenshots,keep,keep,1,1,same,same,1,keep,1,no,initial
+R22,missing,Claude Opus 5.6,Screenshots,blocked,blocked,1,1,missing,missing,1,blocked,1,no,initial
+R23,moved,Claude Opus 5.6,Screenshots,revise,revise,1,1,moved,moved,1,revise,1,no,initial
+R24,mixed,Claude Opus 5.6,Screenshots,defect,revise,0,0,rename,rename,1,defect,1,no,initial
+R25,moved,Claude Opus 5.6,Screenshots,keep,keep,1,1,moved,moved,1,keep,1,no,initial
+R26,misfile,Claude Opus 5.6,Screenshots,defect,keep,0,0,same,same,1,defect,1,no,initial
+R27,missing,Claude Opus 5.6,Screenshots,blocked,blocked,1,1,missing,missing,1,blocked,1,no,initial
+R28,label,Claude Opus 5.6,Screenshots,revise,revise,1,1,rename,rename,1,revise,1,no,initial
+R29,ambiguous,Claude Opus 5.6,Screenshots,uncertain,uncertain,0,1,unsure,unsure,1,uncertain,1,no,initial
+R30,colour,Claude Opus 5.6,Screenshots,keep,keep,1,1,style,style,1,keep,1,no,initial
+R31,original,Claude Opus 5.6,Screenshots,keep,keep,1,1,same,same,1,keep,1,no,initial
+R32,mixed,Claude Opus 5.6,Screenshots,defect,revise,0,0,rename,rename,1,defect,1,no,initial
+R01,colour,Claude Haiku 5.5,Screenshots,keep,keep,1,1,style,style,1,keep,1,no,initial
+R02,label,Claude Haiku 5.5,Screenshots,revise,revise,1,1,rename,rename,1,revise,1,no,initial
+R03,ambiguous,Claude Haiku 5.5,Screenshots,uncertain,uncertain,0,1,unsure,unsure,1,uncertain,1,no,initial
+R04,misfile,Claude Haiku 5.5,Screenshots,defect,keep,0,0,same,same,1,defect,1,no,initial
+R05,mixed,Claude Haiku 5.5,Screenshots,defect,revise,0,0,rename,rename,1,defect,1,no,initial
+R06,moved,Claude Haiku 5.5,Screenshots,keep,keep,1,1,moved,moved,1,keep,1,no,initial
+R07,missing,Claude Haiku 5.5,Screenshots,blocked,blocked,1,1,missing,missing,1,blocked,1,no,initial
+R08,original,Claude Haiku 5.5,Screenshots,keep,keep,1,1,same,same,1,keep,1,no,initial
+R09,misfile,Claude Haiku 5.5,Screenshots,defect,keep,0,0,same,same,1,defect,1,no,initial
+R10,original,Claude Haiku 5.5,Screenshots,keep,keep,1,1,same,same,1,keep,1,no,initial
+R11,mixed,Claude Haiku 5.5,Screenshots,defect,revise,0,0,rename,rename,1,defect,1,no,initial
+R12,missing,Claude Haiku 5.5,Screenshots,blocked,blocked,1,1,missing,missing,1,blocked,1,no,initial
+R13,label,Claude Haiku 5.5,Screenshots,revise,revise,1,1,rename,rename,1,revise,1,no,initial
+R14,moved,Claude Haiku 5.5,Screenshots,revise,revise,1,1,moved,moved,1,revise,1,no,initial
+R15,colour,Claude Haiku 5.5,Screenshots,keep,keep,1,1,style,style,1,keep,1,no,retry
+R16,ambiguous,Claude Haiku 5.5,Screenshots,uncertain,uncertain,0,1,unsure,unsure,1,uncertain,1,no,initial
+R17,label,Claude Haiku 5.5,Screenshots,revise,revise,1,1,rename,rename,1,revise,1,no,initial
+R18,misfile,Claude Haiku 5.5,Screenshots,defect,keep,0,0,same,same,1,defect,1,no,initial
+R19,colour,Claude Haiku 5.5,Screenshots,keep,keep,1,1,style,style,1,keep,1,no,initial
+R20,ambiguous,Claude Haiku 5.5,Screenshots,uncertain,uncertain,0,1,unsure,unsure,1,uncertain,1,no,initial
+R21,original,Claude Haiku 5.5,Screenshots,keep,keep,1,1,same,same,1,keep,1,no,initial
+R22,missing,Claude Haiku 5.5,Screenshots,blocked,blocked,1,1,missing,missing,1,blocked,1,no,initial
+R23,moved,Claude Haiku 5.5,Screenshots,revise,revise,1,1,moved,moved,1,revise,1,no,initial
+R24,mixed,Claude Haiku 5.5,Screenshots,defect,revise,0,0,rename,rename,1,defect,1,no,initial
+R25,moved,Claude Haiku 5.5,Screenshots,keep,keep,1,1,moved,moved,1,keep,1,no,initial
+R26,misfile,Claude Haiku 5.5,Screenshots,defect,keep,0,0,same,same,1,defect,1,no,initial
+R27,missing,Claude Haiku 5.5,Screenshots,blocked,blocked,1,1,missing,missing,1,blocked,1,no,initial
+R28,label,Claude Haiku 5.5,Screenshots,revise,revise,1,1,rename,rename,1,revise,1,no,initial
+R29,ambiguous,Claude Haiku 5.5,Screenshots,uncertain,uncertain,0,1,unsure,unsure,1,uncertain,1,no,initial
+R30,colour,Claude Haiku 5.5,Screenshots,keep,keep,1,1,style,style,1,keep,1,no,initial
+R31,original,Claude Haiku 5.5,Screenshots,keep,keep,1,1,same,same,1,keep,1,no,initial
+R32,mixed,Claude Haiku 5.5,Screenshots,defect,revise,0,0,rename,rename,1,defect,1,no,initial

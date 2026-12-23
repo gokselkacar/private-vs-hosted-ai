@@ -1,0 +1,26 @@
+<svg viewBox="0 0 1060 591" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d">
+<title id="t">Who receives the supplier sheet?</title><desc id="d">Five paths compare fully local verification, both hybrid directions, full provider processing and a cloud endpoint. The dashed line is the boundary of the business device.</desc>
+<defs><marker id="tip" orient="auto" refX="6" refY="4" markerWidth="9" markerHeight="9"><path d="M0 1L7 4L0 7" fill="none" stroke="#265446" stroke-width="1.3"/></marker><style>
+text{font:16px Arial,sans-serif;fill:#163c33} .h{font:bold 18px Arial,sans-serif} .col{font:13px Menlo,monospace;letter-spacing:1.3px} .sm{font:14px Arial,sans-serif;fill:#466058} .ext{fill:#823b21} .arr{stroke:#265446;stroke-width:1.7;fill:none;marker-end:url(#tip)}
+</style></defs>
+<rect width="1060" height="591" fill="#fbfaf5"/><rect x="197" y="46" width="386" height="491" rx="7" fill="#edf1e7"/><rect x="584" y="46" width="466" height="491" rx="7" fill="#faeee1"/>
+<text class="col" x="15" y="28">WORKFLOW</text><text class="col" x="218" y="28">BUSINESS DEVICE</text><text class="col ext" x="612" y="28">EXTERNAL COMPUTE</text>
+<path d="M583 39V544" stroke="#a05336" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M12 143H1049M12 241H1049M12 339H1049M12 437H1049" stroke="#c4cdbe" fill="none"/>
+<g transform="translate(0 48)"><text class="h" x="15" y="42">Local only</text><text class="sm" x="15" y="65">Own hardware</text>
+<text x="218" y="42">Sheet</text><path class="arr" d="M269 36h31"/><text x="311" y="42">Worker</text><path class="arr" d="M373 36h24"/><text x="409" y="42">Rules + verifier</text>
+<text class="sm" x="218" y="65">Local log and decision</text><text x="611" y="43" class="ext">No inference payload</text><text class="sm" x="611" y="65">Check updates, telemetry, sync and backups.</text></g>
+<g transform="translate(0 146)"><text class="h" x="15" y="42">Local author</text><text class="sm" x="15" y="65">Hosted verifier</text>
+<text x="218" y="37">Write listing</text><path class="arr" d="M319 31H754"/><text class="sm" x="340" y="21">Sheet + finished listing</text><text class="ext" x="771" y="37">Verifier API</text>
+<path class="arr" d="M755 62H321"/><text x="218" y="68">Route</text><text class="sm" x="340" y="82">Claim verdicts and evidence</text></g>
+<g transform="translate(0 244)"><text class="h" x="15" y="42">Hosted author</text><text class="sm" x="15" y="65">Local verifier</text>
+<text x="218" y="37">Build brief</text><path class="arr" d="M319 31H754"/><text class="sm" x="340" y="21">Sheet + rules + any retry findings</text><text class="ext" x="771" y="37">Worker API</text>
+<path class="arr" d="M755 62H321"/><text x="218" y="68">Verify</text><text class="sm" x="340" y="82">Listing, sources and problems</text></g>
+<g transform="translate(0 342)"><text class="h" x="15" y="42">Hosted roles</text><text class="sm" x="15" y="65">Two requests</text>
+<text x="218" y="37">Coordinator</text><path class="arr" d="M319 31H754"/><text class="sm" x="340" y="21">Worker brief, then sheet + listing</text><text class="ext" x="771" y="37">Worker and verifier APIs</text>
+<path class="arr" d="M755 62H321"/><text x="218" y="68">Route</text><text class="sm" x="340" y="82">Each reply returns separately</text></g>
+<g transform="translate(0 440)"><text class="h" x="15" y="42">Private cloud</text><text class="sm" x="15" y="65">Selected region</text>
+<text x="218" y="37">Coordinator</text><path class="arr" d="M319 31H754"/><text class="sm" x="340" y="21">Same role payload via private route</text><text class="ext" x="771" y="37">Tenant endpoint or VM</text>
+<path class="arr" d="M755 62H321"/><text x="218" y="68">Route</text><text class="sm" x="340" y="82">Model reply</text><text x="771" y="68" class="sm">Cloud operator still involved</text></g>
+<text x="15" y="569" class="sm">Proposed flows. Prompts, schema and request metadata accompany each call. Answer keys stay out of model requests.</text>
+</svg>

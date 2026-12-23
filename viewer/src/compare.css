@@ -1,0 +1,458 @@
+.controls,
+.backlink,
+.fileBtn,
+.ruler a,
+.issueList a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.controls {
+  gap: 10px 25px;
+}
+.controls .fileBtn {
+  margin-left: auto;
+}
+.fileBtn,
+.backlink,
+.issueList a,
+.ruler a {
+  font-size: 14px;
+  font-weight: 650;
+  color: var(--green);
+  min-height: 44px;
+}
+.fileBtn:hover {
+  color: var(--rust);
+  text-decoration: underline;
+}
+.backlink {
+  width: fit-content;
+  margin: -11px 0 12px;
+  text-decoration: none;
+}
+.backlink .arrow {
+  width: 19px;
+}
+.estimate {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-variant-numeric: tabular-nums;
+}
+.estimate strong {
+  font: 24px/1.3 var(--serif);
+}
+.estimate span,
+.rowDetail {
+  display: block;
+  font: 12px/1.5 var(--mono);
+  color: #445b4e;
+}
+.rowDetail {
+  margin-top: 5px;
+  font: 13px/1.4 var(--sans);
+}
+.localRow {
+  background: #e8ecdf;
+}
+.tableScroll .localRow th[scope="row"] {
+  padding-left: 9px;
+}
+.matrix,
+.issueList,
+.hardware {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 3%;
+}
+.faultColumn h3 {
+  font: 600 20px/1.3 var(--serif);
+}
+.faultRow {
+  display: grid;
+  grid-template-columns: 55px minmax(60px, 1fr) auto;
+  align-items: center;
+  gap: 9px;
+  font-size: 14px;
+  margin-top: 13px;
+}
+.strip {
+  display: flex;
+  gap: 3px;
+}
+.strip i {
+  flex: 1;
+  height: 17px;
+  min-width: 2px;
+  border: 1px solid #849184;
+}
+.strip .inked {
+  background: var(--green);
+  border-color: var(--green);
+}
+.faultRow b {
+  font: 13px var(--mono);
+}
+.faultColumn .textBtn {
+  margin: 7px 0 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.faultColumn .arrow {
+  width: 16px;
+}
+.issueList {
+  margin-top: 20px;
+}
+.issueList > div,
+.hardware > div {
+  border-top: 1px solid var(--line);
+  padding-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.issueList strong,
+.hardware b {
+  font: 33px var(--serif);
+  letter-spacing: -1px;
+}
+.issueList a {
+  min-height: 32px;
+}
+.issueList span,
+.hardware span {
+  font-size: 15px;
+  color: #385446;
+}
+.hardware {
+  grid-template-columns: 1.15fr 1fr 1fr 1fr 1fr;
+  gap: 3%;
+}
+.hardware b {
+  font-size: clamp(24px, 2vw, 34px);
+}
+.times button,
+.axisTimes {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr) 140px 128px;
+  align-items: center;
+  gap: 30px;
+  width: 100%;
+  padding: 15px 12px;
+  border-top: 1px solid var(--line);
+  text-align: left;
+}
+.times button span:not(.timeStrip) {
+  font-size: 14px;
+}
+.times button[aria-pressed="true"] {
+  background: var(--sage);
+}
+.times button:hover {
+  background: #ebecde;
+}
+.times button strong {
+  font-size: 16px;
+}
+.times .timeStrip {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 33px;
+  background: repeating-linear-gradient(
+    to right,
+    #74877966 0 1px,
+    transparent 1px 25%
+  );
+  border-right: 1px solid #74877966;
+  border-bottom: 1px solid #748779;
+}
+.timeStrip i,
+.timeStrip b {
+  position: absolute;
+  display: block;
+  bottom: 0;
+  height: 73%;
+  width: 2px;
+  background: #99412177;
+  transform: translateX(-50%);
+}
+.timeStrip b {
+  height: 100%;
+  background: var(--ink);
+  width: 4px;
+}
+.axisTimes {
+  font: 12px var(--mono);
+  padding-block: 8px;
+}
+.axisTimes > div:nth-child(2) {
+  display: flex;
+  justify-content: space-between;
+  margin-inline: -12px;
+}
+.ruler {
+  background: #ededdf;
+  display: flex;
+  align-items: center;
+  gap: 3%;
+  padding: 16px 20px;
+  margin-top: 16px;
+}
+.ruler > div:first-child {
+  flex: 1;
+  max-width: 540px;
+}
+.ruler input {
+  display: block;
+  width: 100%;
+  margin: 0;
+  min-height: 32px;
+  accent-color: var(--green);
+}
+.ruler a {
+  margin-left: auto;
+}
+.ruler strong {
+  display: block;
+  font: 21px/1.4 var(--serif);
+}
+@media (max-width: 1050px) {
+  .matrix,
+  .hardware,
+  .issueList {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px 6%;
+  }
+  .times button,
+  .axisTimes {
+    grid-template-columns: 143px minmax(0, 1fr) 116px 100px;
+    gap: 14px;
+  }
+  .axisTimes > div:nth-child(2) {
+    margin-inline: -6px;
+  }
+  .controls .fileBtn {
+    margin-left: 0;
+  }
+}
+@media (max-width: 860px) {
+  .tableScroll.stacked {
+    overflow: visible;
+  }
+  .stacked table,
+  .stacked tbody,
+  .stacked th,
+  .stacked td {
+    display: block;
+  }
+  .stacked thead tr {
+    width: max-content;
+  }
+  .stacked thead {
+    position: absolute;
+    overflow: hidden;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    white-space: nowrap;
+  }
+  .stacked tbody {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .stacked tr {
+    display: flex;
+    flex-direction: column;
+    padding: 8px 13px;
+    background: #f4f3e9;
+  }
+  .stacked .localRow {
+    background: #e8ecdf;
+  }
+  .stacked th[scope="row"] {
+    padding: 10px 0 !important;
+    font-size: 17px;
+  }
+  .stacked td {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 7px 0;
+  }
+  .stacked td:before {
+    content: attr(data-label);
+    text-align: left;
+    font: 14px/1.35 var(--sans);
+    max-width: 61%;
+    color: #345043;
+  }
+  .stacked td:last-child {
+    border: 0;
+  }
+  .estimate strong {
+    font-size: 20px;
+  }
+  .estimate span {
+    font-size: 11px;
+  }
+  .ruler {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 14px;
+  }
+  .ruler > div:first-child {
+    grid-column: 1/-1;
+    max-width: none;
+  }
+  .ruler a {
+    margin-left: 0;
+  }
+}
+@media (max-width: 730px) {
+  .times button {
+    grid-template-columns: 1fr 1fr;
+    gap: 7px;
+    padding: 13px;
+  }
+  .times button strong {
+    grid-column: 1/-1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .times button .rowDetail {
+    margin: 0;
+  }
+  .times .timeStrip {
+    grid-column: 1/-1;
+    height: 31px;
+  }
+  .times button > span:last-child {
+    text-align: right;
+  }
+  .axisTimes {
+    display: block;
+  }
+  .axisTimes div:not(:nth-child(2)) {
+    display: none;
+  }
+  .axisTimes > div:nth-child(2) {
+    margin-inline: -8px;
+  }
+  .axisTimes {
+    font-size: 11px;
+  }
+}
+@media (max-width: 590px) {
+  .stacked tbody,
+  .matrix {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .faultColumn {
+    border-bottom: 1px solid var(--line);
+  }
+  .controls {
+    gap: 10px;
+  }
+  .fileBtn {
+    justify-content: center;
+  }
+  .ruler strong {
+    font-size: 18px;
+  }
+  .ruler {
+    padding: 13px;
+    grid-template-columns: 1fr;
+  }
+  .ruler a {
+    min-height: 35px;
+  }
+  .issueList span,
+  .hardware span {
+    font-size: 14px;
+  }
+  .estimate {
+    display: block;
+  }
+  .estimate span {
+    margin-left: 6px;
+  }
+  .stacked td {
+    font-size: 15px;
+  }
+  .issueList,
+  .hardware {
+    gap: 15px;
+  }
+  .hardware b {
+    font-size: 21px;
+  }
+  .hardware > div {
+    padding-top: 10px;
+  }
+  .times button span:not(.timeStrip) {
+    font-size: 13px;
+  }
+  .timeStrip i {
+    width: 1.5px;
+  }
+}
+.uncertaintyControl {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.uncertaintyControl select {
+  color: var(--ink);
+}
+.asideNote {
+  max-width: 100%;
+}
+.routeSelect,
+.simResult {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px 3%;
+  align-items: end;
+  margin-top: 20px;
+}
+.routeSelect select {
+  width: 100%;
+  display: block;
+  margin: 6px 0 0;
+}
+.simResult {
+  grid-template-columns: 1.5fr 1fr auto;
+  align-items: center;
+  padding: 20px;
+  background: var(--sage);
+}
+.simResult p {
+  margin: 4px 0 0;
+}
+.simResult a {
+  font-size: 14px;
+  color: var(--green);
+  font-weight: 600;
+}
+@media (max-width: 800px) {
+  .routeSelect,
+  .simResult {
+    grid-template-columns: 1fr;
+  }
+  .simResult a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 40px;
+  }
+}

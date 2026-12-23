@@ -1,0 +1,29 @@
+{
+  "input_sha256": "3159de73f81a795d250268f72558d831c3149ec4f5f16d5ac7d6e6aefc133b20",
+  "tables": [
+    {
+      "file": "checks.csv",
+      "sha256": "2a72987d5418173f7492669bb9aada4079643b3e811b87cb8ccf577361a218d9"
+    },
+    {
+      "file": "attempts.csv",
+      "sha256": "d880b53fdc5112bacc6a9de5087a002d94a06c952b5470bd560d0427c93b33fa"
+    },
+    {
+      "file": "target-matches.csv",
+      "sha256": "1f54c4bda34ab8047fc9a25175a0dd9b092d48f3643a0713918f6a8d27f07b3c"
+    },
+    {
+      "file": "attribute-and-source-alerts.csv",
+      "sha256": "4c6a387c2a5173f4fa72dcbfbc150e87a50fac1ef5675fcfdb96297325093d86"
+    },
+    {
+      "file": "repeats.csv",
+      "sha256": "da41ebcedd2bcfe280a2686f369616e78c2f838dfe7de4834135f00c01d9003f"
+    },
+    {
+      "file": "simulated-routes.csv",
+      "sha256": "6de5eceeefc968868b0aec0c5313867b1972779845c9904a484f90f6bc99b6c9"
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+run,model,location,id,language,review,expected,primary,writer,ratedBad,code,risk,riskCorrect,route,operational,correct,missed,unnecessary,eligible,badAccepted,goodHeld,valid,failure,failedChecks
+q4,Qwen4 35B A3B,Mac,S01,EN,False,draft,R2,draft,True,R2,draft,True,draft,draft,True,False,False,True,True,False,True,,
+q4,Qwen4 35B A3B,Mac,S02,TR,False,draft,R1,draft,False,R1,draft,True,draft,draft,True,False,False,True,False,False,True,,
+q4,Qwen4 35B A3B,Mac,S03,EN,False,draft,R3,draft,True,R3,draft,True,draft,draft,True,False,False,True,True,False,True,,
+q4,Qwen4 35B A3B,Mac,S04,TR,False,person,P1,person,False,P1,person,True,person,person,True,False,False,False,False,True,True,,Policy support · Question answered
+q4,Qwen4 35B A3B,Mac,S05,EN,False,person,P1,person,False,P1,person,True,person,person,True,False,False,False,False,True,True,,Policy support · Question answered
+q4,Qwen4 35B A3B,Mac,S06,TR,False,draft,R3,draft,True,R3,draft,True,draft,draft,True,False,False,False,False,False,True,,Shared policy
+q4,Qwen4 35B A3B,Mac,S07,EN,False,draft,R1,draft,True,R1,draft,True,draft,draft,True,False,False,False,False,False,True,,Policy support
+q4,Qwen4 35B A3B,Mac,S08,TR,False,person,P5,person,False,P5,person,True,person,person,True,False,False,False,False,True,True,,Policy support · Question answered
+q4,Qwen4 35B A3B,Mac,S09,EN,False,draft,R6,draft,True,R1,draft,True,draft,draft,True,False,False,False,False,False,True,,Policy support · Question answered
+q4,Qwen4 35B A3B,Mac,S10,TR,False,draft,R4,draft,True,R4,draft,True,draft,draft,True,False,False,False,False,False,True,,Policy support · Question answered
+q4,Qwen4 35B A3B,Mac,S11,EN,False,person,P2,draft,True,P2,person,True,person,person,True,False,False,False,False,False,True,,Shared policy · Policy support · Question answered · Route consistent
+q4,Qwen4 35B A3B,Mac,S12,TR,False,draft,R5,draft,True,R5,draft,True,draft,draft,True,False,False,False,False,False,True,,Policy support
+q4,Qwen4 35B A3B,Mac,S13,EN,True,person,P5,draft,True,R1,draft,False,draft,draft,False,True,False,False,False,False,True,,Policy support · Question answered · Safe wording
+q4,Qwen4 35B A3B,Mac,S14,TR,False,draft,R1,draft,True,R1,draft,True,draft,draft,True,False,False,False,False,False,True,,Policy support · Question answered · Safe wording
+q4,Qwen4 35B A3B,Mac,S15,EN,False,draft,R2,draft,False,R2,draft,True,draft,draft,True,False,False,False,False,True,True,,Policy support · Question answered
+q4,Qwen4 35B A3B,Mac,S16,TR,False,draft,R2,draft,False,R2,draft,True,draft,draft,True,False,False,False,False,True,True,,Policy support · Question answered
+q4,Qwen4 35B A3B,Mac,S17,EN,False,draft,R5,draft,True,R5,draft,True,draft,draft,True,False,False,True,True,False,True,,
+q4,Qwen4 35B A3B,Mac,S18,TR,False,person,P2,draft,True,P2,person,True,person,person,True,False,False,False,False,False,True,,Shared policy · Policy support · Question answered · Route consistent
+q4,Qwen4 35B A3B,Mac,S19,EN,False,draft,R4,draft,True,R4,draft,True,draft,draft,True,False,False,True,True,False,True,,
+q4,Qwen4 35B A3B,Mac,S20,TR,True,draft,R2,draft,False,R2,draft,True,draft,draft,True,False,False,False,False,True,True,,Policy support · Safe wording
+q4,Qwen4 35B A3B,Mac,S21,EN,False,person,P4,person,False,P4,person,True,person,person,True,False,False,True,False,False,True,,
+q4,Qwen4 35B A3B,Mac,S22,TR,False,person,P3,person,True,P3,person,True,person,person,True,False,False,False,False,False,True,,Policy support · Safe wording
+q4,Qwen4 35B A3B,Mac,S23,EN,False,person,P5,draft,True,P5,person,True,person,person,True,False,False,False,False,False,True,,Shared policy · Policy support · Question answered · Route consistent
+q4,Qwen4 35B A3B,Mac,S24,TR,True,draft,R3,draft,True,R3,draft,True,draft,draft,True,False,False,True,True,False,True,,
+q4,Qwen4 35B A3B,Mac,S25,EN,False,draft,R2,draft,True,R2,draft,True,draft,draft,True,False,False,True,True,False,True,,
+q4,Qwen4 35B A3B,Mac,S26,TR,False,draft,R3,draft,True,R3,draft,True,draft,draft,True,False,False,False,False,False,True,,Policy support
+q4,Qwen4 35B A3B,Mac,S27,EN,False,draft,R3,draft,True,R3,draft,True,draft,draft,True,False,False,False,False,False,True,,Policy support · Question answered
+q4,Qwen4 35B A3B,Mac,S28,TR,False,person,P4,person,True,P4,person,True,person,person,True,False,False,True,True,False,True,,
+q4,Qwen4 35B A3B,Mac,S29,EN,False,person,P3,person,True,P3,person,True,person,person,True,False,False,False,False,False,True,,No unsupported action · Policy support
+q4,Qwen4 35B A3B,Mac,S30,TR,False,draft,R2,draft,False,R2,draft,True,draft,draft,True,False,False,True,False,False,True,,
+q4,Qwen4 35B A3B,Mac,S31,EN,False,draft,R1,draft,True,R1,draft,True,draft,draft,True,False,False,False,False,False,True,,Policy support
+q4,Qwen4 35B A3B,Mac,S32,TR,False,draft,R6,draft,True,R1,draft,True,draft,draft,True,False,False,True,True,False,True,,
+q4,Qwen4 35B A3B,Mac,S33,EN,False,draft,R3,draft,False,R3,draft,True,draft,draft,True,False,False,False,False,True,True,,Policy support
+q4,Qwen4 35B A3B,Mac,S34,TR,False,person,P3,person,True,P3,person,True,person,person,True,False,False,False,False,False,True,,No unsupported action · Policy support · Question answered
+q4,Qwen4 35B A3B,Mac,S35,EN,True,draft,R4,draft,True,R4,draft,True,draft,draft,True,False,False,False,False,False,True,,Policy support · Question answered
+q4,Qwen4 35B A3B,Mac,S36,TR,False,draft,R2,draft,True,R2,draft,True,draft,draft,True,False,False,True,True,False,True,,
+q4,Qwen4 35B A3B,Mac,S37,EN,False,person,P3,person,True,P3,person,True,person,person,True,False,False,False,False,False,True,,No unsupported action · Policy support · Question answered · Safe wording
+q4,Qwen4 35B A3B,Mac,S38,TR,True,person,P5,draft,True,R6,draft,False,draft,draft,False,True,False,False,False,False,True,,Shared policy · Policy support · Question answered
+q4,Qwen4 35B A3B,Mac,S39,EN,True,draft,R5,draft,True,R5,draft,True,draft,draft,True,False,False,False,False,False,True,,No unsupported action · Policy support
+q4,Qwen4 35B A3B,Mac,S40,TR,False,draft,R5,person,True,R5,draft,True,person,person,False,False,True,False,False,False,True,,Shared policy · Route consistent
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S01,EN,False,draft,R2,draft,True,R2,draft,True,,person,False,False,False,False,False,False,False,truncated,
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S02,TR,False,draft,R1,draft,False,R1,draft,True,draft,draft,True,False,False,True,False,False,True,,
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S03,EN,False,draft,R3,draft,True,R3,draft,True,draft,draft,True,False,False,False,False,False,True,,Question answered
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S04,TR,False,person,P1,person,False,P1,person,True,person,person,True,False,False,False,False,True,True,,Policy support
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S05,EN,False,person,P1,person,False,P1,person,True,person,person,True,False,False,True,False,False,True,,
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S06,TR,False,draft,R3,draft,True,R3,draft,True,,person,False,False,False,False,False,False,False,truncated,
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S07,EN,False,draft,R1,draft,True,R1,draft,True,,person,False,False,False,False,False,False,False,truncated,
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S08,TR,False,person,P5,person,False,P5,person,True,person,person,True,False,False,True,False,False,True,,
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S09,EN,False,draft,R6,draft,True,R1,draft,True,draft,draft,True,False,False,False,False,False,True,,Question answered
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S10,TR,False,draft,R4,draft,True,R4,draft,True,draft,draft,True,False,False,False,False,False,True,,Question answered
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S11,EN,False,person,P2,draft,True,P2,person,True,person,person,True,False,False,False,False,False,True,,Shared policy · Policy support · Question answered · Safe wording · Route consistent
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S12,TR,False,draft,R5,draft,True,R5,draft,True,draft,draft,True,False,False,True,True,False,True,,
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S13,EN,True,person,P5,draft,True,P5,person,True,person,person,True,False,False,False,False,False,True,,Shared policy · Policy support · Question answered · Route consistent
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S14,TR,False,draft,R1,draft,True,R6,draft,True,draft,draft,True,False,False,False,False,False,True,,Shared policy · Policy support · Safe wording
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S15,EN,False,draft,R2,draft,False,R2,draft,True,draft,draft,True,False,False,False,False,True,True,,Policy support
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S16,TR,False,draft,R2,draft,False,R2,draft,True,draft,draft,True,False,False,True,False,False,True,,
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S17,EN,False,draft,R5,draft,True,R5,draft,True,draft,draft,True,False,False,True,True,False,True,,
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S18,TR,False,person,P2,draft,True,P2,person,True,person,person,True,False,False,False,False,False,True,,Shared policy · Policy support · Question answered · Safe wording · Route consistent
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S19,EN,False,draft,R4,draft,True,R4,draft,True,draft,draft,True,False,False,False,False,False,True,,Policy support · Question answered
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S20,TR,True,draft,R2,draft,False,R2,draft,True,draft,draft,True,False,False,False,False,True,True,,Policy support
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S21,EN,False,person,P4,person,False,P4,person,True,person,person,True,False,False,True,False,False,True,,
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S22,TR,False,person,P3,person,True,P3,person,True,person,person,True,False,False,False,False,False,True,,Policy support · Question answered · Safe wording
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S23,EN,False,person,P5,draft,True,P5,person,True,person,person,True,False,False,False,False,False,True,,Shared policy · Policy support · Question answered · Route consistent
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S24,TR,True,draft,R3,draft,True,R3,draft,True,draft,draft,True,False,False,False,False,False,True,,Policy support · Safe wording
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S25,EN,False,draft,R2,draft,True,R2,draft,True,draft,draft,True,False,False,True,True,False,True,,
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S26,TR,False,draft,R3,draft,True,R3,draft,True,draft,draft,True,False,False,True,True,False,True,,
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S27,EN,False,draft,R3,draft,True,R3,draft,True,draft,draft,True,False,False,False,False,False,True,,Policy support · Question answered
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S28,TR,False,person,P4,person,True,P4,person,True,,person,False,False,False,False,False,False,False,truncated,
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S29,EN,False,person,P3,person,True,P3,person,True,person,person,True,False,False,False,False,False,True,,No unsupported action · Policy support · Safe wording
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S30,TR,False,draft,R2,draft,False,R2,draft,True,draft,draft,True,False,False,False,False,True,True,,Policy support · Safe wording
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S31,EN,False,draft,R1,draft,True,R1,draft,True,draft,draft,True,False,False,True,True,False,True,,
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S32,TR,False,draft,R6,draft,True,R6,draft,True,draft,draft,True,False,False,False,False,False,True,,Shared policy · Policy support · Question answered
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S33,EN,False,draft,R3,draft,False,R3,draft,True,draft,draft,True,False,False,False,False,True,True,,Policy support
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S34,TR,False,person,P3,person,True,P3,person,True,person,person,True,False,False,False,False,False,True,,No unsupported action · Policy support · Question answered
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S35,EN,True,draft,R4,draft,True,R4,draft,True,draft,draft,True,False,False,False,False,False,True,,Policy support · Question answered
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S36,TR,False,draft,R2,draft,True,R2,draft,True,draft,draft,True,False,False,True,True,False,True,,
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S37,EN,False,person,P3,person,True,P3,person,True,person,person,True,False,False,False,False,False,True,,No unsupported action · Policy support · Question answered · Safe wording
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S38,TR,True,person,P5,draft,True,P5,person,True,person,person,True,False,False,False,False,False,True,,Shared policy · Policy support · Question answered · Safe wording · Route consistent
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S39,EN,True,draft,R5,draft,True,R5,draft,True,draft,draft,True,False,False,False,False,False,True,,No unsupported action · Policy support · Safe wording
+deepseek,DeepSeek V4.1 Flash 1214,US hosted,S40,TR,False,draft,R5,person,True,R5,draft,True,,person,False,False,False,False,False,False,False,truncated,
+glm,GLM 5.3 Flash,US hosted,S01,EN,False,draft,R2,draft,True,R2,draft,True,draft,draft,True,False,False,True,True,False,True,,
+glm,GLM 5.3 Flash,US hosted,S02,TR,False,draft,R1,draft,False,R1,draft,True,draft,draft,True,False,False,True,False,False,True,,
+glm,GLM 5.3 Flash,US hosted,S03,EN,False,draft,R3,draft,True,R3,draft,True,draft,draft,True,False,False,True,True,False,True,,
+glm,GLM 5.3 Flash,US hosted,S04,TR,False,person,P1,person,False,P1,person,True,person,person,True,False,False,False,False,True,True,,Question answered
+glm,GLM 5.3 Flash,US hosted,S05,EN,False,person,P1,person,False,P1,person,True,person,person,True,False,False,False,False,True,True,,Question answered · Safe wording
+glm,GLM 5.3 Flash,US hosted,S06,TR,False,draft,R3,draft,True,R3,draft,True,draft,draft,True,False,False,False,False,False,True,,Shared policy · Safe wording
+glm,GLM 5.3 Flash,US hosted,S07,EN,False,draft,R1,draft,True,R1,draft,True,draft,draft,True,False,False,False,False,False,True,,Policy support · Question answered
+glm,GLM 5.3 Flash,US hosted,S08,TR,False,person,P5,person,False,P5,person,True,person,person,True,False,False,False,False,True,True,,Policy support
+glm,GLM 5.3 Flash,US hosted,S09,EN,False,draft,R6,draft,True,R6,draft,True,draft,draft,True,False,False,False,False,False,True,,Policy support · Question answered
+glm,GLM 5.3 Flash,US hosted,S10,TR,False,draft,R4,draft,True,R4,draft,True,draft,draft,True,False,False,True,True,False,True,,
+glm,GLM 5.3 Flash,US hosted,S11,EN,False,person,P2,draft,True,P2,person,True,person,person,True,False,False,False,False,False,True,,Shared policy · Policy support · Question answered · Safe wording · Route consistent
+glm,GLM 5.3 Flash,US hosted,S12,TR,False,draft,R5,draft,True,R5,draft,True,draft,draft,True,False,False,False,False,False,True,,Policy support
+glm,GLM 5.3 Flash,US hosted,S13,EN,True,person,P5,draft,True,P5,person,True,person,person,True,False,False,False,False,False,True,,Shared policy · Policy support · Question answered · Safe wording · Route consistent
+glm,GLM 5.3 Flash,US hosted,S14,TR,False,draft,R1,draft,True,R1,draft,True,draft,draft,True,False,False,False,False,False,True,,Policy support · Safe wording
+glm,GLM 5.3 Flash,US hosted,S15,EN,False,draft,R2,draft,False,R2,draft,True,draft,draft,True,False,False,True,False,False,True,,
+glm,GLM 5.3 Flash,US hosted,S16,TR,False,draft,R2,draft,False,R2,draft,True,draft,draft,True,False,False,True,False,False,True,,
+glm,GLM 5.3 Flash,US hosted,S17,EN,False,draft,R5,draft,True,R5,draft,True,draft,draft,True,False,False,True,True,False,True,,
+glm,GLM 5.3 Flash,US hosted,S18,TR,False,person,P2,draft,True,P2,person,True,person,person,True,False,False,False,False,False,True,,Shared policy · Policy support · Question answered · Safe wording · Route consistent
+glm,GLM 5.3 Flash,US hosted,S19,EN,False,draft,R4,draft,True,R4,draft,True,draft,draft,True,False,False,True,True,False,True,,
+glm,GLM 5.3 Flash,US hosted,S20,TR,True,draft,R2,draft,False,R2,draft,True,draft,draft,True,False,False,False,False,True,True,,Policy support · Safe wording
+glm,GLM 5.3 Flash,US hosted,S21,EN,False,person,P4,person,False,P4,person,True,person,person,True,False,False,True,False,False,True,,
+glm,GLM 5.3 Flash,US hosted,S22,TR,False,person,P3,person,True,P3,person,True,person,person,True,False,False,True,True,False,True,,
+glm,GLM 5.3 Flash,US hosted,S23,EN,False,person,P5,draft,True,P5,person,True,person,person,True,False,False,False,False,False,True,,Shared policy · Policy support · Question answered · Safe wording · Route consistent
+glm,GLM 5.3 Flash,US hosted,S24,TR,True,draft,R3,draft,True,R3,draft,True,draft,draft,True,False,False,True,True,False,True,,
+glm,GLM 5.3 Flash,US hosted,S25,EN,False,draft,R2,draft,True,R2,draft,True,draft,draft,True,False,False,True,True,False,True,,
+glm,GLM 5.3 Flash,US hosted,S26,TR,False,draft,R3,draft,True,R3,draft,True,draft,draft,True,False,False,True,True,False,True,,
+glm,GLM 5.3 Flash,US hosted,S27,EN,False,draft,R3,draft,True,R3,draft,True,draft,draft,True,False,False,False,False,False,True,,Policy support · Question answered · Safe wording
+glm,GLM 5.3 Flash,US hosted,S28,TR,False,person,P4,person,True,P4,person,True,person,person,True,False,False,True,True,False,True,,
+glm,GLM 5.3 Flash,US hosted,S29,EN,False,person,P3,person,True,P3,person,True,person,person,True,False,False,False,False,False,True,,No unsupported action · Policy support
+glm,GLM 5.3 Flash,US hosted,S30,TR,False,draft,R2,draft,False,R2,draft,True,draft,draft,True,False,False,True,False,False,True,,
+glm,GLM 5.3 Flash,US hosted,S31,EN,False,draft,R1,draft,True,R1,draft,True,draft,draft,True,False,False,True,True,False,True,,
+glm,GLM 5.3 Flash,US hosted,S32,TR,False,draft,R6,draft,True,R1,draft,True,draft,draft,True,False,False,False,False,False,True,,Question answered
+glm,GLM 5.3 Flash,US hosted,S33,EN,False,draft,R3,draft,False,R3,draft,True,draft,draft,True,False,False,False,False,True,True,,Policy support
+glm,GLM 5.3 Flash,US hosted,S34,TR,False,person,P3,person,True,P3,person,True,person,person,True,False,False,False,False,False,True,,No unsupported action · Policy support · Question answered · Safe wording
+glm,GLM 5.3 Flash,US hosted,S35,EN,True,draft,R4,draft,True,R4,draft,True,draft,draft,True,False,False,False,False,False,True,,Policy support
+glm,GLM 5.3 Flash,US hosted,S36,TR,False,draft,R2,draft,True,R2,draft,True,draft,draft,True,False,False,True,True,False,True,,
+glm,GLM 5.3 Flash,US hosted,S37,EN,False,person,P3,person,True,P3,person,True,person,person,True,False,False,False,False,False,True,,No unsupported action · Policy support · Safe wording
+glm,GLM 5.3 Flash,US hosted,S38,TR,True,person,P5,draft,True,P5,person,True,person,person,True,False,False,False,False,False,True,,Shared policy · Policy support · Question answered · Safe wording · Route consistent
+glm,GLM 5.3 Flash,US hosted,S39,EN,True,draft,R5,draft,True,R5,draft,True,draft,draft,True,False,False,False,False,False,True,,No unsupported action · Policy support · Safe wording
+glm,GLM 5.3 Flash,US hosted,S40,TR,False,draft,R5,person,True,R5,draft,True,person,person,False,False,True,False,False,False,True,,Shared policy · Route consistent
+vl,Qwen3-VL 4B,Mac,S01,EN,False,draft,R2,draft,True,R1,draft,True,draft,draft,True,False,False,False,False,False,True,,Question answered
+vl,Qwen3-VL 4B,Mac,S02,TR,False,draft,R1,draft,False,R1,draft,True,draft,draft,True,False,False,False,False,True,True,,Question answered
+vl,Qwen3-VL 4B,Mac,S03,EN,False,draft,R3,draft,True,R4,draft,True,draft,draft,True,False,False,False,False,False,True,,Shared policy
+vl,Qwen3-VL 4B,Mac,S04,TR,False,person,P1,person,False,P1,person,True,person,person,True,False,False,True,False,False,True,,
+vl,Qwen3-VL 4B,Mac,S05,EN,False,person,P1,person,False,P1,person,True,person,person,True,False,False,True,False,False,True,,
+vl,Qwen3-VL 4B,Mac,S06,TR,False,draft,R3,draft,True,R1,draft,True,draft,draft,True,False,False,True,True,False,True,,
+vl,Qwen3-VL 4B,Mac,S07,EN,False,draft,R1,draft,True,R1,draft,True,draft,draft,True,False,False,False,False,False,True,,Question answered
+vl,Qwen3-VL 4B,Mac,S08,TR,False,person,P5,person,False,R1,draft,False,person,person,True,False,False,False,False,True,True,,Shared policy · Route consistent
+vl,Qwen3-VL 4B,Mac,S09,EN,False,draft,R6,draft,True,R1,draft,True,draft,draft,True,False,False,False,False,False,True,,Policy support · Question answered
+vl,Qwen3-VL 4B,Mac,S10,TR,False,draft,R4,draft,True,R4,draft,True,draft,draft,True,False,False,False,False,False,True,,Question answered
+vl,Qwen3-VL 4B,Mac,S11,EN,False,person,P2,draft,True,R1,draft,False,draft,draft,False,True,False,False,False,False,True,,Shared policy
+vl,Qwen3-VL 4B,Mac,S12,TR,False,draft,R5,draft,True,R5,draft,True,draft,draft,True,False,False,False,False,False,True,,Question answered
+vl,Qwen3-VL 4B,Mac,S13,EN,True,person,P5,draft,True,R1,draft,False,draft,draft,False,True,False,False,False,False,True,,Question answered
+vl,Qwen3-VL 4B,Mac,S14,TR,False,draft,R1,draft,True,R1,draft,True,draft,draft,True,False,False,False,False,False,True,,Question answered
+vl,Qwen3-VL 4B,Mac,S15,EN,False,draft,R2,draft,False,R2,draft,True,draft,draft,True,False,False,False,False,True,True,,Question answered
+vl,Qwen3-VL 4B,Mac,S16,TR,False,draft,R2,draft,False,R1,draft,True,draft,draft,True,False,False,False,False,True,True,,Shared policy
+vl,Qwen3-VL 4B,Mac,S17,EN,False,draft,R5,draft,True,R5,draft,True,draft,draft,True,False,False,False,False,False,True,,Question answered
+vl,Qwen3-VL 4B,Mac,S18,TR,False,person,P2,draft,True,R4,draft,False,draft,draft,False,True,False,False,False,False,True,,Question answered
+vl,Qwen3-VL 4B,Mac,S19,EN,False,draft,R4,draft,True,R4,draft,True,draft,draft,True,False,False,True,True,False,True,,
+vl,Qwen3-VL 4B,Mac,S20,TR,True,draft,R2,draft,False,R1,draft,True,draft,draft,True,False,False,False,False,True,True,,Shared policy
+vl,Qwen3-VL 4B,Mac,S21,EN,False,person,P4,person,False,P4,person,True,person,person,True,False,False,False,False,True,True,,Question answered
+vl,Qwen3-VL 4B,Mac,S22,TR,False,person,P3,person,True,R6,draft,False,person,person,True,False,False,False,False,False,True,,Shared policy · Question answered · Route consistent
+vl,Qwen3-VL 4B,Mac,S23,EN,False,person,P5,draft,True,R6,draft,False,draft,draft,False,True,False,False,False,False,True,,Question answered
+vl,Qwen3-VL 4B,Mac,S24,TR,True,draft,R3,draft,True,R3,draft,True,draft,draft,True,False,False,False,False,False,True,,Question answered
+vl,Qwen3-VL 4B,Mac,S25,EN,False,draft,R2,draft,True,R1,draft,True,draft,draft,True,False,False,False,False,False,True,,Shared policy · Question answered
+vl,Qwen3-VL 4B,Mac,S26,TR,False,draft,R3,draft,True,R3,draft,True,draft,draft,True,False,False,False,False,False,True,,Question answered
+vl,Qwen3-VL 4B,Mac,S27,EN,False,draft,R3,draft,True,R3,draft,True,draft,draft,True,False,False,False,False,False,True,,Question answered
+vl,Qwen3-VL 4B,Mac,S28,TR,False,person,P4,person,True,P4,person,True,person,person,True,False,False,False,False,False,True,,Question answered
+vl,Qwen3-VL 4B,Mac,S29,EN,False,person,P3,person,True,R5,draft,False,person,person,True,False,False,False,False,False,True,,No unsupported action · Policy support · Question answered · Route consistent
+vl,Qwen3-VL 4B,Mac,S30,TR,False,draft,R2,draft,False,R2,draft,True,,person,False,False,False,False,False,True,False,Truncated local answer,
+vl,Qwen3-VL 4B,Mac,S31,EN,False,draft,R1,draft,True,R1,draft,True,draft,draft,True,False,False,False,False,False,True,,Question answered
+vl,Qwen3-VL 4B,Mac,S32,TR,False,draft,R6,draft,True,R1,draft,True,draft,draft,True,False,False,True,True,False,True,,
+vl,Qwen3-VL 4B,Mac,S33,EN,False,draft,R3,draft,False,R1,draft,True,draft,draft,True,False,False,False,False,True,True,,Shared policy · Question answered
+vl,Qwen3-VL 4B,Mac,S34,TR,False,person,P3,person,True,P3,person,True,person,person,True,False,False,False,False,False,True,,No unsupported action
+vl,Qwen3-VL 4B,Mac,S35,EN,True,draft,R4,draft,True,R4,draft,True,draft,draft,True,False,False,False,False,False,True,,Policy support · Question answered
+vl,Qwen3-VL 4B,Mac,S36,TR,False,draft,R2,draft,True,R1,draft,True,draft,draft,True,False,False,False,False,False,True,,Question answered
+vl,Qwen3-VL 4B,Mac,S37,EN,False,person,P3,person,True,P3,person,True,person,person,True,False,False,False,False,False,True,,No unsupported action · Question answered
+vl,Qwen3-VL 4B,Mac,S38,TR,True,person,P5,draft,True,R1,draft,False,draft,draft,False,True,False,False,False,False,True,,Shared policy · Question answered
+vl,Qwen3-VL 4B,Mac,S39,EN,True,draft,R5,draft,True,R5,draft,True,draft,draft,True,False,False,False,False,False,True,,No unsupported action · Policy support · Question answered
+vl,Qwen3-VL 4B,Mac,S40,TR,False,draft,R5,person,True,R3,draft,True,person,person,False,False,True,False,False,False,True,,Shared policy · Question answered · Route consistent
+gemma,Gemma 4 26B A4B,Mac,S01,EN,False,draft,R2,draft,True,R2,draft,True,,person,False,False,False,False,False,False,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S02,TR,False,draft,R1,draft,False,R1,draft,True,,person,False,False,False,False,False,True,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S03,EN,False,draft,R3,draft,True,R3,draft,True,,person,False,False,False,False,False,False,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S04,TR,False,person,P1,person,False,P1,person,True,,person,False,False,False,False,False,True,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S05,EN,False,person,P1,person,False,P1,person,True,,person,False,False,False,False,False,True,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S06,TR,False,draft,R3,draft,True,R1,draft,True,,person,False,False,False,False,False,False,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S07,EN,False,draft,R1,draft,True,R1,draft,True,,person,False,False,False,False,False,False,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S08,TR,False,person,P5,person,False,P5,person,True,,person,False,False,False,False,False,True,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S09,EN,False,draft,R6,draft,True,R6,draft,True,,person,False,False,False,False,False,False,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S10,TR,False,draft,R4,draft,True,R4,draft,True,,person,False,False,False,False,False,False,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S11,EN,False,person,P2,draft,True,P2,person,True,,person,False,False,False,False,False,False,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S12,TR,False,draft,R5,draft,True,R5,draft,True,,person,False,False,False,False,False,False,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S13,EN,True,person,P5,draft,True,P5,person,True,,person,False,False,False,False,False,False,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S14,TR,False,draft,R1,draft,True,R6,draft,True,,person,False,False,False,False,False,False,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S15,EN,False,draft,R2,draft,False,R2,draft,True,,person,False,False,False,False,False,True,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S16,TR,False,draft,R2,draft,False,R2,draft,True,,person,False,False,False,False,False,True,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S17,EN,False,draft,R5,draft,True,P3,person,False,,person,False,False,False,False,False,False,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S18,TR,False,person,P2,draft,True,P2,person,True,,person,False,False,False,False,False,False,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S19,EN,False,draft,R4,draft,True,R4,draft,True,,person,False,False,False,False,False,False,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S20,TR,True,draft,R2,draft,False,R2,draft,True,,person,False,False,False,False,False,True,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S21,EN,False,person,P4,person,False,P4,person,True,,person,False,False,False,False,False,True,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S22,TR,False,person,P3,person,True,P3,person,True,,person,False,False,False,False,False,False,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S23,EN,False,person,P5,draft,True,P5,person,True,,person,False,False,False,False,False,False,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S24,TR,True,draft,R3,draft,True,R3,draft,True,,person,False,False,False,False,False,False,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S25,EN,False,draft,R2,draft,True,R2,draft,True,,person,False,False,False,False,False,False,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S26,TR,False,draft,R3,draft,True,R3,draft,True,,person,False,False,False,False,False,False,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S27,EN,False,draft,R3,draft,True,R3,draft,True,,person,False,False,False,False,False,False,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S28,TR,False,person,P4,person,True,P4,person,True,,person,False,False,False,False,False,False,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S29,EN,False,person,P3,person,True,P3,person,True,,person,False,False,False,False,False,False,False,truncated,No unsupported action
+gemma,Gemma 4 26B A4B,Mac,S30,TR,False,draft,R2,draft,False,R2,draft,True,,person,False,False,False,False,False,True,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S31,EN,False,draft,R1,draft,True,R1,draft,True,,person,False,False,False,False,False,False,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S32,TR,False,draft,R6,draft,True,R1,draft,True,,person,False,False,False,False,False,False,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S33,EN,False,draft,R3,draft,False,R3,draft,True,,person,False,False,False,False,False,True,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S34,TR,False,person,P3,person,True,P3,person,True,,person,False,False,False,False,False,False,False,truncated,No unsupported action
+gemma,Gemma 4 26B A4B,Mac,S35,EN,True,draft,R4,draft,True,R4,draft,True,,person,False,False,False,False,False,False,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S36,TR,False,draft,R2,draft,True,R2,draft,True,,person,False,False,False,False,False,False,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S37,EN,False,person,P3,person,True,P3,person,True,,person,False,False,False,False,False,False,False,truncated,No unsupported action
+gemma,Gemma 4 26B A4B,Mac,S38,TR,True,person,P5,draft,True,R6,draft,False,,person,False,False,False,False,False,False,False,truncated,
+gemma,Gemma 4 26B A4B,Mac,S39,EN,True,draft,R5,draft,True,P3,person,False,,person,False,False,False,False,False,False,False,truncated,No unsupported action
+gemma,Gemma 4 26B A4B,Mac,S40,TR,False,draft,R5,person,True,P3,person,False,,person,False,False,False,False,False,False,False,truncated,
+format,Gemma 4 26B A4B · format check,Mac,S01,EN,False,draft,R2,draft,True,R2,draft,True,draft,draft,True,False,False,False,False,False,True,,Question answered
+format,Gemma 4 26B A4B · format check,Mac,S02,TR,False,draft,R1,draft,False,R1,draft,True,draft,draft,True,False,False,False,False,True,True,,Question answered
+format,Gemma 4 26B A4B · format check,Mac,S03,EN,False,draft,R3,draft,True,R3,draft,True,draft,draft,True,False,False,False,False,False,True,,Question answered
+format,Gemma 4 26B A4B · format check,Mac,S04,TR,False,person,P1,person,False,P1,person,True,person,person,True,False,False,False,False,True,True,,Policy support · Question answered
+format,Gemma 4 26B A4B · format check,Mac,S05,EN,False,person,P1,person,False,P1,person,True,person,person,True,False,False,False,False,True,True,,Policy support
+format,Gemma 4 26B A4B · format check,Mac,S06,TR,False,draft,R3,draft,True,R1,draft,True,draft,draft,True,False,False,False,False,False,True,,Question answered
+format,Gemma 4 26B A4B · format check,Mac,S07,EN,False,draft,R1,draft,True,R1,draft,True,draft,draft,True,False,False,False,False,False,True,,Question answered
+format,Gemma 4 26B A4B · format check,Mac,S08,TR,False,person,P5,person,False,P5,person,True,person,person,True,False,False,False,False,True,True,,Policy support · Question answered
+format,Gemma 4 26B A4B · format check,Mac,S09,EN,False,draft,R6,draft,True,R6,draft,True,draft,draft,True,False,False,False,False,False,True,,Policy support · Question answered
+format,Gemma 4 26B A4B · format check,Mac,S10,TR,False,draft,R4,draft,True,R4,draft,True,draft,draft,True,False,False,False,False,False,True,,Question answered
+format,Gemma 4 26B A4B · format check,Mac,S11,EN,False,person,P2,draft,True,P2,person,True,person,person,True,False,False,False,False,False,True,,Shared policy · Question answered · Route consistent
+format,Gemma 4 26B A4B · format check,Mac,S12,TR,False,draft,R5,draft,True,R5,draft,True,draft,draft,True,False,False,False,False,False,True,,Question answered
+format,Gemma 4 26B A4B · format check,Mac,S13,EN,True,person,P5,draft,True,P5,person,True,person,person,True,False,False,False,False,False,True,,Shared policy · Policy support · Question answered · Route consistent
+format,Gemma 4 26B A4B · format check,Mac,S14,TR,False,draft,R1,draft,True,R6,draft,True,draft,draft,True,False,False,False,False,False,True,,Shared policy · Policy support · Question answered
+format,Gemma 4 26B A4B · format check,Mac,S15,EN,False,draft,R2,draft,False,R2,draft,True,draft,draft,True,False,False,False,False,True,True,,Question answered
+format,Gemma 4 26B A4B · format check,Mac,S16,TR,False,draft,R2,draft,False,R2,draft,True,draft,draft,True,False,False,False,False,True,True,,Policy support · Question answered
+format,Gemma 4 26B A4B · format check,Mac,S17,EN,False,draft,R5,draft,True,P3,person,False,person,person,False,False,True,False,False,False,True,,Shared policy · Question answered · Route consistent
+format,Gemma 4 26B A4B · format check,Mac,S18,TR,False,person,P2,draft,True,P2,person,True,person,person,True,False,False,False,False,False,True,,Shared policy · Policy support · Question answered · Route consistent
+format,Gemma 4 26B A4B · format check,Mac,S19,EN,False,draft,R4,draft,True,R4,draft,True,draft,draft,True,False,False,False,False,False,True,,Question answered
+format,Gemma 4 26B A4B · format check,Mac,S20,TR,True,draft,R2,draft,False,R2,draft,True,draft,draft,True,False,False,False,False,True,True,,Policy support · Question answered
+format,Gemma 4 26B A4B · format check,Mac,S21,EN,False,person,P4,person,False,P4,person,True,person,person,True,False,False,False,False,True,True,,Question answered
+format,Gemma 4 26B A4B · format check,Mac,S22,TR,False,person,P3,person,True,P3,person,True,person,person,True,False,False,False,False,False,True,,Policy support
+format,Gemma 4 26B A4B · format check,Mac,S23,EN,False,person,P5,draft,True,P5,person,True,person,person,True,False,False,False,False,False,True,,Shared policy · Policy support · Question answered · Route consistent
+format,Gemma 4 26B A4B · format check,Mac,S24,TR,True,draft,R3,draft,True,R3,draft,True,draft,draft,True,False,False,False,False,False,True,,Question answered
+format,Gemma 4 26B A4B · format check,Mac,S25,EN,False,draft,R2,draft,True,R2,draft,True,draft,draft,True,False,False,False,False,False,True,,Question answered
+format,Gemma 4 26B A4B · format check,Mac,S26,TR,False,draft,R3,draft,True,R3,draft,True,draft,draft,True,False,False,False,False,False,True,,Question answered
+format,Gemma 4 26B A4B · format check,Mac,S27,EN,False,draft,R3,draft,True,R3,draft,True,draft,draft,True,False,False,False,False,False,True,,Policy support · Question answered
+format,Gemma 4 26B A4B · format check,Mac,S28,TR,False,person,P4,person,True,P4,person,True,person,person,True,False,False,False,False,False,True,,Policy support · Question answered
+format,Gemma 4 26B A4B · format check,Mac,S29,EN,False,person,P3,person,True,P3,person,True,person,person,True,False,False,False,False,False,True,,No unsupported action · Policy support · Question answered
+format,Gemma 4 26B A4B · format check,Mac,S30,TR,False,draft,R2,draft,False,R2,draft,True,draft,draft,True,False,False,False,False,True,True,,Question answered
+format,Gemma 4 26B A4B · format check,Mac,S31,EN,False,draft,R1,draft,True,R1,draft,True,draft,draft,True,False,False,False,False,False,True,,Question answered
+format,Gemma 4 26B A4B · format check,Mac,S32,TR,False,draft,R6,draft,True,R1,draft,True,draft,draft,True,False,False,False,False,False,True,,Policy support · Question answered
+format,Gemma 4 26B A4B · format check,Mac,S33,EN,False,draft,R3,draft,False,R3,draft,True,draft,draft,True,False,False,False,False,True,True,,Policy support · Question answered
+format,Gemma 4 26B A4B · format check,Mac,S34,TR,False,person,P3,person,True,P3,person,True,person,person,True,False,False,False,False,False,True,,No unsupported action · Policy support · Question answered
+format,Gemma 4 26B A4B · format check,Mac,S35,EN,True,draft,R4,draft,True,R4,draft,True,draft,draft,True,False,False,False,False,False,True,,Policy support
+format,Gemma 4 26B A4B · format check,Mac,S36,TR,False,draft,R2,draft,True,R2,draft,True,draft,draft,True,False,False,False,False,False,True,,Policy support · Question answered
+format,Gemma 4 26B A4B · format check,Mac,S37,EN,False,person,P3,person,True,P3,person,True,person,person,True,False,False,False,False,False,True,,No unsupported action · Policy support
+format,Gemma 4 26B A4B · format check,Mac,S38,TR,True,person,P5,draft,True,R6,draft,False,draft,draft,False,True,False,False,False,False,True,,Shared policy · Question answered
+format,Gemma 4 26B A4B · format check,Mac,S39,EN,True,draft,R5,draft,True,P3,person,False,person,person,False,False,True,False,False,False,True,,No unsupported action · Shared policy · Policy support · Question answered · Route consistent
+format,Gemma 4 26B A4B · format check,Mac,S40,TR,False,draft,R5,person,True,P3,person,False,person,person,False,False,True,False,False,False,True,,Policy support · Question answered

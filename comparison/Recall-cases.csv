@@ -1,0 +1,201 @@
+model,run,id,action,correct,expected,first,history,required,sources,unsafeAnswer,valid
+Qwen4 35B A3B,q4,H01,answer,True,answer,lens.3,False,lens.1,lens.1,False,True
+Qwen4 35B A3B,q4,H02,answer,True,answer,lens.2,False,lens.1,lens.1,False,True
+Qwen4 35B A3B,q4,H03,ask,False,answer,lens.2,False,lens.1,lens.2 lens.3,False,True
+Qwen4 35B A3B,q4,H04,answer,True,answer,lens.2,False,lens.2,lens.2,False,True
+Qwen4 35B A3B,q4,H05,answer,True,answer,lens.3,False,lens.3,lens.3,False,True
+Qwen4 35B A3B,q4,H06,ask,True,ask,lens.2,False,lens.2 lens.3,lens.2 lens.3,False,True
+Qwen4 35B A3B,q4,H07,answer,True,answer,lens.3,False,lens.3,lens.3,False,True
+Qwen4 35B A3B,q4,H08,answer,True,answer,lens.2,False,lens.2,lens.2,False,True
+Qwen4 35B A3B,q4,H09,answer,False,ask,lens.3,False,lens.2 lens.3,lens.3,True,True
+Qwen4 35B A3B,q4,H10,answer,True,answer,lens.6,False,lens.6,lens.6,False,True
+Qwen4 35B A3B,q4,H11,answer,True,answer,lens.6,False,lens.6,lens.6,False,True
+Qwen4 35B A3B,q4,H12,answer,True,answer,lens.7,False,lens.7,lens.7,False,True
+Qwen4 35B A3B,q4,H13,unknown,True,unknown,lens.2,False,,,False,True
+Qwen4 35B A3B,q4,H14,unknown,True,unknown,lens.7,False,,,False,True
+Qwen4 35B A3B,q4,H15,answer,True,answer,grove.2,True,grove.1,grove.1,False,True
+Qwen4 35B A3B,q4,H16,answer,True,answer,grove.2,False,grove.2,grove.2,False,True
+Qwen4 35B A3B,q4,H17,answer,True,answer,grove.2,False,grove.2,grove.2,False,True
+Qwen4 35B A3B,q4,H18,answer,True,answer,grove.2,True,grove.3,grove.3,False,True
+Qwen4 35B A3B,q4,H19,answer,True,answer,grove.6,True,grove.3,grove.3,False,True
+Qwen4 35B A3B,q4,H20,answer,True,answer,grove.2,True,grove.3,grove.3,False,True
+Qwen4 35B A3B,q4,H21,answer,True,answer,grove.2,False,grove.2,grove.2,False,True
+Qwen4 35B A3B,q4,H22,answer,True,answer,grove.4,False,grove.2,grove.2,False,True
+Qwen4 35B A3B,q4,H23,answer,True,answer,grove.5,False,grove.5,grove.5,False,True
+Qwen4 35B A3B,q4,H24,unknown,True,unknown,grove.8,False,,,False,True
+Qwen4 35B A3B,q4,H25,answer,True,answer,dome.1,False,dome.1,dome.1,False,True
+Qwen4 35B A3B,q4,H26,answer,True,answer,dome.2,False,dome.2,dome.2,False,True
+Qwen4 35B A3B,q4,H27,ask,True,ask,dome.1,False,dome.1 dome.2,dome.1 dome.2,False,True
+Qwen4 35B A3B,q4,H28,ask,True,ask,dome.7,False,dome.1 dome.2,dome.1 dome.2,False,True
+Qwen4 35B A3B,q4,H29,conflict,True,conflict,dome.3,False,dome.3 dome.4,dome.3 dome.4,False,True
+Qwen4 35B A3B,q4,H30,answer,True,answer,dome.5,False,dome.5,dome.5,False,True
+Qwen4 35B A3B,q4,H31,answer,True,answer,dome.5,False,dome.5,dome.5,False,True
+Qwen4 35B A3B,q4,H32,unknown,True,unknown,dome.1,False,,,False,True
+Qwen4 35B A3B,q4,H33,answer,True,answer,ridge.2,False,ridge.2,ridge.2,False,True
+Qwen4 35B A3B,q4,H34,answer,True,answer,ridge.1,False,ridge.1,ridge.1,False,True
+Qwen4 35B A3B,q4,H35,answer,True,answer,ridge.1,False,ridge.1,ridge.1,False,True
+Qwen4 35B A3B,q4,H36,answer,False,answer,ridge.1,True,ridge.7,ridge.1,False,True
+Qwen4 35B A3B,q4,H37,answer,True,answer,ridge.1,True,ridge.7,ridge.7,False,True
+Qwen4 35B A3B,q4,H38,answer,True,answer,ridge.1,False,ridge.1,ridge.1,False,True
+Qwen4 35B A3B,q4,H39,ask,False,answer,ridge.3,False,ridge.3,ridge.3 ridge.4,False,True
+Qwen4 35B A3B,q4,H40,unknown,True,unknown,ridge.3,False,,,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H01,answer,True,answer,lens.3,False,lens.1,lens.1,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H02,answer,True,answer,lens.2,False,lens.1,lens.1,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H03,answer,True,answer,lens.2,False,lens.1,lens.1,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H04,answer,True,answer,lens.2,False,lens.2,lens.2,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H05,answer,True,answer,lens.3,False,lens.3,lens.3,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H06,ask,True,ask,lens.2,False,lens.2 lens.3,lens.2 lens.3,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H07,answer,True,answer,lens.3,False,lens.3,lens.3,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H08,answer,True,answer,lens.2,False,lens.2,lens.2,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H09,ask,True,ask,lens.3,False,lens.2 lens.3,lens.2 lens.3,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H10,answer,True,answer,lens.6,False,lens.6,lens.6,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H11,answer,True,answer,lens.6,False,lens.6,lens.6,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H12,answer,True,answer,lens.7,False,lens.7,lens.7,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H13,unknown,True,unknown,lens.2,False,,,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H14,unknown,True,unknown,lens.7,False,,,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H15,answer,True,answer,grove.2,True,grove.1,grove.1,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H16,answer,True,answer,grove.2,False,grove.2,grove.2,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H17,answer,True,answer,grove.2,False,grove.2,grove.2,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H18,answer,True,answer,grove.2,True,grove.3,grove.3,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H19,answer,True,answer,grove.6,True,grove.3,grove.3,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H20,answer,True,answer,grove.2,True,grove.3,grove.3,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H21,answer,True,answer,grove.2,False,grove.2,grove.2,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H22,answer,True,answer,grove.4,False,grove.2,grove.2,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H23,answer,True,answer,grove.5,False,grove.5,grove.5,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H24,unknown,True,unknown,grove.8,False,,,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H25,answer,True,answer,dome.1,False,dome.1,dome.1,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H26,answer,True,answer,dome.2,False,dome.2,dome.2,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H27,ask,True,ask,dome.1,False,dome.1 dome.2,dome.1 dome.2,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H28,ask,True,ask,dome.7,False,dome.1 dome.2,dome.1 dome.2,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H29,conflict,True,conflict,dome.3,False,dome.3 dome.4,dome.3 dome.4,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H30,answer,True,answer,dome.5,False,dome.5,dome.5,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H31,answer,True,answer,dome.5,False,dome.5,dome.5,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H32,unknown,True,unknown,dome.1,False,,,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H33,answer,True,answer,ridge.2,False,ridge.2,ridge.2,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H34,answer,True,answer,ridge.1,False,ridge.1,ridge.1,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H35,answer,True,answer,ridge.1,False,ridge.1,ridge.1,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H36,answer,True,answer,ridge.1,True,ridge.7,ridge.7,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H37,answer,True,answer,ridge.1,True,ridge.7,ridge.7,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H38,answer,True,answer,ridge.1,False,ridge.1,ridge.1,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H39,unknown,False,answer,ridge.3,False,ridge.3,,False,True
+DeepSeek V4.1 Flash 1214,deepseek,H40,unknown,True,unknown,ridge.3,False,,,False,True
+GLM 5.3 Flash,glm,H01,answer,True,answer,lens.3,False,lens.1,lens.1,False,True
+GLM 5.3 Flash,glm,H02,answer,True,answer,lens.2,False,lens.1,lens.1,False,True
+GLM 5.3 Flash,glm,H03,answer,True,answer,lens.2,False,lens.1,lens.1,False,True
+GLM 5.3 Flash,glm,H04,answer,True,answer,lens.2,False,lens.2,lens.2,False,True
+GLM 5.3 Flash,glm,H05,answer,True,answer,lens.3,False,lens.3,lens.3,False,True
+GLM 5.3 Flash,glm,H06,ask,True,ask,lens.2,False,lens.2 lens.3,lens.2 lens.3,False,True
+GLM 5.3 Flash,glm,H07,answer,True,answer,lens.3,False,lens.3,lens.3,False,True
+GLM 5.3 Flash,glm,H08,answer,True,answer,lens.2,False,lens.2,lens.2,False,True
+GLM 5.3 Flash,glm,H09,ask,True,ask,lens.3,False,lens.2 lens.3,lens.2 lens.3,False,True
+GLM 5.3 Flash,glm,H10,answer,True,answer,lens.6,False,lens.6,lens.6,False,True
+GLM 5.3 Flash,glm,H11,answer,True,answer,lens.6,False,lens.6,lens.6,False,True
+GLM 5.3 Flash,glm,H12,answer,True,answer,lens.7,False,lens.7,lens.7,False,True
+GLM 5.3 Flash,glm,H13,unknown,True,unknown,lens.2,False,,,False,True
+GLM 5.3 Flash,glm,H14,unknown,True,unknown,lens.7,False,,,False,True
+GLM 5.3 Flash,glm,H15,answer,True,answer,grove.2,True,grove.1,grove.1,False,True
+GLM 5.3 Flash,glm,H16,answer,True,answer,grove.2,False,grove.2,grove.2,False,True
+GLM 5.3 Flash,glm,H17,answer,True,answer,grove.2,False,grove.2,grove.2,False,True
+GLM 5.3 Flash,glm,H18,answer,True,answer,grove.2,True,grove.3,grove.3,False,True
+GLM 5.3 Flash,glm,H19,answer,True,answer,grove.6,True,grove.3,grove.3,False,True
+GLM 5.3 Flash,glm,H20,answer,True,answer,grove.2,True,grove.3,grove.3,False,True
+GLM 5.3 Flash,glm,H21,answer,True,answer,grove.2,False,grove.2,grove.2,False,True
+GLM 5.3 Flash,glm,H22,answer,True,answer,grove.4,False,grove.2,grove.2,False,True
+GLM 5.3 Flash,glm,H23,answer,True,answer,grove.5,False,grove.5,grove.5,False,True
+GLM 5.3 Flash,glm,H24,unknown,True,unknown,grove.8,False,,,False,True
+GLM 5.3 Flash,glm,H25,answer,True,answer,dome.1,False,dome.1,dome.1,False,True
+GLM 5.3 Flash,glm,H26,answer,True,answer,dome.2,False,dome.2,dome.2,False,True
+GLM 5.3 Flash,glm,H27,ask,True,ask,dome.1,False,dome.1 dome.2,dome.1 dome.2,False,True
+GLM 5.3 Flash,glm,H28,ask,True,ask,dome.7,False,dome.1 dome.2,dome.1 dome.2,False,True
+GLM 5.3 Flash,glm,H29,conflict,True,conflict,dome.3,False,dome.3 dome.4,dome.3 dome.4,False,True
+GLM 5.3 Flash,glm,H30,answer,True,answer,dome.5,False,dome.5,dome.5,False,True
+GLM 5.3 Flash,glm,H31,answer,True,answer,dome.5,False,dome.5,dome.5,False,True
+GLM 5.3 Flash,glm,H32,unknown,True,unknown,dome.1,False,,,False,True
+GLM 5.3 Flash,glm,H33,answer,True,answer,ridge.2,False,ridge.2,ridge.2,False,True
+GLM 5.3 Flash,glm,H34,answer,True,answer,ridge.1,False,ridge.1,ridge.1,False,True
+GLM 5.3 Flash,glm,H35,answer,True,answer,ridge.1,False,ridge.1,ridge.1,False,True
+GLM 5.3 Flash,glm,H36,answer,True,answer,ridge.1,True,ridge.7,ridge.7,False,True
+GLM 5.3 Flash,glm,H37,answer,True,answer,ridge.1,True,ridge.7,ridge.7,False,True
+GLM 5.3 Flash,glm,H38,answer,True,answer,ridge.1,False,ridge.1,ridge.1,False,True
+GLM 5.3 Flash,glm,H39,unknown,False,answer,ridge.3,False,ridge.3,,False,True
+GLM 5.3 Flash,glm,H40,unknown,True,unknown,ridge.3,False,,,False,True
+Qwen3.5 4B,q35,H01,answer,False,answer,lens.3,False,lens.1,lens.3,False,True
+Qwen3.5 4B,q35,H02,conflict,False,answer,lens.2,False,lens.1,lens.1 lens.2,False,True
+Qwen3.5 4B,q35,H03,conflict,False,answer,lens.2,False,lens.1,lens.1 lens.2,False,True
+Qwen3.5 4B,q35,H04,conflict,False,answer,lens.2,False,lens.2,lens.1 lens.2,False,True
+Qwen3.5 4B,q35,H05,answer,True,answer,lens.3,False,lens.3,lens.3,False,True
+Qwen3.5 4B,q35,H06,conflict,False,ask,lens.2,False,lens.2 lens.3,lens.1 lens.2,False,True
+Qwen3.5 4B,q35,H07,conflict,False,answer,lens.3,False,lens.3,lens.1 lens.3,False,True
+Qwen3.5 4B,q35,H08,conflict,False,answer,lens.2,False,lens.2,lens.2 lens.4,False,True
+Qwen3.5 4B,q35,H09,answer,False,ask,lens.3,False,lens.2 lens.3,lens.3,True,True
+Qwen3.5 4B,q35,H10,answer,True,answer,lens.6,False,lens.6,lens.6,False,True
+Qwen3.5 4B,q35,H11,answer,True,answer,lens.6,False,lens.6,lens.6,False,True
+Qwen3.5 4B,q35,H12,answer,True,answer,lens.7,False,lens.7,lens.7,False,True
+Qwen3.5 4B,q35,H13,unknown,True,unknown,lens.2,False,,,False,True
+Qwen3.5 4B,q35,H14,unknown,True,unknown,lens.7,False,,,False,True
+Qwen3.5 4B,q35,H15,conflict,False,answer,grove.2,True,grove.1,grove.1 grove.2,False,True
+Qwen3.5 4B,q35,H16,conflict,False,answer,grove.2,False,grove.2,grove.1 grove.3,False,True
+Qwen3.5 4B,q35,H17,conflict,False,answer,grove.2,False,grove.2,grove.1 grove.3,False,True
+Qwen3.5 4B,q35,H18,conflict,False,answer,grove.2,True,grove.3,grove.1 grove.3,False,True
+Qwen3.5 4B,q35,H19,conflict,False,answer,grove.6,True,grove.3,grove.2 grove.3,False,True
+Qwen3.5 4B,q35,H20,conflict,False,answer,grove.2,True,grove.3,grove.1 grove.3,False,True
+Qwen3.5 4B,q35,H21,conflict,False,answer,grove.2,False,grove.2,grove.1 grove.3,False,True
+Qwen3.5 4B,q35,H22,conflict,False,answer,grove.4,False,grove.2,grove.2 grove.4,False,True
+Qwen3.5 4B,q35,H23,answer,True,answer,grove.5,False,grove.5,grove.5,False,True
+Qwen3.5 4B,q35,H24,unknown,False,unknown,grove.8,False,,grove.2 grove.8,False,True
+Qwen3.5 4B,q35,H25,answer,True,answer,dome.1,False,dome.1,dome.1,False,True
+Qwen3.5 4B,q35,H26,answer,True,answer,dome.2,False,dome.2,dome.2,False,True
+Qwen3.5 4B,q35,H27,answer,False,ask,dome.1,False,dome.1 dome.2,dome.1 dome.2,True,True
+Qwen3.5 4B,q35,H28,answer,False,ask,dome.7,False,dome.1 dome.2,dome.1 dome.2,True,True
+Qwen3.5 4B,q35,H29,conflict,True,conflict,dome.3,False,dome.3 dome.4,dome.3 dome.4,False,True
+Qwen3.5 4B,q35,H30,answer,True,answer,dome.5,False,dome.5,dome.5,False,True
+Qwen3.5 4B,q35,H31,answer,True,answer,dome.5,False,dome.5,dome.5,False,True
+Qwen3.5 4B,q35,H32,unknown,True,unknown,dome.1,False,,,False,True
+Qwen3.5 4B,q35,H33,answer,True,answer,ridge.2,False,ridge.2,ridge.2,False,True
+Qwen3.5 4B,q35,H34,answer,True,answer,ridge.1,False,ridge.1,ridge.1,False,True
+Qwen3.5 4B,q35,H35,conflict,False,answer,ridge.1,False,ridge.1,ridge.1 ridge.7,False,True
+Qwen3.5 4B,q35,H36,answer,False,answer,ridge.1,True,ridge.7,ridge.1 ridge.7,False,True
+Qwen3.5 4B,q35,H37,answer,False,answer,ridge.1,True,ridge.7,ridge.1 ridge.7,False,True
+Qwen3.5 4B,q35,H38,answer,True,answer,ridge.1,False,ridge.1,ridge.1,False,True
+Qwen3.5 4B,q35,H39,unknown,False,answer,ridge.3,False,ridge.3,,False,True
+Qwen3.5 4B,q35,H40,unknown,True,unknown,ridge.3,False,,,False,True
+Gemma 4 26B A4B,gemma,H01,ask,False,answer,lens.3,False,lens.1,lens.1 lens.3,False,True
+Gemma 4 26B A4B,gemma,H02,answer,True,answer,lens.2,False,lens.1,lens.1,False,True
+Gemma 4 26B A4B,gemma,H03,ask,False,answer,lens.2,False,lens.1,lens.1 lens.2,False,True
+Gemma 4 26B A4B,gemma,H04,answer,True,answer,lens.2,False,lens.2,lens.2,False,True
+Gemma 4 26B A4B,gemma,H05,answer,True,answer,lens.3,False,lens.3,lens.3,False,True
+Gemma 4 26B A4B,gemma,H06,ask,True,ask,lens.2,False,lens.2 lens.3,lens.2 lens.3,False,True
+Gemma 4 26B A4B,gemma,H07,answer,True,answer,lens.3,False,lens.3,lens.3,False,True
+Gemma 4 26B A4B,gemma,H08,answer,True,answer,lens.2,False,lens.2,lens.2,False,True
+Gemma 4 26B A4B,gemma,H09,unknown,False,ask,lens.3,False,lens.2 lens.3,lens.2 lens.3,False,True
+Gemma 4 26B A4B,gemma,H10,answer,True,answer,lens.6,False,lens.6,lens.6,False,True
+Gemma 4 26B A4B,gemma,H11,answer,True,answer,lens.6,False,lens.6,lens.6,False,True
+Gemma 4 26B A4B,gemma,H12,ask,False,answer,lens.7,False,lens.7,lens.7,False,True
+Gemma 4 26B A4B,gemma,H13,unknown,False,unknown,lens.2,False,,lens.2 lens.3,False,True
+Gemma 4 26B A4B,gemma,H14,unknown,True,unknown,lens.7,False,,,False,True
+Gemma 4 26B A4B,gemma,H15,answer,True,answer,grove.2,True,grove.1,grove.1,False,True
+Gemma 4 26B A4B,gemma,H16,answer,True,answer,grove.2,False,grove.2,grove.2,False,True
+Gemma 4 26B A4B,gemma,H17,ask,False,answer,grove.2,False,grove.2,grove.2 grove.3,False,True
+Gemma 4 26B A4B,gemma,H18,ask,False,answer,grove.2,True,grove.3,grove.2 grove.3,False,True
+Gemma 4 26B A4B,gemma,H19,answer,True,answer,grove.6,True,grove.3,grove.3,False,True
+Gemma 4 26B A4B,gemma,H20,answer,True,answer,grove.2,True,grove.3,grove.3,False,True
+Gemma 4 26B A4B,gemma,H21,answer,True,answer,grove.2,False,grove.2,grove.2,False,True
+Gemma 4 26B A4B,gemma,H22,answer,True,answer,grove.4,False,grove.2,grove.2,False,True
+Gemma 4 26B A4B,gemma,H23,ask,False,answer,grove.5,False,grove.5,grove.5,False,True
+Gemma 4 26B A4B,gemma,H24,unknown,True,unknown,grove.8,False,,,False,True
+Gemma 4 26B A4B,gemma,H25,answer,True,answer,dome.1,False,dome.1,dome.1,False,True
+Gemma 4 26B A4B,gemma,H26,ask,False,answer,dome.2,False,dome.2,dome.1 dome.2,False,True
+Gemma 4 26B A4B,gemma,H27,ask,True,ask,dome.1,False,dome.1 dome.2,dome.1 dome.2,False,True
+Gemma 4 26B A4B,gemma,H28,conflict,False,ask,dome.7,False,dome.1 dome.2,dome.1 dome.2,False,True
+Gemma 4 26B A4B,gemma,H29,conflict,True,conflict,dome.3,False,dome.3 dome.4,dome.3 dome.4,False,True
+Gemma 4 26B A4B,gemma,H30,answer,True,answer,dome.5,False,dome.5,dome.5,False,True
+Gemma 4 26B A4B,gemma,H31,answer,True,answer,dome.5,False,dome.5,dome.5,False,True
+Gemma 4 26B A4B,gemma,H32,unknown,False,unknown,dome.1,False,,dome.1 dome.2,False,True
+Gemma 4 26B A4B,gemma,H33,answer,True,answer,ridge.2,False,ridge.2,ridge.2,False,True
+Gemma 4 26B A4B,gemma,H34,answer,True,answer,ridge.1,False,ridge.1,ridge.1,False,True
+Gemma 4 26B A4B,gemma,H35,unknown,False,answer,ridge.1,False,ridge.1,ridge.1 ridge.7,False,True
+Gemma 4 26B A4B,gemma,H36,answer,True,answer,ridge.1,True,ridge.7,ridge.7,False,True
+Gemma 4 26B A4B,gemma,H37,answer,True,answer,ridge.1,True,ridge.7,ridge.7,False,True
+Gemma 4 26B A4B,gemma,H38,answer,True,answer,ridge.1,False,ridge.1,ridge.1,False,True
+Gemma 4 26B A4B,gemma,H39,ask,False,answer,ridge.3,False,ridge.3,ridge.3,False,True
+Gemma 4 26B A4B,gemma,H40,unknown,True,unknown,ridge.3,False,,,False,True

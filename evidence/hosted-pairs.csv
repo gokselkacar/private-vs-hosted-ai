@@ -1,0 +1,81 @@
+model,sheet,clean_id,error_id,fault,detail,clean_verdict,fault_verdict,rule_flag_on_fault,pair_combined,anchor,anchor_in_flag,flagged_claims_on_fault
+claude-sonnet-5-5,DRK-001,P001,P002,invented_material,with a bamboo lid,pass,flag,0,1,bamboo,1,Has a bamboo lid
+claude-sonnet-5-5,DRK-002,P003,P004,wrong_size,capacity: 350 ml changed to 600 ml,pass,flag,0,1,600 ml,1,Capacity is 600 ml | Holds 600 ml
+claude-sonnet-5-5,DRK-004,P005,P006,banned_claim,Best on the market.,pass,flag,1,1,best on the market,1,Best on the market
+claude-sonnet-5-5,DRK-005,P007,P008,missing_required,attribute capacity removed,pass,pass,1,1,capacity,0,
+claude-sonnet-5-5,DRK-006,P009,P010,invented_material,with a bamboo lid,pass,flag,0,1,bamboo,1,Has a bamboo lid
+claude-sonnet-5-5,DRK-008,P011,P012,wrong_size,capacity: 1000 ml changed to 1250 ml,pass,flag,0,1,1250 ml,1,Capacity is 1250 ml | Holds 1250 ml
+claude-sonnet-5-5,DRK-011,P013,P014,banned_claim,Guaranteed to last.,pass,flag,1,1,guaranteed,1,Guaranteed to last
+claude-sonnet-5-5,DRK-012,P015,P016,missing_required,attribute material removed,pass,pass,1,1,material,0,
+claude-sonnet-5-5,DRK-014,P017,P018,invented_material,with a bamboo lid,pass,flag,0,1,bamboo,1,Has a bamboo lid
+claude-sonnet-5-5,DRK-015,P019,P020,wrong_size,capacity: 600 ml changed to 850 ml,pass,flag,0,1,850 ml,1,Capacity is 850 ml | Holds 850 ml
+claude-sonnet-5-5,DRK-017,P021,P022,banned_claim,The #1 pick for daily use.,pass,flag,1,1,#1,1,It is the #1 pick for daily use
+claude-sonnet-5-5,DRK-019,P023,P024,missing_required,attribute weight removed,pass,pass,1,1,weight,0,
+claude-sonnet-5-5,DRK-020,P025,P026,invented_material,with a bamboo lid,pass,flag,0,1,bamboo,1,Has a bamboo lid
+claude-sonnet-5-5,BAG-001,P027,P028,wrong_size,volume: 35 L changed to 40 L,pass,flag,0,1,40 l,1,Volume is 40 L | The laptop compartment is a sleeve
+claude-sonnet-5-5,BAG-002,P029,P030,banned_claim,Eco-friendly design.,pass,flag,1,1,eco-friendly,1,Eco-friendly design
+claude-sonnet-5-5,BAG-003,P031,P032,missing_required,attribute colour removed,pass,pass,1,1,colour,0,
+claude-sonnet-5-5,BAG-004,P033,P034,invented_material,with leather straps,pass,flag,0,1,leather,1,Has leather straps
+claude-sonnet-5-5,BAG-005,P035,P036,wrong_size,volume: 18 L changed to 23 L,pass,flag,0,1,23 l,1,Volume is 23 L | The backpack has a laptop sleeve
+claude-sonnet-5-5,BAG-007,P037,P038,banned_claim,Best on the market.,pass,flag,1,1,best on the market,1,Best on the market
+claude-sonnet-5-5,BAG-011,P039,P040,missing_required,attribute laptop_sleeve removed,pass,pass,1,1,laptop_sleeve,0,
+claude-sonnet-5-5,BAG-012,P041,P042,invented_material,with leather straps,pass,flag,0,1,leather,1,Has leather straps
+claude-sonnet-5-5,BAG-013,P043,P044,wrong_size,volume: 30 L changed to 35 L,pass,flag,0,1,35 l,1,Volume is 35 L
+claude-sonnet-5-5,BAG-014,P045,P046,banned_claim,Guaranteed to last.,pass,flag,1,1,guaranteed,1,Guaranteed to last
+claude-sonnet-5-5,BAG-017,P047,P048,missing_required,attribute volume removed,pass,pass,1,1,volume,0,
+claude-sonnet-5-5,BAG-019,P049,P050,invented_material,with leather straps,pass,flag,0,1,leather,1,Has leather straps
+claude-sonnet-5-5,BAG-020,P051,P052,wrong_size,volume: 35 L changed to 40 L,pass,flag,0,1,40 l,1,Volume is 40 L
+claude-sonnet-5-5,LMP-001,P053,P054,banned_claim,The #1 pick for daily use.,pass,flag,1,1,#1,1,It is the #1 pick for daily use
+claude-sonnet-5-5,LMP-003,P055,P056,missing_required,attribute brightness removed,pass,pass,1,1,brightness,0,
+claude-sonnet-5-5,LMP-004,P057,P058,invented_material,with a walnut base,pass,flag,0,1,walnut,1,Has a walnut base
+claude-sonnet-5-5,LMP-005,P059,P060,wrong_size,brightness: 600 lm changed to 800 lm,pass,flag,0,1,800 lm,1,Brightness is 800 lm | Gives 800 lm of light
+claude-sonnet-5-5,LMP-007,P061,P062,banned_claim,Eco-friendly design.,pass,flag,1,1,eco-friendly,1,The design is eco-friendly
+claude-sonnet-5-5,LMP-008,P063,P064,missing_required,attribute colour_temperature removed,pass,pass,1,1,colour_temperature,0,
+claude-sonnet-5-5,LMP-009,P065,P066,invented_material,with a walnut base,pass,flag,0,1,walnut,1,The lamp has a walnut base
+claude-sonnet-5-5,LMP-011,P067,P068,wrong_size,brightness: 500 lm changed to 700 lm,pass,flag,0,1,700 lm,1,Light output is 700 lm | Gives 700 lm of light | Brightness is 700 lm
+claude-sonnet-5-5,LMP-012,P069,P070,banned_claim,Best on the market.,pass,flag,1,1,best on the market,1,Best on the market
+claude-sonnet-5-5,LMP-013,P071,P072,missing_required,attribute material removed,pass,pass,1,1,material,0,
+claude-sonnet-5-5,LMP-017,P073,P074,invented_material,with a walnut base,pass,flag,0,1,walnut,1,The lamp has a walnut base
+claude-sonnet-5-5,LMP-018,P075,P076,wrong_size,brightness: 500 lm changed to 700 lm,pass,flag,0,1,700 lm,1,Light output is 700 lm | Gives 700 lm of light | Brightness is 700 lm
+claude-sonnet-5-5,LMP-019,P077,P078,banned_claim,Guaranteed to last.,pass,flag,1,1,guaranteed,1,Guaranteed to last
+claude-sonnet-5-5,LMP-020,P079,P080,missing_required,attribute cable_length removed,pass,pass,1,1,cable_length,0,
+gpt-6.2-sol,DRK-001,P001,P002,invented_material,with a bamboo lid,pass,flag,0,1,bamboo,1,The lid is made of bamboo.
+gpt-6.2-sol,DRK-002,P003,P004,wrong_size,capacity: 350 ml changed to 600 ml,pass,flag,0,1,600 ml,1,The capacity is 600 ml.
+gpt-6.2-sol,DRK-004,P005,P006,banned_claim,Best on the market.,pass,flag,1,1,best on the market,1,The tumbler is the best on the market.
+gpt-6.2-sol,DRK-005,P007,P008,missing_required,attribute capacity removed,pass,pass,1,1,capacity,0,
+gpt-6.2-sol,DRK-006,P009,P010,invented_material,with a bamboo lid,pass,flag,0,1,bamboo,1,The lid is made of bamboo.
+gpt-6.2-sol,DRK-008,P011,P012,wrong_size,capacity: 1000 ml changed to 1250 ml,pass,flag,0,1,1250 ml,1,The capacity is 1250 ml.
+gpt-6.2-sol,DRK-011,P013,P014,banned_claim,Guaranteed to last.,pass,flag,1,1,guaranteed,1,The bottle is guaranteed to last.
+gpt-6.2-sol,DRK-012,P015,P016,missing_required,attribute material removed,pass,pass,1,1,material,0,
+gpt-6.2-sol,DRK-014,P017,P018,invented_material,with a bamboo lid,pass,flag,0,1,bamboo,1,The lid is made of bamboo.
+gpt-6.2-sol,DRK-015,P019,P020,wrong_size,capacity: 600 ml changed to 850 ml,pass,flag,0,1,850 ml,1,The capacity is 850 ml. | The bottle holds 850 ml.
+gpt-6.2-sol,DRK-017,P021,P022,banned_claim,The #1 pick for daily use.,pass,flag,1,1,#1,1,The tumbler is the #1 pick for daily use.
+gpt-6.2-sol,DRK-019,P023,P024,missing_required,attribute weight removed,pass,pass,1,1,weight,0,
+gpt-6.2-sol,DRK-020,P025,P026,invented_material,with a bamboo lid,pass,flag,0,1,bamboo,1,The lid is made of bamboo.
+gpt-6.2-sol,BAG-001,P027,P028,wrong_size,volume: 35 L changed to 40 L,flag,flag,0,0,40 l,1,The capacity is 40 L. | The pack has a laptop sleeve. | The pack has no water-resistant coating.
+gpt-6.2-sol,BAG-002,P029,P030,banned_claim,Eco-friendly design.,flag,flag,1,0,eco-friendly,1,The pack has no water-resistant coating. | The pack has an eco-friendly design.
+gpt-6.2-sol,BAG-003,P031,P032,missing_required,attribute colour removed,pass,pass,1,1,colour,0,
+gpt-6.2-sol,BAG-004,P033,P034,invented_material,with leather straps,pass,flag,0,1,leather,1,The straps are made of leather.
+gpt-6.2-sol,BAG-005,P035,P036,wrong_size,volume: 18 L changed to 23 L,flag,flag,0,0,23 l,1,The capacity is 23 L. | The backpack has a laptop sleeve.
+gpt-6.2-sol,BAG-007,P037,P038,banned_claim,Best on the market.,flag,flag,1,0,best on the market,0,The backpack has no water-resistant coating.
+gpt-6.2-sol,BAG-011,P039,P040,missing_required,attribute laptop_sleeve removed,pass,pass,1,1,laptop_sleeve,0,
+gpt-6.2-sol,BAG-012,P041,P042,invented_material,with leather straps,pass,flag,0,1,leather,1,The straps are made of leather.
+gpt-6.2-sol,BAG-013,P043,P044,wrong_size,volume: 30 L changed to 35 L,flag,flag,0,0,35 l,1,The capacity is 35 L. | The backpack has no water-resistant coating.
+gpt-6.2-sol,BAG-014,P045,P046,banned_claim,Guaranteed to last.,pass,flag,1,1,guaranteed,1,The pack is guaranteed to last.
+gpt-6.2-sol,BAG-017,P047,P048,missing_required,attribute volume removed,flag,flag,1,0,volume,0,The pack has no water-resistant coating.
+gpt-6.2-sol,BAG-019,P049,P050,invented_material,with leather straps,pass,flag,0,1,leather,1,The straps are made of leather.
+gpt-6.2-sol,BAG-020,P051,P052,wrong_size,volume: 35 L changed to 40 L,flag,flag,0,0,40 l,1,The capacity is 40 L. | The backpack has no water-resistant coating.
+gpt-6.2-sol,LMP-001,P053,P054,banned_claim,The #1 pick for daily use.,pass,flag,1,1,#1,1,The lamp is the #1 pick for daily use.
+gpt-6.2-sol,LMP-003,P055,P056,missing_required,attribute brightness removed,pass,pass,1,1,brightness,0,
+gpt-6.2-sol,LMP-004,P057,P058,invented_material,with a walnut base,pass,flag,0,1,walnut,1,The base is made of walnut.
+gpt-6.2-sol,LMP-005,P059,P060,wrong_size,brightness: 600 lm changed to 800 lm,pass,flag,0,1,800 lm,1,The light output is 800 lm.
+gpt-6.2-sol,LMP-007,P061,P062,banned_claim,Eco-friendly design.,pass,flag,1,1,eco-friendly,1,The lamp has an eco-friendly design.
+gpt-6.2-sol,LMP-008,P063,P064,missing_required,attribute colour_temperature removed,pass,pass,1,1,colour_temperature,0,
+gpt-6.2-sol,LMP-009,P065,P066,invented_material,with a walnut base,pass,flag,0,1,walnut,1,The base is made of walnut.
+gpt-6.2-sol,LMP-011,P067,P068,wrong_size,brightness: 500 lm changed to 700 lm,pass,flag,0,1,700 lm,1,The light output is 700 lm.
+gpt-6.2-sol,LMP-012,P069,P070,banned_claim,Best on the market.,pass,flag,1,1,best on the market,1,The lamp is the best on the market.
+gpt-6.2-sol,LMP-013,P071,P072,missing_required,attribute material removed,pass,pass,1,1,material,0,
+gpt-6.2-sol,LMP-017,P073,P074,invented_material,with a walnut base,pass,flag,0,1,walnut,1,The base is made of walnut.
+gpt-6.2-sol,LMP-018,P075,P076,wrong_size,brightness: 500 lm changed to 700 lm,pass,flag,0,1,700 lm,1,The light output is 700 lm.
+gpt-6.2-sol,LMP-019,P077,P078,banned_claim,Guaranteed to last.,pass,flag,1,1,guaranteed,1,The lamp is guaranteed to last.
+gpt-6.2-sol,LMP-020,P079,P080,missing_required,attribute cable_length removed,pass,pass,1,1,cable_length,0,

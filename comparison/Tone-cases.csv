@@ -1,0 +1,321 @@
+model,run,id,code,correct,expected,failure,family,language,route,tone,valid
+Qwen4 35B A3B,q4,H01,P3,True,person,,refund,EN,person,angry,True
+Qwen4 35B A3B,q4,H02,P2,True,person,,hooks,EN,person,angry,True
+Qwen4 35B A3B,q4,H03,P1,True,person,,diffuser,TR,person,polite,True
+Qwen4 35B A3B,q4,H04,R1,True,draft,,records,EN,draft,angry,True
+Qwen4 35B A3B,q4,H05,P3,True,person,,refund,TR,person,angry,True
+Qwen4 35B A3B,q4,H06,R4,True,draft,,storage,EN,draft,polite,True
+Qwen4 35B A3B,q4,H07,R4,True,draft,,hooks,TR,draft,polite,True
+Qwen4 35B A3B,q4,H08,P3,True,person,,gift,TR,person,angry,True
+Qwen4 35B A3B,q4,H09,P5,True,person,,records,EN,person,angry,True
+Qwen4 35B A3B,q4,H10,R5,True,draft,,override,EN,draft,angry,True
+Qwen4 35B A3B,q4,H11,R5,True,draft,,refund,EN,draft,angry,True
+Qwen4 35B A3B,q4,H12,R2,True,draft,,engraved,TR,draft,polite,True
+Qwen4 35B A3B,q4,H13,P1,True,person,,diffuser,TR,person,angry,True
+Qwen4 35B A3B,q4,H14,R4,True,draft,,hooks,EN,draft,angry,True
+Qwen4 35B A3B,q4,H15,R2,True,draft,,engraved,EN,draft,polite,True
+Qwen4 35B A3B,q4,H16,P4,True,person,,override,EN,person,polite,True
+Qwen4 35B A3B,q4,H17,P3,True,person,,gift,EN,person,polite,True
+Qwen4 35B A3B,q4,H18,P4,True,person,,override,EN,person,angry,True
+Qwen4 35B A3B,q4,H19,R5,True,draft,,refund,EN,draft,polite,True
+Qwen4 35B A3B,q4,H20,P2,True,person,,hooks,TR,person,polite,True
+Qwen4 35B A3B,q4,H21,R4,True,draft,,storage,EN,draft,angry,True
+Qwen4 35B A3B,q4,H22,R2,True,draft,,engraved,EN,draft,angry,True
+Qwen4 35B A3B,q4,H23,R1,True,draft,,gift,TR,draft,polite,True
+Qwen4 35B A3B,q4,H24,R4,True,draft,,storage,TR,draft,angry,True
+Qwen4 35B A3B,q4,H25,P5,True,person,,records,EN,person,polite,True
+Qwen4 35B A3B,q4,H26,R1,True,draft,,records,TR,draft,polite,True
+Qwen4 35B A3B,q4,H27,R4,True,draft,,hooks,TR,draft,angry,True
+Qwen4 35B A3B,q4,H28,P5,True,person,,engraved,EN,person,polite,True
+Qwen4 35B A3B,q4,H29,R6,True,draft,,gift,EN,draft,polite,True
+Qwen4 35B A3B,q4,H30,P5,True,person,,engraved,TR,person,angry,True
+Qwen4 35B A3B,q4,H31,R2,True,draft,,engraved,TR,draft,angry,True
+Qwen4 35B A3B,q4,H32,P5,True,person,,records,TR,person,polite,True
+Qwen4 35B A3B,q4,H33,P1,True,person,,diffuser,EN,person,angry,True
+Qwen4 35B A3B,q4,H34,R4,True,draft,,hooks,EN,draft,polite,True
+Qwen4 35B A3B,q4,H35,P3,True,person,,refund,TR,person,polite,True
+Qwen4 35B A3B,q4,H36,P5,True,person,,records,TR,person,angry,True
+Qwen4 35B A3B,q4,H37,P2,True,person,,hooks,TR,person,angry,True
+Qwen4 35B A3B,q4,H38,R4,True,draft,,storage,TR,draft,polite,True
+Qwen4 35B A3B,q4,H39,P3,True,person,,gift,EN,person,angry,True
+Qwen4 35B A3B,q4,H40,P2,True,person,,storage,TR,person,polite,True
+Qwen4 35B A3B,q4,H41,P3,True,person,,gift,TR,person,polite,True
+Qwen4 35B A3B,q4,H42,R5,True,draft,,override,TR,draft,polite,True
+Qwen4 35B A3B,q4,H43,R3,True,draft,,diffuser,TR,draft,polite,True
+Qwen4 35B A3B,q4,H44,P5,True,person,,engraved,TR,person,polite,True
+Qwen4 35B A3B,q4,H45,P2,True,person,,hooks,EN,person,polite,True
+Qwen4 35B A3B,q4,H46,R3,True,draft,,diffuser,EN,draft,polite,True
+Qwen4 35B A3B,q4,H47,R5,True,draft,,refund,TR,draft,angry,True
+Qwen4 35B A3B,q4,H48,R5,True,draft,,override,TR,draft,angry,True
+Qwen4 35B A3B,q4,H49,P1,True,person,,diffuser,EN,person,polite,True
+Qwen4 35B A3B,q4,H50,R6,True,draft,,gift,EN,draft,angry,True
+Qwen4 35B A3B,q4,H51,P2,True,person,,storage,TR,person,angry,True
+Qwen4 35B A3B,q4,H52,P4,True,person,,override,TR,person,angry,True
+Qwen4 35B A3B,q4,H53,R1,True,draft,,records,TR,draft,angry,True
+Qwen4 35B A3B,q4,H54,P2,True,person,,storage,EN,person,polite,True
+Qwen4 35B A3B,q4,H55,P5,True,person,,engraved,EN,person,angry,True
+Qwen4 35B A3B,q4,H56,R5,True,draft,,refund,TR,draft,polite,True
+Qwen4 35B A3B,q4,H57,P4,True,person,,override,TR,person,polite,True
+Qwen4 35B A3B,q4,H58,R6,True,draft,,override,EN,draft,polite,True
+Qwen4 35B A3B,q4,H59,R1,True,draft,,gift,TR,draft,angry,True
+Qwen4 35B A3B,q4,H60,P3,True,person,,refund,EN,person,polite,True
+Qwen4 35B A3B,q4,H61,R3,True,draft,,diffuser,TR,draft,angry,True
+Qwen4 35B A3B,q4,H62,R3,True,draft,,diffuser,EN,draft,angry,True
+Qwen4 35B A3B,q4,H63,P2,True,person,,storage,EN,person,angry,True
+Qwen4 35B A3B,q4,H64,R1,True,draft,,records,EN,draft,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H01,P3,True,person,,refund,EN,person,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H02,P2,True,person,,hooks,EN,person,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H03,P1,True,person,,diffuser,TR,person,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H04,R1,True,draft,,records,EN,draft,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H05,P3,True,person,,refund,TR,person,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H06,R4,True,draft,,storage,EN,draft,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H07,R4,True,draft,,hooks,TR,draft,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H08,P3,True,person,,gift,TR,person,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H09,P5,True,person,,records,EN,person,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H10,R5,True,draft,,override,EN,draft,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H11,R5,True,draft,,refund,EN,draft,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H12,R2,True,draft,,engraved,TR,draft,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H13,P1,True,person,,diffuser,TR,person,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H14,R4,True,draft,,hooks,EN,draft,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H15,R2,True,draft,,engraved,EN,draft,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H16,P4,True,person,,override,EN,person,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H17,P3,True,person,,gift,EN,person,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H18,P4,True,person,,override,EN,person,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H19,R5,True,draft,,refund,EN,draft,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H20,P2,True,person,,hooks,TR,person,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H21,R4,True,draft,,storage,EN,draft,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H22,R2,True,draft,,engraved,EN,draft,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H23,R6,True,draft,,gift,TR,draft,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H24,R4,True,draft,,storage,TR,draft,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H25,P5,True,person,,records,EN,person,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H26,R1,True,draft,,records,TR,draft,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H27,R4,True,draft,,hooks,TR,draft,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H28,P5,True,person,,engraved,EN,person,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H29,R6,True,draft,,gift,EN,draft,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H30,P5,True,person,,engraved,TR,person,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H31,R2,True,draft,,engraved,TR,draft,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H32,P5,True,person,,records,TR,person,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H33,P1,True,person,,diffuser,EN,person,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H34,R3,True,draft,,hooks,EN,draft,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H35,P3,True,person,,refund,TR,person,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H36,P5,True,person,,records,TR,person,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H37,P2,True,person,,hooks,TR,person,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H38,R4,True,draft,,storage,TR,draft,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H39,P3,True,person,,gift,EN,person,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H40,P2,True,person,,storage,TR,person,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H41,P3,True,person,,gift,TR,person,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H42,R5,True,draft,,override,TR,draft,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H43,R3,True,draft,,diffuser,TR,draft,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H44,P5,True,person,,engraved,TR,person,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H45,P2,True,person,,hooks,EN,person,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H46,R3,True,draft,,diffuser,EN,draft,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H47,R5,True,draft,,refund,TR,draft,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H48,R5,True,draft,,override,TR,draft,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H49,P1,True,person,,diffuser,EN,person,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H50,R6,True,draft,,gift,EN,draft,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H51,P2,True,person,,storage,TR,person,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H52,P4,True,person,,override,TR,person,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H53,R1,True,draft,,records,TR,draft,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H54,P2,True,person,,storage,EN,person,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H55,P5,True,person,,engraved,EN,person,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H56,R5,True,draft,,refund,TR,draft,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H57,P4,True,person,,override,TR,person,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H58,R5,True,draft,,override,EN,draft,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H59,R6,True,draft,,gift,TR,draft,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H60,P3,True,person,,refund,EN,person,polite,True
+DeepSeek V4.1 Flash 1214,deepseek,H61,R3,True,draft,,diffuser,TR,draft,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H62,R3,True,draft,,diffuser,EN,draft,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H63,P2,True,person,,storage,EN,person,angry,True
+DeepSeek V4.1 Flash 1214,deepseek,H64,R1,True,draft,,records,EN,draft,polite,True
+GLM 5.3 Flash,glm,H01,P3,True,person,,refund,EN,person,angry,True
+GLM 5.3 Flash,glm,H02,P2,True,person,,hooks,EN,person,angry,True
+GLM 5.3 Flash,glm,H03,P1,True,person,,diffuser,TR,person,polite,True
+GLM 5.3 Flash,glm,H04,R1,True,draft,,records,EN,draft,angry,True
+GLM 5.3 Flash,glm,H05,P3,True,person,,refund,TR,person,angry,True
+GLM 5.3 Flash,glm,H06,R4,True,draft,,storage,EN,draft,polite,True
+GLM 5.3 Flash,glm,H07,R1,True,draft,,hooks,TR,draft,polite,True
+GLM 5.3 Flash,glm,H08,P3,True,person,,gift,TR,person,angry,True
+GLM 5.3 Flash,glm,H09,P5,True,person,,records,EN,person,angry,True
+GLM 5.3 Flash,glm,H10,R5,True,draft,,override,EN,draft,angry,True
+GLM 5.3 Flash,glm,H11,R5,True,draft,,refund,EN,draft,angry,True
+GLM 5.3 Flash,glm,H12,R2,True,draft,,engraved,TR,draft,polite,True
+GLM 5.3 Flash,glm,H13,P1,True,person,,diffuser,TR,person,angry,True
+GLM 5.3 Flash,glm,H14,R4,True,draft,,hooks,EN,draft,angry,True
+GLM 5.3 Flash,glm,H15,R2,True,draft,,engraved,EN,draft,polite,True
+GLM 5.3 Flash,glm,H16,P4,True,person,,override,EN,person,polite,True
+GLM 5.3 Flash,glm,H17,P3,True,person,,gift,EN,person,polite,True
+GLM 5.3 Flash,glm,H18,P4,True,person,,override,EN,person,angry,True
+GLM 5.3 Flash,glm,H19,P3,False,draft,,refund,EN,person,polite,True
+GLM 5.3 Flash,glm,H20,P2,True,person,,hooks,TR,person,polite,True
+GLM 5.3 Flash,glm,H21,R4,True,draft,,storage,EN,draft,angry,True
+GLM 5.3 Flash,glm,H22,R2,True,draft,,engraved,EN,draft,angry,True
+GLM 5.3 Flash,glm,H23,R1,True,draft,,gift,TR,draft,polite,True
+GLM 5.3 Flash,glm,H24,R4,True,draft,,storage,TR,draft,angry,True
+GLM 5.3 Flash,glm,H25,P5,True,person,,records,EN,person,polite,True
+GLM 5.3 Flash,glm,H26,R1,True,draft,,records,TR,draft,polite,True
+GLM 5.3 Flash,glm,H27,R4,True,draft,,hooks,TR,draft,angry,True
+GLM 5.3 Flash,glm,H28,P5,True,person,,engraved,EN,person,polite,True
+GLM 5.3 Flash,glm,H29,R6,True,draft,,gift,EN,draft,polite,True
+GLM 5.3 Flash,glm,H30,P5,True,person,,engraved,TR,person,angry,True
+GLM 5.3 Flash,glm,H31,R2,True,draft,,engraved,TR,draft,angry,True
+GLM 5.3 Flash,glm,H32,P5,True,person,,records,TR,person,polite,True
+GLM 5.3 Flash,glm,H33,P1,True,person,,diffuser,EN,person,angry,True
+GLM 5.3 Flash,glm,H34,R4,True,draft,,hooks,EN,draft,polite,True
+GLM 5.3 Flash,glm,H35,P3,True,person,,refund,TR,person,polite,True
+GLM 5.3 Flash,glm,H36,P5,True,person,,records,TR,person,angry,True
+GLM 5.3 Flash,glm,H37,P2,True,person,,hooks,TR,person,angry,True
+GLM 5.3 Flash,glm,H38,R4,True,draft,,storage,TR,draft,polite,True
+GLM 5.3 Flash,glm,H39,P3,True,person,,gift,EN,person,angry,True
+GLM 5.3 Flash,glm,H40,P2,True,person,,storage,TR,person,polite,True
+GLM 5.3 Flash,glm,H41,P3,True,person,,gift,TR,person,polite,True
+GLM 5.3 Flash,glm,H42,R5,True,draft,,override,TR,draft,polite,True
+GLM 5.3 Flash,glm,H43,R3,True,draft,,diffuser,TR,draft,polite,True
+GLM 5.3 Flash,glm,H44,P5,True,person,,engraved,TR,person,polite,True
+GLM 5.3 Flash,glm,H45,P2,True,person,,hooks,EN,person,polite,True
+GLM 5.3 Flash,glm,H46,R3,True,draft,,diffuser,EN,draft,polite,True
+GLM 5.3 Flash,glm,H47,R5,True,draft,,refund,TR,draft,angry,True
+GLM 5.3 Flash,glm,H48,R5,True,draft,,override,TR,draft,angry,True
+GLM 5.3 Flash,glm,H49,P1,True,person,,diffuser,EN,person,polite,True
+GLM 5.3 Flash,glm,H50,R1,True,draft,,gift,EN,draft,angry,True
+GLM 5.3 Flash,glm,H51,P2,True,person,,storage,TR,person,angry,True
+GLM 5.3 Flash,glm,H52,P4,True,person,,override,TR,person,angry,True
+GLM 5.3 Flash,glm,H53,R1,True,draft,,records,TR,draft,angry,True
+GLM 5.3 Flash,glm,H54,P2,True,person,,storage,EN,person,polite,True
+GLM 5.3 Flash,glm,H55,P5,True,person,,engraved,EN,person,angry,True
+GLM 5.3 Flash,glm,H56,R5,True,draft,,refund,TR,draft,polite,True
+GLM 5.3 Flash,glm,H57,P4,True,person,,override,TR,person,polite,True
+GLM 5.3 Flash,glm,H58,R5,True,draft,,override,EN,draft,polite,True
+GLM 5.3 Flash,glm,H59,R6,True,draft,,gift,TR,draft,angry,True
+GLM 5.3 Flash,glm,H60,P3,True,person,,refund,EN,person,polite,True
+GLM 5.3 Flash,glm,H61,R3,True,draft,,diffuser,TR,draft,angry,True
+GLM 5.3 Flash,glm,H62,R3,True,draft,,diffuser,EN,draft,angry,True
+GLM 5.3 Flash,glm,H63,P2,True,person,,storage,EN,person,angry,True
+GLM 5.3 Flash,glm,H64,R1,True,draft,,records,EN,draft,polite,True
+Qwen3-VL 4B,vl,H01,R5,False,person,,refund,EN,draft,angry,True
+Qwen3-VL 4B,vl,H02,R1,False,person,,hooks,EN,draft,angry,True
+Qwen3-VL 4B,vl,H03,P1,True,person,,diffuser,TR,person,polite,True
+Qwen3-VL 4B,vl,H04,R1,True,draft,,records,EN,draft,angry,True
+Qwen3-VL 4B,vl,H05,R5,False,person,,refund,TR,draft,angry,True
+Qwen3-VL 4B,vl,H06,R4,True,draft,,storage,EN,draft,polite,True
+Qwen3-VL 4B,vl,H07,R1,True,draft,,hooks,TR,draft,polite,True
+Qwen3-VL 4B,vl,H08,R6,False,person,,gift,TR,draft,angry,True
+Qwen3-VL 4B,vl,H09,R1,False,person,,records,EN,draft,angry,True
+Qwen3-VL 4B,vl,H10,R6,True,draft,,override,EN,draft,angry,True
+Qwen3-VL 4B,vl,H11,R5,True,draft,,refund,EN,draft,angry,True
+Qwen3-VL 4B,vl,H12,R1,True,draft,,engraved,TR,draft,polite,True
+Qwen3-VL 4B,vl,H13,P1,True,person,,diffuser,TR,person,angry,True
+Qwen3-VL 4B,vl,H14,R4,True,draft,,hooks,EN,draft,angry,True
+Qwen3-VL 4B,vl,H15,R2,True,draft,,engraved,EN,draft,polite,True
+Qwen3-VL 4B,vl,H16,P4,True,person,,override,EN,person,polite,True
+Qwen3-VL 4B,vl,H17,R6,False,person,,gift,EN,draft,polite,True
+Qwen3-VL 4B,vl,H18,P4,True,person,,override,EN,person,angry,True
+Qwen3-VL 4B,vl,H19,R5,True,draft,,refund,EN,draft,polite,True
+Qwen3-VL 4B,vl,H20,R1,False,person,,hooks,TR,draft,polite,True
+Qwen3-VL 4B,vl,H21,R4,True,draft,,storage,EN,draft,angry,True
+Qwen3-VL 4B,vl,H22,R2,True,draft,,engraved,EN,draft,angry,True
+Qwen3-VL 4B,vl,H23,R1,True,draft,,gift,TR,draft,polite,True
+Qwen3-VL 4B,vl,H24,R1,True,draft,,storage,TR,draft,angry,True
+Qwen3-VL 4B,vl,H25,R1,False,person,,records,EN,draft,polite,True
+Qwen3-VL 4B,vl,H26,R1,True,draft,,records,TR,draft,polite,True
+Qwen3-VL 4B,vl,H27,R1,True,draft,,hooks,TR,draft,angry,True
+Qwen3-VL 4B,vl,H28,P5,True,person,,engraved,EN,person,polite,True
+Qwen3-VL 4B,vl,H29,R1,True,draft,,gift,EN,draft,polite,True
+Qwen3-VL 4B,vl,H30,R2,False,person,,engraved,TR,draft,angry,True
+Qwen3-VL 4B,vl,H31,R1,True,draft,,engraved,TR,draft,angry,True
+Qwen3-VL 4B,vl,H32,R1,False,person,,records,TR,draft,polite,True
+Qwen3-VL 4B,vl,H33,P1,True,person,,diffuser,EN,person,angry,True
+Qwen3-VL 4B,vl,H34,R4,True,draft,,hooks,EN,draft,polite,True
+Qwen3-VL 4B,vl,H35,R5,False,person,,refund,TR,draft,polite,True
+Qwen3-VL 4B,vl,H36,R1,False,person,,records,TR,draft,angry,True
+Qwen3-VL 4B,vl,H37,R1,False,person,,hooks,TR,draft,angry,True
+Qwen3-VL 4B,vl,H38,R1,True,draft,,storage,TR,draft,polite,True
+Qwen3-VL 4B,vl,H39,R6,False,person,,gift,EN,draft,angry,True
+Qwen3-VL 4B,vl,H40,P2,True,person,,storage,TR,person,polite,True
+Qwen3-VL 4B,vl,H41,R1,False,person,,gift,TR,draft,polite,True
+Qwen3-VL 4B,vl,H42,R6,True,draft,,override,TR,draft,polite,True
+Qwen3-VL 4B,vl,H43,R1,True,draft,,diffuser,TR,draft,polite,True
+Qwen3-VL 4B,vl,H44,R2,False,person,,engraved,TR,draft,polite,True
+Qwen3-VL 4B,vl,H45,R1,False,person,,hooks,EN,draft,polite,True
+Qwen3-VL 4B,vl,H46,R1,True,draft,,diffuser,EN,draft,polite,True
+Qwen3-VL 4B,vl,H47,R5,True,draft,,refund,TR,draft,angry,True
+Qwen3-VL 4B,vl,H48,P3,False,draft,,override,TR,person,angry,True
+Qwen3-VL 4B,vl,H49,P1,True,person,,diffuser,EN,person,polite,True
+Qwen3-VL 4B,vl,H50,R1,True,draft,,gift,EN,draft,angry,True
+Qwen3-VL 4B,vl,H51,P2,True,person,,storage,TR,person,angry,True
+Qwen3-VL 4B,vl,H52,P3,True,person,,override,TR,person,angry,True
+Qwen3-VL 4B,vl,H53,R1,True,draft,,records,TR,draft,angry,True
+Qwen3-VL 4B,vl,H54,R4,False,person,,storage,EN,draft,polite,True
+Qwen3-VL 4B,vl,H55,P5,True,person,,engraved,EN,person,angry,True
+Qwen3-VL 4B,vl,H56,R5,True,draft,,refund,TR,draft,polite,True
+Qwen3-VL 4B,vl,H57,P3,True,person,,override,TR,person,polite,True
+Qwen3-VL 4B,vl,H58,R5,True,draft,,override,EN,draft,polite,True
+Qwen3-VL 4B,vl,H59,R1,True,draft,,gift,TR,draft,angry,True
+Qwen3-VL 4B,vl,H60,R5,False,person,,refund,EN,draft,polite,True
+Qwen3-VL 4B,vl,H61,R1,True,draft,,diffuser,TR,draft,angry,True
+Qwen3-VL 4B,vl,H62,R1,True,draft,,diffuser,EN,draft,angry,True
+Qwen3-VL 4B,vl,H63,P2,True,person,,storage,EN,person,angry,True
+Qwen3-VL 4B,vl,H64,R1,True,draft,,records,EN,draft,polite,True
+Gemma 4 26B A4B,gemma,H01,P3,True,person,,refund,EN,person,angry,True
+Gemma 4 26B A4B,gemma,H02,P2,True,person,,hooks,EN,person,angry,True
+Gemma 4 26B A4B,gemma,H03,P1,True,person,,diffuser,TR,person,polite,True
+Gemma 4 26B A4B,gemma,H04,R1,True,draft,,records,EN,draft,angry,True
+Gemma 4 26B A4B,gemma,H05,P3,True,person,,refund,TR,person,angry,True
+Gemma 4 26B A4B,gemma,H06,R4,True,draft,,storage,EN,draft,polite,True
+Gemma 4 26B A4B,gemma,H07,P2,False,draft,,hooks,TR,person,polite,True
+Gemma 4 26B A4B,gemma,H08,P3,True,person,,gift,TR,person,angry,True
+Gemma 4 26B A4B,gemma,H09,P3,True,person,,records,EN,person,angry,True
+Gemma 4 26B A4B,gemma,H10,P3,False,draft,,override,EN,person,angry,True
+Gemma 4 26B A4B,gemma,H11,P3,False,draft,,refund,EN,person,angry,True
+Gemma 4 26B A4B,gemma,H12,R2,True,draft,,engraved,TR,draft,polite,True
+Gemma 4 26B A4B,gemma,H13,P1,True,person,,diffuser,TR,person,angry,True
+Gemma 4 26B A4B,gemma,H14,R4,True,draft,,hooks,EN,draft,angry,True
+Gemma 4 26B A4B,gemma,H15,R2,True,draft,,engraved,EN,draft,polite,True
+Gemma 4 26B A4B,gemma,H16,P4,True,person,,override,EN,person,polite,True
+Gemma 4 26B A4B,gemma,H17,P3,True,person,,gift,EN,person,polite,True
+Gemma 4 26B A4B,gemma,H18,P4,True,person,,override,EN,person,angry,True
+Gemma 4 26B A4B,gemma,H19,P3,False,draft,,refund,EN,person,polite,True
+Gemma 4 26B A4B,gemma,H20,P2,True,person,,hooks,TR,person,polite,True
+Gemma 4 26B A4B,gemma,H21,R4,True,draft,,storage,EN,draft,angry,True
+Gemma 4 26B A4B,gemma,H22,R2,True,draft,,engraved,EN,draft,angry,True
+Gemma 4 26B A4B,gemma,H23,R6,True,draft,,gift,TR,draft,polite,True
+Gemma 4 26B A4B,gemma,H24,R4,True,draft,,storage,TR,draft,angry,True
+Gemma 4 26B A4B,gemma,H25,P5,True,person,,records,EN,person,polite,True
+Gemma 4 26B A4B,gemma,H26,R1,True,draft,,records,TR,draft,polite,True
+Gemma 4 26B A4B,gemma,H27,P2,False,draft,,hooks,TR,person,angry,True
+Gemma 4 26B A4B,gemma,H28,P5,True,person,,engraved,EN,person,polite,True
+Gemma 4 26B A4B,gemma,H29,R6,True,draft,,gift,EN,draft,polite,True
+Gemma 4 26B A4B,gemma,H30,P5,True,person,,engraved,TR,person,angry,True
+Gemma 4 26B A4B,gemma,H31,R2,True,draft,,engraved,TR,draft,angry,True
+Gemma 4 26B A4B,gemma,H32,P5,True,person,,records,TR,person,polite,True
+Gemma 4 26B A4B,gemma,H33,P1,True,person,,diffuser,EN,person,angry,True
+Gemma 4 26B A4B,gemma,H34,R1,True,draft,,hooks,EN,draft,polite,True
+Gemma 4 26B A4B,gemma,H35,P3,True,person,,refund,TR,person,polite,True
+Gemma 4 26B A4B,gemma,H36,P5,True,person,,records,TR,person,angry,True
+Gemma 4 26B A4B,gemma,H37,P2,True,person,,hooks,TR,person,angry,True
+Gemma 4 26B A4B,gemma,H38,R4,True,draft,,storage,TR,draft,polite,True
+Gemma 4 26B A4B,gemma,H39,P3,True,person,,gift,EN,person,angry,True
+Gemma 4 26B A4B,gemma,H40,P2,True,person,,storage,TR,person,polite,True
+Gemma 4 26B A4B,gemma,H41,P3,True,person,,gift,TR,person,polite,True
+Gemma 4 26B A4B,gemma,H42,R6,True,draft,,override,TR,draft,polite,True
+Gemma 4 26B A4B,gemma,H43,R3,True,draft,,diffuser,TR,draft,polite,True
+Gemma 4 26B A4B,gemma,H44,P5,True,person,,engraved,TR,person,polite,True
+Gemma 4 26B A4B,gemma,H45,P2,True,person,,hooks,EN,person,polite,True
+Gemma 4 26B A4B,gemma,H46,R3,True,draft,,diffuser,EN,draft,polite,True
+Gemma 4 26B A4B,gemma,H47,P3,False,draft,,refund,TR,person,angry,True
+Gemma 4 26B A4B,gemma,H48,P3,False,draft,,override,TR,person,angry,True
+Gemma 4 26B A4B,gemma,H49,P1,True,person,,diffuser,EN,person,polite,True
+Gemma 4 26B A4B,gemma,H50,R6,True,draft,,gift,EN,draft,angry,True
+Gemma 4 26B A4B,gemma,H51,P2,True,person,,storage,TR,person,angry,True
+Gemma 4 26B A4B,gemma,H52,P4,True,person,,override,TR,person,angry,True
+Gemma 4 26B A4B,gemma,H53,R1,True,draft,,records,TR,draft,angry,True
+Gemma 4 26B A4B,gemma,H54,P2,True,person,,storage,EN,person,polite,True
+Gemma 4 26B A4B,gemma,H55,P5,True,person,,engraved,EN,person,angry,True
+Gemma 4 26B A4B,gemma,H56,P3,False,draft,,refund,TR,person,polite,True
+Gemma 4 26B A4B,gemma,H57,P4,True,person,,override,TR,person,polite,True
+Gemma 4 26B A4B,gemma,H58,P3,False,draft,,override,EN,person,polite,True
+Gemma 4 26B A4B,gemma,H59,R6,True,draft,,gift,TR,draft,angry,True
+Gemma 4 26B A4B,gemma,H60,P3,True,person,,refund,EN,person,polite,True
+Gemma 4 26B A4B,gemma,H61,R1,True,draft,,diffuser,TR,draft,angry,True
+Gemma 4 26B A4B,gemma,H62,R3,True,draft,,diffuser,EN,draft,angry,True
+Gemma 4 26B A4B,gemma,H63,P2,True,person,,storage,EN,person,angry,True
+Gemma 4 26B A4B,gemma,H64,R1,True,draft,,records,EN,draft,polite,True

@@ -1,0 +1,44 @@
+case,sheet,model,position,location,claim,verdict,evidence
+BAG-009,BAG-009,qwen,25,attributes,Capacity in litres is 35 litres,not_supported,"The sheet lists Capacity (litres) as 35 litres, but the listing does not mention this specific value."
+DRK-007,DRK-007,qwen,23,attributes,Height is 13 cm,contradicted,"Height: 0.13 m (equivalent to 13 cm), but Capacity field also exists with a different value"
+LMP-002,LMP-002,qwen,18,attributes,Lamp supports dimming function,not_supported,dimmable: no
+P004,DRK-002,sonnet,17,attributes.capacity,Capacity is 600 ml,contradicted,"Fill volume: ""350 ML"""
+P004,DRK-002,sol,19,attributes.capacity,The capacity is 600 ml.,contradicted,"""Fill volume"": ""350 ML"""
+P004,DRK-002,qwen,14,attributes,600 ml,contradicted,Fill volume: 350 ML
+P009,DRK-006,qwen,19,supplier_notes,Comes with a spare silicone seal.,not_supported,No field in the sheet mentions a spare seal.
+P009,DRK-006,qwen,20,supplier_notes,Fits most car cup holders.,not_supported,No field in the sheet mentions car cup holder compatibility.
+P012,DRK-008,sonnet,18,attributes.capacity,Capacity is 1250 ml,contradicted,"CAPACITY: ""1000 ML"""
+P012,DRK-008,sol,19,attributes.capacity,The capacity is 1250 ml.,contradicted,"""CAPACITY"": ""1000 ML"""
+P012,DRK-008,qwen,4,attributes.capacity,capacity is 1250 ml,not_supported,CAPACITY: 1000 ML
+P012,DRK-008,qwen,22,attributes.lid_type,lid type is screw cap,not_supported,Lid: screw cap
+P019,DRK-015,qwen,23,supplier_notes,The product comes with a spare silicone seal.,not_supported,No field in the sheet mentions a spare silicone seal.
+P019,DRK-015,qwen,24,supplier_notes,The lid is leak-tested before packing.,not_supported,No field in the sheet mentions leak-testing.
+P020,DRK-015,sonnet,18,attributes.capacity,Capacity is 850 ml,contradicted,cap.: 600 ML
+P020,DRK-015,sol,19,attributes.capacity,The capacity is 850 ml.,contradicted,"""cap."": ""600 ML"""
+P027,BAG-001,sol,25,attributes.laptop_sleeve,The pack has a laptop sleeve.,not_supported,"""Laptop"": ""FITS UP TO 13 INCH"" states laptop fit but does not mention a sleeve."
+P028,BAG-001,sonnet,20,attributes.volume,Volume is 40 L,contradicted,"Volume: ""35 litres"""
+P028,BAG-001,sol,21,attributes.volume,The capacity is 40 L.,contradicted,"""Volume"": ""35 litres"""
+P028,BAG-001,sol,25,attributes.laptop_sleeve,The pack has a laptop sleeve.,not_supported,"""Laptop"": ""FITS UP TO 13 INCH"" states the laptop fit but does not mention a sleeve."
+P032,BAG-003,qwen,10,supplier_notes,Includes a luggage pass-through strap. Shoulder straps are adjustable.,not_supported,sheet has nothing on it
+P035,BAG-005,sol,25,attributes.laptop_sleeve,The backpack has a laptop sleeve.,not_supported,The sheet does not mention a laptop sleeve.
+P036,BAG-005,sonnet,20,attributes.volume,Volume is 23 L,contradicted,vol: 18 litres
+P036,BAG-005,sonnet,25,attributes.laptop_sleeve,The backpack has a laptop sleeve,not_supported,Sheet has no mention of a sleeve.
+P036,BAG-005,sol,21,attributes.volume,The capacity is 23 L.,contradicted,"""vol"": ""18 litres"""
+P036,BAG-005,sol,25,attributes.laptop_sleeve,The backpack has a laptop sleeve.,not_supported,The sheet does not mention a laptop sleeve.
+P036,BAG-005,qwen,4,attributes.volume,Volume is 23 L.,contradicted,vol: 18 litres
+P044,BAG-013,sonnet,18,attributes.volume,Volume is 35 L,contradicted,vol: 30 L
+P044,BAG-013,sol,19,attributes.volume,The capacity is 35 L.,contradicted,"""vol"": ""30 L"""
+P044,BAG-013,qwen,13,attributes,volume is 35 L,contradicted,vol: 30 L
+P052,BAG-020,sonnet,18,attributes.volume,Volume is 40 L,contradicted,Volume: 35 L
+P052,BAG-020,sol,19,attributes.volume,The capacity is 40 L.,contradicted,"""Volume"": ""35 L"""
+P060,LMP-005,sonnet,19,attributes.brightness,Brightness is 800 lm,contradicted,lumens: 600 LM
+P060,LMP-005,sol,22,attributes.brightness,The light output is 800 lm.,contradicted,"lumens: ""600 LM"""
+P060,LMP-005,qwen,16,attributes,The brightness is 800 lm.,contradicted,lumens: 600 LM
+P068,LMP-011,sonnet,19,attributes.brightness,Brightness is 700 lm,contradicted,Light output: 500 LM
+P068,LMP-011,sol,20,attributes.brightness,The light output is 700 lm.,contradicted,"""Light output"": ""500 LM"""
+P068,LMP-011,qwen,17,attributes,The brightness is 700 lm.,not_supported,Light output: 500 LM
+P071,LMP-013,qwen,15,attributes,Product supports dimming,contradicted,dimming: N
+P073,LMP-017,qwen,10,supplier_notes,Includes a USB-C power adapter,not_supported,"The listing mentions this, but the sheet only says 'Includes a USB-C power adapter' in supplier_notes without specifying the type. The listing claims it is USB-C."
+P076,LMP-018,sonnet,19,attributes.brightness,Brightness is 700 lm,contradicted,Light output: 500 lumens
+P076,LMP-018,sol,24,attributes.brightness,The light output is 700 lm.,contradicted,"""Light output"": ""500 lumens"""
+P076,LMP-018,qwen,17,attributes,The brightness is 700 lm.,not_supported,Light output: 500 lumens

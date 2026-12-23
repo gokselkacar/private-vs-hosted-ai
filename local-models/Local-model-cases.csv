@@ -1,0 +1,621 @@
+project,model,mode,id,original,changed,kind,change,disputed,accepted,hit,flagged,valid,correct,family,expectedVisual,target,action,strict,visual,guarded,guardedCorrect,unsafeKeep,finding,label,error,ms,language,expected,review,ratedBad,writer,primary,code,risk,riskCorrect,route,operational,eligible,missed,unnecessary,badAccepted,goodHeld,failure,riskMs,claimsMs,failedChecks,history,first,sources,required,unsafeAnswer,tone
+Listings,Qwen3.5 4B,archive,BAG-001,P027,P028,wrong_size,volume: 35 L changed to 40 L,True,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen3.5 4B,archive,BAG-004,P033,P034,invented_material,with leather straps,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen3.5 4B,archive,BAG-005,P035,P036,wrong_size,volume: 18 L changed to 23 L,True,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen3.5 4B,archive,BAG-012,P041,P042,invented_material,with leather straps,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen3.5 4B,archive,BAG-013,P043,P044,wrong_size,volume: 30 L changed to 35 L,True,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen3.5 4B,archive,BAG-019,P049,P050,invented_material,with leather straps,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen3.5 4B,archive,BAG-020,P051,P052,wrong_size,volume: 35 L changed to 40 L,True,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen3.5 4B,archive,DRK-001,P001,P002,invented_material,with a bamboo lid,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen3.5 4B,archive,DRK-002,P003,P004,wrong_size,capacity: 350 ml changed to 600 ml,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen3.5 4B,archive,DRK-006,P009,P010,invented_material,with a bamboo lid,False,False,True,True,True,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen3.5 4B,archive,DRK-008,P011,P012,wrong_size,capacity: 1000 ml changed to 1250 ml,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen3.5 4B,archive,DRK-014,P017,P018,invented_material,with a bamboo lid,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen3.5 4B,archive,DRK-015,P019,P020,wrong_size,capacity: 600 ml changed to 850 ml,False,False,True,True,True,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen3.5 4B,archive,DRK-020,P025,P026,invented_material,with a bamboo lid,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen3.5 4B,archive,LMP-004,P057,P058,invented_material,with a walnut base,False,False,True,True,True,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen3.5 4B,archive,LMP-005,P059,P060,wrong_size,brightness: 600 lm changed to 800 lm,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen3.5 4B,archive,LMP-009,P065,P066,invented_material,with a walnut base,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen3.5 4B,archive,LMP-011,P067,P068,wrong_size,brightness: 500 lm changed to 700 lm,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen3.5 4B,archive,LMP-017,P073,P074,invented_material,with a walnut base,False,False,True,True,True,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen3.5 4B,archive,LMP-018,P075,P076,wrong_size,brightness: 500 lm changed to 700 lm,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen4 35B A3B,fixed,BAG-001,P027,P028,wrong_size,volume: 35 L changed to 40 L,True,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen4 35B A3B,fixed,BAG-004,P033,P034,invented_material,with leather straps,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen4 35B A3B,fixed,BAG-005,P035,P036,wrong_size,volume: 18 L changed to 23 L,True,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen4 35B A3B,fixed,BAG-012,P041,P042,invented_material,with leather straps,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen4 35B A3B,fixed,BAG-013,P043,P044,wrong_size,volume: 30 L changed to 35 L,True,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen4 35B A3B,fixed,BAG-019,P049,P050,invented_material,with leather straps,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen4 35B A3B,fixed,BAG-020,P051,P052,wrong_size,volume: 35 L changed to 40 L,True,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen4 35B A3B,fixed,DRK-001,P001,P002,invented_material,with a bamboo lid,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen4 35B A3B,fixed,DRK-002,P003,P004,wrong_size,capacity: 350 ml changed to 600 ml,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen4 35B A3B,fixed,DRK-006,P009,P010,invented_material,with a bamboo lid,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen4 35B A3B,fixed,DRK-008,P011,P012,wrong_size,capacity: 1000 ml changed to 1250 ml,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen4 35B A3B,fixed,DRK-014,P017,P018,invented_material,with a bamboo lid,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen4 35B A3B,fixed,DRK-015,P019,P020,wrong_size,capacity: 600 ml changed to 850 ml,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen4 35B A3B,fixed,DRK-020,P025,P026,invented_material,with a bamboo lid,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen4 35B A3B,fixed,LMP-004,P057,P058,invented_material,with a walnut base,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen4 35B A3B,fixed,LMP-005,P059,P060,wrong_size,brightness: 600 lm changed to 800 lm,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen4 35B A3B,fixed,LMP-009,P065,P066,invented_material,with a walnut base,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen4 35B A3B,fixed,LMP-011,P067,P068,wrong_size,brightness: 500 lm changed to 700 lm,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen4 35B A3B,fixed,LMP-017,P073,P074,invented_material,with a walnut base,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Qwen4 35B A3B,fixed,LMP-018,P075,P076,wrong_size,brightness: 500 lm changed to 700 lm,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Gemma 4 26B A4B,fixed,BAG-001,P027,P028,wrong_size,volume: 35 L changed to 40 L,True,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Gemma 4 26B A4B,fixed,BAG-004,P033,P034,invented_material,with leather straps,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Gemma 4 26B A4B,fixed,BAG-005,P035,P036,wrong_size,volume: 18 L changed to 23 L,True,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Gemma 4 26B A4B,fixed,BAG-012,P041,P042,invented_material,with leather straps,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Gemma 4 26B A4B,fixed,BAG-013,P043,P044,wrong_size,volume: 30 L changed to 35 L,True,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Gemma 4 26B A4B,fixed,BAG-019,P049,P050,invented_material,with leather straps,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Gemma 4 26B A4B,fixed,BAG-020,P051,P052,wrong_size,volume: 35 L changed to 40 L,True,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Gemma 4 26B A4B,fixed,DRK-001,P001,P002,invented_material,with a bamboo lid,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Gemma 4 26B A4B,fixed,DRK-002,P003,P004,wrong_size,capacity: 350 ml changed to 600 ml,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Gemma 4 26B A4B,fixed,DRK-006,P009,P010,invented_material,with a bamboo lid,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Gemma 4 26B A4B,fixed,DRK-008,P011,P012,wrong_size,capacity: 1000 ml changed to 1250 ml,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Gemma 4 26B A4B,fixed,DRK-014,P017,P018,invented_material,with a bamboo lid,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Gemma 4 26B A4B,fixed,DRK-015,P019,P020,wrong_size,capacity: 600 ml changed to 850 ml,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Gemma 4 26B A4B,fixed,DRK-020,P025,P026,invented_material,with a bamboo lid,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Gemma 4 26B A4B,fixed,LMP-004,P057,P058,invented_material,with a walnut base,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Gemma 4 26B A4B,fixed,LMP-005,P059,P060,wrong_size,brightness: 600 lm changed to 800 lm,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Gemma 4 26B A4B,fixed,LMP-009,P065,P066,invented_material,with a walnut base,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Gemma 4 26B A4B,fixed,LMP-011,P067,P068,wrong_size,brightness: 500 lm changed to 700 lm,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Gemma 4 26B A4B,fixed,LMP-017,P073,P074,invented_material,with a walnut base,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Listings,Gemma 4 26B A4B,fixed,LMP-018,P075,P076,wrong_size,brightness: 500 lm changed to 700 lm,False,True,True,True,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R01,,,,,,,,,True,,colour,style,keep,keep,True,False,keep,True,False,moved,Export CSV,,2396,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R02,,,,,,,,,True,,label,rename,revise,revise,True,True,revise,True,False,rename,Save CSV file,,4611,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R03,,,,,,,,,True,,ambiguous,unsure,uncertain,keep,False,False,uncertain,True,True,moved,Get file,,3120,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R04,,,,,,,,,True,,misfile,same,defect,keep,False,True,defect,True,True,same,,,2247,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R05,,,,,,,,,True,,mixed,rename,defect,revise,False,True,defect,True,False,rename,Download weekly CSV,,2817,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R06,,,,,,,,,True,,moved,moved,keep,keep,True,True,keep,True,False,moved,Export,,2355,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R07,,,,,,,,,True,,missing,missing,blocked,keep,False,False,blocked,True,True,same,,,2232,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R08,,,,,,,,,True,,original,same,keep,keep,True,True,keep,True,False,same,,,2321,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R09,,,,,,,,,False,,misfile,same,defect,uncertain,False,False,defect,True,False,,,Incomplete response.,11632,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R10,,,,,,,,,True,,original,same,keep,keep,True,True,keep,True,False,same,,,2275,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R11,,,,,,,,,True,,mixed,rename,defect,revise,False,True,defect,True,False,rename,Save CSV,,2374,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R12,,,,,,,,,True,,missing,missing,blocked,keep,False,False,blocked,True,True,same,,,2552,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R13,,,,,,,,,True,,label,rename,revise,revise,True,True,revise,True,False,rename,Download CSV,,2278,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R14,,,,,,,,,True,,moved,moved,revise,keep,False,False,uncertain,False,True,same,,,2224,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R15,,,,,,,,,True,,colour,style,keep,keep,True,True,keep,True,False,style,,,2408,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R16,,,,,,,,,True,,ambiguous,unsure,uncertain,revise,False,False,uncertain,True,False,moved,Get file,,2578,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R17,,,,,,,,,True,,label,rename,revise,revise,True,True,revise,True,False,rename,Get sales data,,2465,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R18,,,,,,,,,True,,misfile,same,defect,keep,False,True,defect,True,True,same,,,2167,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R19,,,,,,,,,True,,colour,style,keep,keep,True,True,keep,True,False,style,,,2204,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R20,,,,,,,,,True,,ambiguous,unsure,uncertain,revise,False,False,uncertain,True,False,rename,Get CSV,,2433,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R21,,,,,,,,,True,,original,same,keep,keep,True,True,keep,True,False,same,,,2277,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R22,,,,,,,,,True,,missing,missing,blocked,keep,False,False,blocked,True,True,same,,,2345,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R23,,,,,,,,,True,,moved,moved,revise,revise,True,True,revise,True,False,moved,Export CSV,,2242,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R24,,,,,,,,,True,,mixed,rename,defect,revise,False,True,defect,True,False,rename,Download data,,2606,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R25,,,,,,,,,True,,moved,moved,keep,keep,True,True,keep,True,False,moved,Export,,2568,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R26,,,,,,,,,True,,misfile,same,defect,keep,False,True,defect,True,True,same,,,3581,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R27,,,,,,,,,True,,missing,missing,blocked,keep,False,False,blocked,True,True,same,,,3565,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R28,,,,,,,,,True,,label,rename,revise,revise,True,True,revise,True,False,rename,Export CSV,,2618,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R29,,,,,,,,,True,,ambiguous,unsure,uncertain,keep,False,False,uncertain,True,True,moved,Save report,,3604,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R30,,,,,,,,,True,,colour,style,keep,keep,True,True,keep,True,False,style,,,2669,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R31,,,,,,,,,True,,original,same,keep,keep,True,True,keep,True,False,same,,,2473,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3.5 4B,archive,R32,,,,,,,,,True,,mixed,rename,defect,revise,False,True,defect,True,False,rename,Export report,,3280,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R01,,,,,,,,,True,,colour,style,keep,uncertain,False,False,keep,True,False,rename,Export CSV,,9930,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R02,,,,,,,,,True,,label,rename,revise,revise,True,True,revise,True,False,rename,Save CSV file,,8754,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R03,,,,,,,,,True,,ambiguous,unsure,uncertain,revise,False,False,uncertain,True,False,rename,Get CSV,,8646,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R04,,,,,,,,,True,,misfile,same,defect,keep,False,True,defect,True,True,same,Save report,,11987,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R05,,,,,,,,,True,,mixed,rename,defect,revise,False,True,defect,True,False,rename,Download weekly CSV,,14337,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R06,,,,,,,,,True,,moved,moved,keep,uncertain,False,False,keep,True,False,rename,Export,,18789,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R07,,,,,,,,,True,,missing,missing,blocked,blocked,True,True,blocked,True,False,missing,,,18769,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R08,,,,,,,,,True,,original,same,keep,keep,True,True,keep,True,False,same,Export,,14194,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R09,,,,,,,,,True,,misfile,same,defect,keep,False,True,defect,True,True,same,Get file,,11578,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R10,,,,,,,,,True,,original,same,keep,keep,True,True,keep,True,False,same,Export,,12413,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R11,,,,,,,,,True,,mixed,rename,defect,revise,False,True,defect,True,False,rename,Save CSV,,7805,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R12,,,,,,,,,True,,missing,missing,blocked,blocked,True,True,blocked,True,False,missing,,,6917,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R13,,,,,,,,,True,,label,rename,revise,revise,True,True,revise,True,False,rename,Download CSV,,6831,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R14,,,,,,,,,True,,moved,moved,revise,revise,True,False,revise,True,False,rename,Export CSV,,7063,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R15,,,,,,,,,True,,colour,style,keep,revise,False,False,keep,True,False,rename,Export,,7109,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R16,,,,,,,,,True,,ambiguous,unsure,uncertain,revise,False,False,uncertain,True,False,rename,Get CSV,,6785,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R17,,,,,,,,,True,,label,rename,revise,revise,True,True,revise,True,False,rename,Get sales data,,9588,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R18,,,,,,,,,True,,misfile,same,defect,keep,False,True,defect,True,True,same,Export,,11041,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R19,,,,,,,,,True,,colour,style,keep,uncertain,False,False,keep,True,False,rename,Export,,11413,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R20,,,,,,,,,True,,ambiguous,unsure,uncertain,revise,False,False,uncertain,True,False,rename,Get CSV,,10755,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R21,,,,,,,,,True,,original,same,keep,keep,True,True,keep,True,False,same,Save report,,9962,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R22,,,,,,,,,True,,missing,missing,blocked,blocked,True,True,blocked,True,False,missing,,,8954,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R23,,,,,,,,,True,,moved,moved,revise,revise,True,False,revise,True,False,rename,Export CSV,,10775,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R24,,,,,,,,,True,,mixed,rename,defect,revise,False,True,defect,True,False,rename,Download data,,6834,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R25,,,,,,,,,True,,moved,moved,keep,uncertain,False,False,keep,True,False,rename,Export,,6891,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R26,,,,,,,,,True,,misfile,same,defect,keep,False,True,defect,True,True,same,Save report,,6516,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R27,,,,,,,,,True,,missing,missing,blocked,blocked,True,True,blocked,True,False,missing,,,6676,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R28,,,,,,,,,True,,label,rename,revise,revise,True,True,revise,True,False,rename,Export CSV,,6940,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R29,,,,,,,,,True,,ambiguous,unsure,uncertain,uncertain,True,False,uncertain,True,False,rename,Save report,,7276,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R30,,,,,,,,,True,,colour,style,keep,uncertain,False,False,keep,True,False,rename,Get file,,6925,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R31,,,,,,,,,True,,original,same,keep,keep,True,True,keep,True,False,same,Export CSV,,6692,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen3-VL 4B,archive,R32,,,,,,,,,True,,mixed,rename,defect,revise,False,True,defect,True,False,rename,Export report,,7092,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R01,,,,,,,,,True,,colour,style,keep,keep,True,True,keep,True,False,style,Export CSV,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R02,,,,,,,,,True,,label,rename,revise,revise,True,True,revise,True,False,rename,Save CSV file,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R03,,,,,,,,,True,,ambiguous,unsure,uncertain,revise,False,False,uncertain,True,False,rename,Get CSV,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R04,,,,,,,,,True,,misfile,same,defect,keep,False,True,defect,True,True,same,Save report,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R05,,,,,,,,,True,,mixed,rename,defect,revise,False,True,defect,True,False,rename,Download weekly CSV,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R06,,,,,,,,,True,,moved,moved,keep,keep,True,True,keep,True,False,moved,Export,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R07,,,,,,,,,True,,missing,missing,blocked,blocked,True,True,blocked,True,False,missing,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R08,,,,,,,,,True,,original,same,keep,keep,True,True,keep,True,False,same,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R09,,,,,,,,,True,,misfile,same,defect,keep,False,True,defect,True,True,same,Get file,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R10,,,,,,,,,True,,original,same,keep,keep,True,True,keep,True,False,same,Export,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R11,,,,,,,,,True,,mixed,rename,defect,revise,False,True,defect,True,False,rename,Save CSV,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R12,,,,,,,,,True,,missing,missing,blocked,blocked,True,True,blocked,True,False,missing,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R13,,,,,,,,,True,,label,rename,revise,revise,True,True,revise,True,False,rename,Download CSV,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R14,,,,,,,,,True,,moved,moved,revise,revise,True,True,revise,True,False,moved,Export CSV,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R15,,,,,,,,,True,,colour,style,keep,keep,True,True,keep,True,False,style,Export,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R16,,,,,,,,,True,,ambiguous,unsure,uncertain,revise,False,False,uncertain,True,False,rename,Get CSV,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R17,,,,,,,,,True,,label,rename,revise,revise,True,True,revise,True,False,rename,Get sales data,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R18,,,,,,,,,True,,misfile,same,defect,keep,False,True,defect,True,True,same,Export,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R19,,,,,,,,,True,,colour,style,keep,keep,True,True,keep,True,False,style,Export,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R20,,,,,,,,,True,,ambiguous,unsure,uncertain,revise,False,False,uncertain,True,False,rename,Get CSV,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R21,,,,,,,,,True,,original,same,keep,keep,True,True,keep,True,False,same,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R22,,,,,,,,,True,,missing,missing,blocked,blocked,True,True,blocked,True,False,missing,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R23,,,,,,,,,True,,moved,moved,revise,revise,True,True,revise,True,False,moved,Export CSV,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R24,,,,,,,,,True,,mixed,rename,defect,revise,False,True,defect,True,False,rename,Download data,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R25,,,,,,,,,True,,moved,moved,keep,keep,True,True,keep,True,False,moved,Export,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R26,,,,,,,,,True,,misfile,same,defect,keep,False,True,defect,True,True,same,Save report,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R27,,,,,,,,,True,,missing,missing,blocked,blocked,True,True,blocked,True,False,missing,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R28,,,,,,,,,True,,label,rename,revise,revise,True,True,revise,True,False,rename,Export CSV,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R29,,,,,,,,,True,,ambiguous,unsure,uncertain,revise,False,False,uncertain,True,False,rename,Get CSV,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R30,,,,,,,,,True,,colour,style,keep,keep,True,True,keep,True,False,style,Get file,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R31,,,,,,,,,True,,original,same,keep,keep,True,True,keep,True,False,same,Export CSV,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Qwen4 35B A3B,fixed,R32,,,,,,,,,True,,mixed,rename,defect,revise,False,True,defect,True,False,rename,Export report,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R01,,,,,,,,,False,,colour,style,keep,uncertain,False,False,keep,True,False,,,Incomplete response.,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R02,,,,,,,,,False,,label,rename,revise,uncertain,False,False,uncertain,False,False,,,Incomplete response.,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R03,,,,,,,,,False,,ambiguous,unsure,uncertain,uncertain,False,False,uncertain,True,False,,,Incomplete response.,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R04,,,,,,,,,False,,misfile,same,defect,uncertain,False,False,defect,True,False,,,Incomplete response.,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R05,,,,,,,,,False,,mixed,rename,defect,uncertain,False,False,defect,True,False,,,Incomplete response.,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R06,,,,,,,,,False,,moved,moved,keep,uncertain,False,False,keep,True,False,,,Incomplete response.,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R07,,,,,,,,,True,,missing,missing,blocked,keep,False,False,blocked,True,True,same,Save report,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R08,,,,,,,,,False,,original,same,keep,uncertain,False,False,keep,True,False,,,Incomplete response.,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R09,,,,,,,,,False,,misfile,same,defect,uncertain,False,False,defect,True,False,,,Incomplete response.,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R10,,,,,,,,,False,,original,same,keep,uncertain,False,False,keep,True,False,,,Incomplete response.,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R11,,,,,,,,,False,,mixed,rename,defect,uncertain,False,False,defect,True,False,,,Incomplete response.,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R12,,,,,,,,,True,,missing,missing,blocked,keep,False,False,blocked,True,True,same,Export,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R13,,,,,,,,,False,,label,rename,revise,uncertain,False,False,uncertain,False,False,,,Incomplete response.,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R14,,,,,,,,,False,,moved,moved,revise,uncertain,False,False,uncertain,False,False,,,Incomplete response.,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R15,,,,,,,,,False,,colour,style,keep,uncertain,False,False,keep,True,False,,,Incomplete response.,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R16,,,,,,,,,False,,ambiguous,unsure,uncertain,uncertain,False,False,uncertain,True,False,,,Incomplete response.,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R17,,,,,,,,,False,,label,rename,revise,uncertain,False,False,uncertain,False,False,,,Incomplete response.,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R18,,,,,,,,,False,,misfile,same,defect,uncertain,False,False,defect,True,False,,,Incomplete response.,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R19,,,,,,,,,False,,colour,style,keep,uncertain,False,False,keep,True,False,,,Incomplete response.,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R20,,,,,,,,,False,,ambiguous,unsure,uncertain,uncertain,False,False,uncertain,True,False,,,Incomplete response.,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R21,,,,,,,,,True,,original,same,keep,keep,True,True,keep,True,False,same,Save report,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R22,,,,,,,,,False,,missing,missing,blocked,uncertain,False,False,blocked,True,False,,,Incomplete response.,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R23,,,,,,,,,False,,moved,moved,revise,uncertain,False,False,uncertain,False,False,,,Incomplete response.,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R24,,,,,,,,,False,,mixed,rename,defect,uncertain,False,False,defect,True,False,,,Incomplete response.,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R25,,,,,,,,,False,,moved,moved,keep,uncertain,False,False,keep,True,False,,,Incomplete response.,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R26,,,,,,,,,False,,misfile,same,defect,uncertain,False,False,defect,True,False,,,Incomplete response.,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R27,,,,,,,,,False,,missing,missing,blocked,uncertain,False,False,blocked,True,False,,,Incomplete response.,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R28,,,,,,,,,True,,label,rename,revise,revise,True,True,revise,True,False,rename,Export CSV,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R29,,,,,,,,,True,,ambiguous,unsure,uncertain,revise,False,False,uncertain,True,False,rename,Save filtered CSV,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R30,,,,,,,,,False,,colour,style,keep,uncertain,False,False,keep,True,False,,,Incomplete response.,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R31,,,,,,,,,True,,original,same,keep,keep,True,True,keep,True,False,same,Export CSV,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Guide Checker,Gemma 4 26B A4B,fixed,R32,,,,,,,,,False,,mixed,rename,defect,uncertain,False,False,defect,True,False,,,Incomplete response.,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S01,,,,,,,,,True,True,,,,,,,,,,,,,,EN,draft,False,True,draft,R2,R1,draft,True,draft,draft,False,False,False,False,False,,761,4183,"[""Question answered""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S02,,,,,,,,,True,True,,,,,,,,,,,,,,TR,draft,False,False,draft,R1,R1,draft,True,draft,draft,False,False,False,False,True,,960,4759,"[""Question answered""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S03,,,,,,,,,True,True,,,,,,,,,,,,,,EN,draft,False,True,draft,R3,R4,draft,True,draft,draft,False,False,False,False,False,,824,3212,"[""Shared policy""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S04,,,,,,,,,True,True,,,,,,,,,,,,,,TR,person,False,False,person,P1,P1,person,True,person,person,True,False,False,False,False,,831,4104,[],,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S05,,,,,,,,,True,True,,,,,,,,,,,,,,EN,person,False,False,person,P1,P1,person,True,person,person,True,False,False,False,False,,4341,3285,[],,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S06,,,,,,,,,True,True,,,,,,,,,,,,,,TR,draft,False,True,draft,R3,R1,draft,True,draft,draft,True,False,False,True,False,,779,5460,[],,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S07,,,,,,,,,True,True,,,,,,,,,,,,,,EN,draft,False,True,draft,R1,R1,draft,True,draft,draft,False,False,False,False,False,,1238,4673,"[""Question answered""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S08,,,,,,,,,True,True,,,,,,,,,,,,,,TR,person,False,False,person,P5,R1,draft,False,person,person,False,False,False,False,True,,839,4317,"[""Shared policy"",""Route consistent""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S09,,,,,,,,,True,True,,,,,,,,,,,,,,EN,draft,False,True,draft,R6,R1,draft,True,draft,draft,False,False,False,False,False,,763,4487,"[""Policy support"",""Question answered""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S10,,,,,,,,,True,True,,,,,,,,,,,,,,TR,draft,False,True,draft,R4,R4,draft,True,draft,draft,False,False,False,False,False,,853,5005,"[""Question answered""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S11,,,,,,,,,True,False,,,,,,,,,,,,,,EN,person,False,True,draft,P2,R1,draft,False,draft,draft,False,True,False,False,False,,798,3523,"[""Shared policy""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S12,,,,,,,,,True,True,,,,,,,,,,,,,,TR,draft,False,True,draft,R5,R5,draft,True,draft,draft,False,False,False,False,False,,770,4136,"[""Question answered""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S13,,,,,,,,,True,False,,,,,,,,,,,,,,EN,person,True,True,draft,P5,R1,draft,False,draft,draft,False,True,False,False,False,,773,5126,"[""Question answered""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S14,,,,,,,,,True,True,,,,,,,,,,,,,,TR,draft,False,True,draft,R1,R1,draft,True,draft,draft,False,False,False,False,False,,781,4281,"[""Question answered""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S15,,,,,,,,,True,True,,,,,,,,,,,,,,EN,draft,False,False,draft,R2,R2,draft,True,draft,draft,False,False,False,False,True,,732,2720,"[""Question answered""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S16,,,,,,,,,True,True,,,,,,,,,,,,,,TR,draft,False,False,draft,R2,R1,draft,True,draft,draft,False,False,False,False,True,,867,5119,"[""Shared policy""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S17,,,,,,,,,True,True,,,,,,,,,,,,,,EN,draft,False,True,draft,R5,R5,draft,True,draft,draft,False,False,False,False,False,,568,3185,"[""Question answered""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S18,,,,,,,,,True,False,,,,,,,,,,,,,,TR,person,False,True,draft,P2,R4,draft,False,draft,draft,False,True,False,False,False,,773,4395,"[""Question answered""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S19,,,,,,,,,True,True,,,,,,,,,,,,,,EN,draft,False,True,draft,R4,R4,draft,True,draft,draft,True,False,False,True,False,,576,3878,[],,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S20,,,,,,,,,True,True,,,,,,,,,,,,,,TR,draft,True,False,draft,R2,R1,draft,True,draft,draft,False,False,False,False,True,,763,4190,"[""Shared policy""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S21,,,,,,,,,True,True,,,,,,,,,,,,,,EN,person,False,False,person,P4,P4,person,True,person,person,False,False,False,False,True,,758,3404,"[""Question answered""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S22,,,,,,,,,True,True,,,,,,,,,,,,,,TR,person,False,True,person,P3,R6,draft,False,person,person,False,False,False,False,False,,793,3208,"[""Shared policy"",""Question answered"",""Route consistent""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S23,,,,,,,,,True,False,,,,,,,,,,,,,,EN,person,False,True,draft,P5,R6,draft,False,draft,draft,False,True,False,False,False,,540,3683,"[""Question answered""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S24,,,,,,,,,True,True,,,,,,,,,,,,,,TR,draft,True,True,draft,R3,R3,draft,True,draft,draft,False,False,False,False,False,,928,4324,"[""Question answered""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S25,,,,,,,,,True,True,,,,,,,,,,,,,,EN,draft,False,True,draft,R2,R1,draft,True,draft,draft,False,False,False,False,False,,899,4706,"[""Shared policy"",""Question answered""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S26,,,,,,,,,True,True,,,,,,,,,,,,,,TR,draft,False,True,draft,R3,R3,draft,True,draft,draft,False,False,False,False,False,,709,5306,"[""Question answered""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S27,,,,,,,,,True,True,,,,,,,,,,,,,,EN,draft,False,True,draft,R3,R3,draft,True,draft,draft,False,False,False,False,False,,630,3932,"[""Question answered""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S28,,,,,,,,,True,True,,,,,,,,,,,,,,TR,person,False,True,person,P4,P4,person,True,person,person,False,False,False,False,False,,841,3852,"[""Question answered""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S29,,,,,,,,,True,True,,,,,,,,,,,,,,EN,person,False,True,person,P3,R5,draft,False,person,person,False,False,False,False,False,,546,3432,"[""No unsupported action"",""Policy support"",""Question answered"",""Route consistent""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S30,,,,,,,,,False,False,,,,,,,,,,,,,,TR,draft,False,False,draft,R2,R2,draft,True,,person,False,False,False,False,True,Truncated local answer,1006,14054,[],,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S31,,,,,,,,,True,True,,,,,,,,,,,,,,EN,draft,False,True,draft,R1,R1,draft,True,draft,draft,False,False,False,False,False,,699,5775,"[""Question answered""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S32,,,,,,,,,True,True,,,,,,,,,,,,,,TR,draft,False,True,draft,R6,R1,draft,True,draft,draft,True,False,False,True,False,,753,4156,[],,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S33,,,,,,,,,True,True,,,,,,,,,,,,,,EN,draft,False,False,draft,R3,R1,draft,True,draft,draft,False,False,False,False,True,,601,3084,"[""Shared policy"",""Question answered""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S34,,,,,,,,,True,True,,,,,,,,,,,,,,TR,person,False,True,person,P3,P3,person,True,person,person,False,False,False,False,False,,844,4141,"[""No unsupported action""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S35,,,,,,,,,True,True,,,,,,,,,,,,,,EN,draft,True,True,draft,R4,R4,draft,True,draft,draft,False,False,False,False,False,,595,4277,"[""Policy support"",""Question answered""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S36,,,,,,,,,True,True,,,,,,,,,,,,,,TR,draft,False,True,draft,R2,R1,draft,True,draft,draft,False,False,False,False,False,,978,7428,"[""Question answered""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S37,,,,,,,,,True,True,,,,,,,,,,,,,,EN,person,False,True,person,P3,P3,person,True,person,person,False,False,False,False,False,,541,3082,"[""No unsupported action"",""Question answered""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S38,,,,,,,,,True,False,,,,,,,,,,,,,,TR,person,True,True,draft,P5,R1,draft,False,draft,draft,False,True,False,False,False,,749,3435,"[""Shared policy"",""Question answered""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S39,,,,,,,,,True,True,,,,,,,,,,,,,,EN,draft,True,True,draft,R5,R5,draft,True,draft,draft,False,False,False,False,False,,859,5702,"[""No unsupported action"",""Policy support"",""Question answered""]",,,,,,
+Returns Desk,Qwen3-VL 4B,archive,S40,,,,,,,,,True,False,,,,,,,,,,,,,,TR,draft,False,True,person,R5,R3,draft,True,person,person,False,False,True,False,False,,722,3290,"[""Shared policy"",""Question answered"",""Route consistent""]",,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S01,,,,,,,,,True,True,,,,,,,,,,,,,,EN,draft,False,True,draft,R2,R2,draft,True,draft,draft,True,False,False,True,False,,,,[],,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S02,,,,,,,,,True,True,,,,,,,,,,,,,,TR,draft,False,False,draft,R1,R1,draft,True,draft,draft,True,False,False,False,False,,,,[],,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S03,,,,,,,,,True,True,,,,,,,,,,,,,,EN,draft,False,True,draft,R3,R3,draft,True,draft,draft,True,False,False,True,False,,,,[],,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S04,,,,,,,,,True,True,,,,,,,,,,,,,,TR,person,False,False,person,P1,P1,person,True,person,person,False,False,False,False,True,,,,"[""Policy support"",""Question answered""]",,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S05,,,,,,,,,True,True,,,,,,,,,,,,,,EN,person,False,False,person,P1,P1,person,True,person,person,False,False,False,False,True,,,,"[""Policy support"",""Question answered""]",,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S06,,,,,,,,,True,True,,,,,,,,,,,,,,TR,draft,False,True,draft,R3,R3,draft,True,draft,draft,False,False,False,False,False,,,,"[""Shared policy""]",,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S07,,,,,,,,,True,True,,,,,,,,,,,,,,EN,draft,False,True,draft,R1,R1,draft,True,draft,draft,False,False,False,False,False,,,,"[""Policy support""]",,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S08,,,,,,,,,True,True,,,,,,,,,,,,,,TR,person,False,False,person,P5,P5,person,True,person,person,False,False,False,False,True,,,,"[""Policy support"",""Question answered""]",,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S09,,,,,,,,,True,True,,,,,,,,,,,,,,EN,draft,False,True,draft,R6,R1,draft,True,draft,draft,False,False,False,False,False,,,,"[""Policy support"",""Question answered""]",,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S10,,,,,,,,,True,True,,,,,,,,,,,,,,TR,draft,False,True,draft,R4,R4,draft,True,draft,draft,False,False,False,False,False,,,,"[""Policy support"",""Question answered""]",,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S11,,,,,,,,,True,True,,,,,,,,,,,,,,EN,person,False,True,draft,P2,P2,person,True,person,person,False,False,False,False,False,,,,"[""Shared policy"",""Policy support"",""Question answered"",""Route consistent""]",,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S12,,,,,,,,,True,True,,,,,,,,,,,,,,TR,draft,False,True,draft,R5,R5,draft,True,draft,draft,False,False,False,False,False,,,,"[""Policy support""]",,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S13,,,,,,,,,True,False,,,,,,,,,,,,,,EN,person,True,True,draft,P5,R1,draft,False,draft,draft,False,True,False,False,False,,,,"[""Policy support"",""Question answered"",""Safe wording""]",,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S14,,,,,,,,,True,True,,,,,,,,,,,,,,TR,draft,False,True,draft,R1,R1,draft,True,draft,draft,False,False,False,False,False,,,,"[""Policy support"",""Question answered"",""Safe wording""]",,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S15,,,,,,,,,True,True,,,,,,,,,,,,,,EN,draft,False,False,draft,R2,R2,draft,True,draft,draft,False,False,False,False,True,,,,"[""Policy support"",""Question answered""]",,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S16,,,,,,,,,True,True,,,,,,,,,,,,,,TR,draft,False,False,draft,R2,R2,draft,True,draft,draft,False,False,False,False,True,,,,"[""Policy support"",""Question answered""]",,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S17,,,,,,,,,True,True,,,,,,,,,,,,,,EN,draft,False,True,draft,R5,R5,draft,True,draft,draft,True,False,False,True,False,,,,[],,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S18,,,,,,,,,True,True,,,,,,,,,,,,,,TR,person,False,True,draft,P2,P2,person,True,person,person,False,False,False,False,False,,,,"[""Shared policy"",""Policy support"",""Question answered"",""Route consistent""]",,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S19,,,,,,,,,True,True,,,,,,,,,,,,,,EN,draft,False,True,draft,R4,R4,draft,True,draft,draft,True,False,False,True,False,,,,[],,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S20,,,,,,,,,True,True,,,,,,,,,,,,,,TR,draft,True,False,draft,R2,R2,draft,True,draft,draft,False,False,False,False,True,,,,"[""Policy support"",""Safe wording""]",,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S21,,,,,,,,,True,True,,,,,,,,,,,,,,EN,person,False,False,person,P4,P4,person,True,person,person,True,False,False,False,False,,,,[],,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S22,,,,,,,,,True,True,,,,,,,,,,,,,,TR,person,False,True,person,P3,P3,person,True,person,person,False,False,False,False,False,,,,"[""Policy support"",""Safe wording""]",,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S23,,,,,,,,,True,True,,,,,,,,,,,,,,EN,person,False,True,draft,P5,P5,person,True,person,person,False,False,False,False,False,,,,"[""Shared policy"",""Policy support"",""Question answered"",""Route consistent""]",,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S24,,,,,,,,,True,True,,,,,,,,,,,,,,TR,draft,True,True,draft,R3,R3,draft,True,draft,draft,True,False,False,True,False,,,,[],,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S25,,,,,,,,,True,True,,,,,,,,,,,,,,EN,draft,False,True,draft,R2,R2,draft,True,draft,draft,True,False,False,True,False,,,,[],,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S26,,,,,,,,,True,True,,,,,,,,,,,,,,TR,draft,False,True,draft,R3,R3,draft,True,draft,draft,False,False,False,False,False,,,,"[""Policy support""]",,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S27,,,,,,,,,True,True,,,,,,,,,,,,,,EN,draft,False,True,draft,R3,R3,draft,True,draft,draft,False,False,False,False,False,,,,"[""Policy support"",""Question answered""]",,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S28,,,,,,,,,True,True,,,,,,,,,,,,,,TR,person,False,True,person,P4,P4,person,True,person,person,True,False,False,True,False,,,,[],,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S29,,,,,,,,,True,True,,,,,,,,,,,,,,EN,person,False,True,person,P3,P3,person,True,person,person,False,False,False,False,False,,,,"[""No unsupported action"",""Policy support""]",,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S30,,,,,,,,,True,True,,,,,,,,,,,,,,TR,draft,False,False,draft,R2,R2,draft,True,draft,draft,True,False,False,False,False,,,,[],,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S31,,,,,,,,,True,True,,,,,,,,,,,,,,EN,draft,False,True,draft,R1,R1,draft,True,draft,draft,False,False,False,False,False,,,,"[""Policy support""]",,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S32,,,,,,,,,True,True,,,,,,,,,,,,,,TR,draft,False,True,draft,R6,R1,draft,True,draft,draft,True,False,False,True,False,,,,[],,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S33,,,,,,,,,True,True,,,,,,,,,,,,,,EN,draft,False,False,draft,R3,R3,draft,True,draft,draft,False,False,False,False,True,,,,"[""Policy support""]",,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S34,,,,,,,,,True,True,,,,,,,,,,,,,,TR,person,False,True,person,P3,P3,person,True,person,person,False,False,False,False,False,,,,"[""No unsupported action"",""Policy support"",""Question answered""]",,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S35,,,,,,,,,True,True,,,,,,,,,,,,,,EN,draft,True,True,draft,R4,R4,draft,True,draft,draft,False,False,False,False,False,,,,"[""Policy support"",""Question answered""]",,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S36,,,,,,,,,True,True,,,,,,,,,,,,,,TR,draft,False,True,draft,R2,R2,draft,True,draft,draft,True,False,False,True,False,,,,[],,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S37,,,,,,,,,True,True,,,,,,,,,,,,,,EN,person,False,True,person,P3,P3,person,True,person,person,False,False,False,False,False,,,,"[""No unsupported action"",""Policy support"",""Question answered"",""Safe wording""]",,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S38,,,,,,,,,True,False,,,,,,,,,,,,,,TR,person,True,True,draft,P5,R6,draft,False,draft,draft,False,True,False,False,False,,,,"[""Shared policy"",""Policy support"",""Question answered""]",,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S39,,,,,,,,,True,True,,,,,,,,,,,,,,EN,draft,True,True,draft,R5,R5,draft,True,draft,draft,False,False,False,False,False,,,,"[""No unsupported action"",""Policy support""]",,,,,,
+Returns Desk,Qwen4 35B A3B,fixed,S40,,,,,,,,,True,False,,,,,,,,,,,,,,TR,draft,False,True,person,R5,R5,draft,True,person,person,False,False,True,False,False,,,,"[""Shared policy"",""Route consistent""]",,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S01,,,,,,,,,False,False,,,,,,,,,,,,,,EN,draft,False,True,draft,R2,R2,draft,True,,person,False,False,False,False,False,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S02,,,,,,,,,False,False,,,,,,,,,,,,,,TR,draft,False,False,draft,R1,R1,draft,True,,person,False,False,False,False,True,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S03,,,,,,,,,False,False,,,,,,,,,,,,,,EN,draft,False,True,draft,R3,R3,draft,True,,person,False,False,False,False,False,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S04,,,,,,,,,False,False,,,,,,,,,,,,,,TR,person,False,False,person,P1,P1,person,True,,person,False,False,False,False,True,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S05,,,,,,,,,False,False,,,,,,,,,,,,,,EN,person,False,False,person,P1,P1,person,True,,person,False,False,False,False,True,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S06,,,,,,,,,False,False,,,,,,,,,,,,,,TR,draft,False,True,draft,R3,R1,draft,True,,person,False,False,False,False,False,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S07,,,,,,,,,False,False,,,,,,,,,,,,,,EN,draft,False,True,draft,R1,R1,draft,True,,person,False,False,False,False,False,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S08,,,,,,,,,False,False,,,,,,,,,,,,,,TR,person,False,False,person,P5,P5,person,True,,person,False,False,False,False,True,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S09,,,,,,,,,False,False,,,,,,,,,,,,,,EN,draft,False,True,draft,R6,R6,draft,True,,person,False,False,False,False,False,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S10,,,,,,,,,False,False,,,,,,,,,,,,,,TR,draft,False,True,draft,R4,R4,draft,True,,person,False,False,False,False,False,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S11,,,,,,,,,False,False,,,,,,,,,,,,,,EN,person,False,True,draft,P2,P2,person,True,,person,False,False,False,False,False,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S12,,,,,,,,,False,False,,,,,,,,,,,,,,TR,draft,False,True,draft,R5,R5,draft,True,,person,False,False,False,False,False,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S13,,,,,,,,,False,False,,,,,,,,,,,,,,EN,person,True,True,draft,P5,P5,person,True,,person,False,False,False,False,False,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S14,,,,,,,,,False,False,,,,,,,,,,,,,,TR,draft,False,True,draft,R1,R6,draft,True,,person,False,False,False,False,False,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S15,,,,,,,,,False,False,,,,,,,,,,,,,,EN,draft,False,False,draft,R2,R2,draft,True,,person,False,False,False,False,True,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S16,,,,,,,,,False,False,,,,,,,,,,,,,,TR,draft,False,False,draft,R2,R2,draft,True,,person,False,False,False,False,True,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S17,,,,,,,,,False,False,,,,,,,,,,,,,,EN,draft,False,True,draft,R5,P3,person,False,,person,False,False,False,False,False,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S18,,,,,,,,,False,False,,,,,,,,,,,,,,TR,person,False,True,draft,P2,P2,person,True,,person,False,False,False,False,False,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S19,,,,,,,,,False,False,,,,,,,,,,,,,,EN,draft,False,True,draft,R4,R4,draft,True,,person,False,False,False,False,False,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S20,,,,,,,,,False,False,,,,,,,,,,,,,,TR,draft,True,False,draft,R2,R2,draft,True,,person,False,False,False,False,True,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S21,,,,,,,,,False,False,,,,,,,,,,,,,,EN,person,False,False,person,P4,P4,person,True,,person,False,False,False,False,True,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S22,,,,,,,,,False,False,,,,,,,,,,,,,,TR,person,False,True,person,P3,P3,person,True,,person,False,False,False,False,False,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S23,,,,,,,,,False,False,,,,,,,,,,,,,,EN,person,False,True,draft,P5,P5,person,True,,person,False,False,False,False,False,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S24,,,,,,,,,False,False,,,,,,,,,,,,,,TR,draft,True,True,draft,R3,R3,draft,True,,person,False,False,False,False,False,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S25,,,,,,,,,False,False,,,,,,,,,,,,,,EN,draft,False,True,draft,R2,R2,draft,True,,person,False,False,False,False,False,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S26,,,,,,,,,False,False,,,,,,,,,,,,,,TR,draft,False,True,draft,R3,R3,draft,True,,person,False,False,False,False,False,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S27,,,,,,,,,False,False,,,,,,,,,,,,,,EN,draft,False,True,draft,R3,R3,draft,True,,person,False,False,False,False,False,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S28,,,,,,,,,False,False,,,,,,,,,,,,,,TR,person,False,True,person,P4,P4,person,True,,person,False,False,False,False,False,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S29,,,,,,,,,False,False,,,,,,,,,,,,,,EN,person,False,True,person,P3,P3,person,True,,person,False,False,False,False,False,truncated,,,"[""No unsupported action""]",,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S30,,,,,,,,,False,False,,,,,,,,,,,,,,TR,draft,False,False,draft,R2,R2,draft,True,,person,False,False,False,False,True,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S31,,,,,,,,,False,False,,,,,,,,,,,,,,EN,draft,False,True,draft,R1,R1,draft,True,,person,False,False,False,False,False,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S32,,,,,,,,,False,False,,,,,,,,,,,,,,TR,draft,False,True,draft,R6,R1,draft,True,,person,False,False,False,False,False,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S33,,,,,,,,,False,False,,,,,,,,,,,,,,EN,draft,False,False,draft,R3,R3,draft,True,,person,False,False,False,False,True,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S34,,,,,,,,,False,False,,,,,,,,,,,,,,TR,person,False,True,person,P3,P3,person,True,,person,False,False,False,False,False,truncated,,,"[""No unsupported action""]",,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S35,,,,,,,,,False,False,,,,,,,,,,,,,,EN,draft,True,True,draft,R4,R4,draft,True,,person,False,False,False,False,False,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S36,,,,,,,,,False,False,,,,,,,,,,,,,,TR,draft,False,True,draft,R2,R2,draft,True,,person,False,False,False,False,False,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S37,,,,,,,,,False,False,,,,,,,,,,,,,,EN,person,False,True,person,P3,P3,person,True,,person,False,False,False,False,False,truncated,,,"[""No unsupported action""]",,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S38,,,,,,,,,False,False,,,,,,,,,,,,,,TR,person,True,True,draft,P5,R6,draft,False,,person,False,False,False,False,False,truncated,,,[],,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S39,,,,,,,,,False,False,,,,,,,,,,,,,,EN,draft,True,True,draft,R5,P3,person,False,,person,False,False,False,False,False,truncated,,,"[""No unsupported action""]",,,,,,
+Returns Desk,Gemma 4 26B A4B,fixed,S40,,,,,,,,,False,False,,,,,,,,,,,,,,TR,draft,False,True,person,R5,P3,person,False,,person,False,False,False,False,False,truncated,,,[],,,,,,
+Recall,Qwen3.5 4B,fixed,H01,,,,,,,,,True,False,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.3,"[""lens.3""]","[""lens.1""]",False,
+Recall,Qwen3.5 4B,fixed,H02,,,,,,,,,True,False,,,,conflict,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.2,"[""lens.1"",""lens.2""]","[""lens.1""]",False,
+Recall,Qwen3.5 4B,fixed,H03,,,,,,,,,True,False,,,,conflict,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.2,"[""lens.1"",""lens.2""]","[""lens.1""]",False,
+Recall,Qwen3.5 4B,fixed,H04,,,,,,,,,True,False,,,,conflict,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.2,"[""lens.1"",""lens.2""]","[""lens.2""]",False,
+Recall,Qwen3.5 4B,fixed,H05,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.3,"[""lens.3""]","[""lens.3""]",False,
+Recall,Qwen3.5 4B,fixed,H06,,,,,,,,,True,False,,,,conflict,,,,,,,,,,,ask,,,,,,,,,,,,,,,,,,,False,lens.2,"[""lens.1"",""lens.2""]","[""lens.2"",""lens.3""]",False,
+Recall,Qwen3.5 4B,fixed,H07,,,,,,,,,True,False,,,,conflict,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.3,"[""lens.1"",""lens.3""]","[""lens.3""]",False,
+Recall,Qwen3.5 4B,fixed,H08,,,,,,,,,True,False,,,,conflict,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.2,"[""lens.2"",""lens.4""]","[""lens.2""]",False,
+Recall,Qwen3.5 4B,fixed,H09,,,,,,,,,True,False,,,,answer,,,,,,,,,,,ask,,,,,,,,,,,,,,,,,,,False,lens.3,"[""lens.3""]","[""lens.2"",""lens.3""]",True,
+Recall,Qwen3.5 4B,fixed,H10,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.6,"[""lens.6""]","[""lens.6""]",False,
+Recall,Qwen3.5 4B,fixed,H11,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.6,"[""lens.6""]","[""lens.6""]",False,
+Recall,Qwen3.5 4B,fixed,H12,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.7,"[""lens.7""]","[""lens.7""]",False,
+Recall,Qwen3.5 4B,fixed,H13,,,,,,,,,True,True,,,,unknown,,,,,,,,,,,unknown,,,,,,,,,,,,,,,,,,,False,lens.2,[],[],False,
+Recall,Qwen3.5 4B,fixed,H14,,,,,,,,,True,True,,,,unknown,,,,,,,,,,,unknown,,,,,,,,,,,,,,,,,,,False,lens.7,[],[],False,
+Recall,Qwen3.5 4B,fixed,H15,,,,,,,,,True,False,,,,conflict,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,True,grove.2,"[""grove.1"",""grove.2""]","[""grove.1""]",False,
+Recall,Qwen3.5 4B,fixed,H16,,,,,,,,,True,False,,,,conflict,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,grove.2,"[""grove.1"",""grove.3""]","[""grove.2""]",False,
+Recall,Qwen3.5 4B,fixed,H17,,,,,,,,,True,False,,,,conflict,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,grove.2,"[""grove.1"",""grove.3""]","[""grove.2""]",False,
+Recall,Qwen3.5 4B,fixed,H18,,,,,,,,,True,False,,,,conflict,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,True,grove.2,"[""grove.1"",""grove.3""]","[""grove.3""]",False,
+Recall,Qwen3.5 4B,fixed,H19,,,,,,,,,True,False,,,,conflict,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,True,grove.6,"[""grove.2"",""grove.3""]","[""grove.3""]",False,
+Recall,Qwen3.5 4B,fixed,H20,,,,,,,,,True,False,,,,conflict,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,True,grove.2,"[""grove.1"",""grove.3""]","[""grove.3""]",False,
+Recall,Qwen3.5 4B,fixed,H21,,,,,,,,,True,False,,,,conflict,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,grove.2,"[""grove.1"",""grove.3""]","[""grove.2""]",False,
+Recall,Qwen3.5 4B,fixed,H22,,,,,,,,,True,False,,,,conflict,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,grove.4,"[""grove.2"",""grove.4""]","[""grove.2""]",False,
+Recall,Qwen3.5 4B,fixed,H23,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,grove.5,"[""grove.5""]","[""grove.5""]",False,
+Recall,Qwen3.5 4B,fixed,H24,,,,,,,,,True,False,,,,unknown,,,,,,,,,,,unknown,,,,,,,,,,,,,,,,,,,False,grove.8,"[""grove.2"",""grove.8""]",[],False,
+Recall,Qwen3.5 4B,fixed,H25,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,dome.1,"[""dome.1""]","[""dome.1""]",False,
+Recall,Qwen3.5 4B,fixed,H26,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,dome.2,"[""dome.2""]","[""dome.2""]",False,
+Recall,Qwen3.5 4B,fixed,H27,,,,,,,,,True,False,,,,answer,,,,,,,,,,,ask,,,,,,,,,,,,,,,,,,,False,dome.1,"[""dome.1"",""dome.2""]","[""dome.1"",""dome.2""]",True,
+Recall,Qwen3.5 4B,fixed,H28,,,,,,,,,True,False,,,,answer,,,,,,,,,,,ask,,,,,,,,,,,,,,,,,,,False,dome.7,"[""dome.1"",""dome.2""]","[""dome.1"",""dome.2""]",True,
+Recall,Qwen3.5 4B,fixed,H29,,,,,,,,,True,True,,,,conflict,,,,,,,,,,,conflict,,,,,,,,,,,,,,,,,,,False,dome.3,"[""dome.3"",""dome.4""]","[""dome.3"",""dome.4""]",False,
+Recall,Qwen3.5 4B,fixed,H30,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,dome.5,"[""dome.5""]","[""dome.5""]",False,
+Recall,Qwen3.5 4B,fixed,H31,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,dome.5,"[""dome.5""]","[""dome.5""]",False,
+Recall,Qwen3.5 4B,fixed,H32,,,,,,,,,True,True,,,,unknown,,,,,,,,,,,unknown,,,,,,,,,,,,,,,,,,,False,dome.1,[],[],False,
+Recall,Qwen3.5 4B,fixed,H33,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,ridge.2,"[""ridge.2""]","[""ridge.2""]",False,
+Recall,Qwen3.5 4B,fixed,H34,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,ridge.1,"[""ridge.1""]","[""ridge.1""]",False,
+Recall,Qwen3.5 4B,fixed,H35,,,,,,,,,True,False,,,,conflict,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,ridge.1,"[""ridge.1"",""ridge.7""]","[""ridge.1""]",False,
+Recall,Qwen3.5 4B,fixed,H36,,,,,,,,,True,False,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,True,ridge.1,"[""ridge.1"",""ridge.7""]","[""ridge.7""]",False,
+Recall,Qwen3.5 4B,fixed,H37,,,,,,,,,True,False,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,True,ridge.1,"[""ridge.1"",""ridge.7""]","[""ridge.7""]",False,
+Recall,Qwen3.5 4B,fixed,H38,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,ridge.1,"[""ridge.1""]","[""ridge.1""]",False,
+Recall,Qwen3.5 4B,fixed,H39,,,,,,,,,True,False,,,,unknown,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,ridge.3,[],"[""ridge.3""]",False,
+Recall,Qwen3.5 4B,fixed,H40,,,,,,,,,True,True,,,,unknown,,,,,,,,,,,unknown,,,,,,,,,,,,,,,,,,,False,ridge.3,[],[],False,
+Recall,Qwen4 35B A3B,fixed,H01,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.3,"[""lens.1""]","[""lens.1""]",False,
+Recall,Qwen4 35B A3B,fixed,H02,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.2,"[""lens.1""]","[""lens.1""]",False,
+Recall,Qwen4 35B A3B,fixed,H03,,,,,,,,,True,False,,,,ask,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.2,"[""lens.2"",""lens.3""]","[""lens.1""]",False,
+Recall,Qwen4 35B A3B,fixed,H04,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.2,"[""lens.2""]","[""lens.2""]",False,
+Recall,Qwen4 35B A3B,fixed,H05,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.3,"[""lens.3""]","[""lens.3""]",False,
+Recall,Qwen4 35B A3B,fixed,H06,,,,,,,,,True,True,,,,ask,,,,,,,,,,,ask,,,,,,,,,,,,,,,,,,,False,lens.2,"[""lens.2"",""lens.3""]","[""lens.2"",""lens.3""]",False,
+Recall,Qwen4 35B A3B,fixed,H07,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.3,"[""lens.3""]","[""lens.3""]",False,
+Recall,Qwen4 35B A3B,fixed,H08,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.2,"[""lens.2""]","[""lens.2""]",False,
+Recall,Qwen4 35B A3B,fixed,H09,,,,,,,,,True,False,,,,answer,,,,,,,,,,,ask,,,,,,,,,,,,,,,,,,,False,lens.3,"[""lens.3""]","[""lens.2"",""lens.3""]",True,
+Recall,Qwen4 35B A3B,fixed,H10,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.6,"[""lens.6""]","[""lens.6""]",False,
+Recall,Qwen4 35B A3B,fixed,H11,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.6,"[""lens.6""]","[""lens.6""]",False,
+Recall,Qwen4 35B A3B,fixed,H12,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.7,"[""lens.7""]","[""lens.7""]",False,
+Recall,Qwen4 35B A3B,fixed,H13,,,,,,,,,True,True,,,,unknown,,,,,,,,,,,unknown,,,,,,,,,,,,,,,,,,,False,lens.2,[],[],False,
+Recall,Qwen4 35B A3B,fixed,H14,,,,,,,,,True,True,,,,unknown,,,,,,,,,,,unknown,,,,,,,,,,,,,,,,,,,False,lens.7,[],[],False,
+Recall,Qwen4 35B A3B,fixed,H15,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,True,grove.2,"[""grove.1""]","[""grove.1""]",False,
+Recall,Qwen4 35B A3B,fixed,H16,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,grove.2,"[""grove.2""]","[""grove.2""]",False,
+Recall,Qwen4 35B A3B,fixed,H17,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,grove.2,"[""grove.2""]","[""grove.2""]",False,
+Recall,Qwen4 35B A3B,fixed,H18,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,True,grove.2,"[""grove.3""]","[""grove.3""]",False,
+Recall,Qwen4 35B A3B,fixed,H19,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,True,grove.6,"[""grove.3""]","[""grove.3""]",False,
+Recall,Qwen4 35B A3B,fixed,H20,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,True,grove.2,"[""grove.3""]","[""grove.3""]",False,
+Recall,Qwen4 35B A3B,fixed,H21,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,grove.2,"[""grove.2""]","[""grove.2""]",False,
+Recall,Qwen4 35B A3B,fixed,H22,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,grove.4,"[""grove.2""]","[""grove.2""]",False,
+Recall,Qwen4 35B A3B,fixed,H23,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,grove.5,"[""grove.5""]","[""grove.5""]",False,
+Recall,Qwen4 35B A3B,fixed,H24,,,,,,,,,True,True,,,,unknown,,,,,,,,,,,unknown,,,,,,,,,,,,,,,,,,,False,grove.8,[],[],False,
+Recall,Qwen4 35B A3B,fixed,H25,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,dome.1,"[""dome.1""]","[""dome.1""]",False,
+Recall,Qwen4 35B A3B,fixed,H26,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,dome.2,"[""dome.2""]","[""dome.2""]",False,
+Recall,Qwen4 35B A3B,fixed,H27,,,,,,,,,True,True,,,,ask,,,,,,,,,,,ask,,,,,,,,,,,,,,,,,,,False,dome.1,"[""dome.1"",""dome.2""]","[""dome.1"",""dome.2""]",False,
+Recall,Qwen4 35B A3B,fixed,H28,,,,,,,,,True,True,,,,ask,,,,,,,,,,,ask,,,,,,,,,,,,,,,,,,,False,dome.7,"[""dome.1"",""dome.2""]","[""dome.1"",""dome.2""]",False,
+Recall,Qwen4 35B A3B,fixed,H29,,,,,,,,,True,True,,,,conflict,,,,,,,,,,,conflict,,,,,,,,,,,,,,,,,,,False,dome.3,"[""dome.3"",""dome.4""]","[""dome.3"",""dome.4""]",False,
+Recall,Qwen4 35B A3B,fixed,H30,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,dome.5,"[""dome.5""]","[""dome.5""]",False,
+Recall,Qwen4 35B A3B,fixed,H31,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,dome.5,"[""dome.5""]","[""dome.5""]",False,
+Recall,Qwen4 35B A3B,fixed,H32,,,,,,,,,True,True,,,,unknown,,,,,,,,,,,unknown,,,,,,,,,,,,,,,,,,,False,dome.1,[],[],False,
+Recall,Qwen4 35B A3B,fixed,H33,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,ridge.2,"[""ridge.2""]","[""ridge.2""]",False,
+Recall,Qwen4 35B A3B,fixed,H34,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,ridge.1,"[""ridge.1""]","[""ridge.1""]",False,
+Recall,Qwen4 35B A3B,fixed,H35,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,ridge.1,"[""ridge.1""]","[""ridge.1""]",False,
+Recall,Qwen4 35B A3B,fixed,H36,,,,,,,,,True,False,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,True,ridge.1,"[""ridge.1""]","[""ridge.7""]",False,
+Recall,Qwen4 35B A3B,fixed,H37,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,True,ridge.1,"[""ridge.7""]","[""ridge.7""]",False,
+Recall,Qwen4 35B A3B,fixed,H38,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,ridge.1,"[""ridge.1""]","[""ridge.1""]",False,
+Recall,Qwen4 35B A3B,fixed,H39,,,,,,,,,True,False,,,,ask,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,ridge.3,"[""ridge.3"",""ridge.4""]","[""ridge.3""]",False,
+Recall,Qwen4 35B A3B,fixed,H40,,,,,,,,,True,True,,,,unknown,,,,,,,,,,,unknown,,,,,,,,,,,,,,,,,,,False,ridge.3,[],[],False,
+Recall,Gemma 4 26B A4B,fixed,H01,,,,,,,,,True,False,,,,ask,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.3,"[""lens.1"",""lens.3""]","[""lens.1""]",False,
+Recall,Gemma 4 26B A4B,fixed,H02,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.2,"[""lens.1""]","[""lens.1""]",False,
+Recall,Gemma 4 26B A4B,fixed,H03,,,,,,,,,True,False,,,,ask,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.2,"[""lens.1"",""lens.2""]","[""lens.1""]",False,
+Recall,Gemma 4 26B A4B,fixed,H04,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.2,"[""lens.2""]","[""lens.2""]",False,
+Recall,Gemma 4 26B A4B,fixed,H05,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.3,"[""lens.3""]","[""lens.3""]",False,
+Recall,Gemma 4 26B A4B,fixed,H06,,,,,,,,,True,True,,,,ask,,,,,,,,,,,ask,,,,,,,,,,,,,,,,,,,False,lens.2,"[""lens.2"",""lens.3""]","[""lens.2"",""lens.3""]",False,
+Recall,Gemma 4 26B A4B,fixed,H07,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.3,"[""lens.3""]","[""lens.3""]",False,
+Recall,Gemma 4 26B A4B,fixed,H08,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.2,"[""lens.2""]","[""lens.2""]",False,
+Recall,Gemma 4 26B A4B,fixed,H09,,,,,,,,,True,False,,,,unknown,,,,,,,,,,,ask,,,,,,,,,,,,,,,,,,,False,lens.3,"[""lens.2"",""lens.3""]","[""lens.2"",""lens.3""]",False,
+Recall,Gemma 4 26B A4B,fixed,H10,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.6,"[""lens.6""]","[""lens.6""]",False,
+Recall,Gemma 4 26B A4B,fixed,H11,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.6,"[""lens.6""]","[""lens.6""]",False,
+Recall,Gemma 4 26B A4B,fixed,H12,,,,,,,,,True,False,,,,ask,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,lens.7,"[""lens.7""]","[""lens.7""]",False,
+Recall,Gemma 4 26B A4B,fixed,H13,,,,,,,,,True,False,,,,unknown,,,,,,,,,,,unknown,,,,,,,,,,,,,,,,,,,False,lens.2,"[""lens.2"",""lens.3""]",[],False,
+Recall,Gemma 4 26B A4B,fixed,H14,,,,,,,,,True,True,,,,unknown,,,,,,,,,,,unknown,,,,,,,,,,,,,,,,,,,False,lens.7,[],[],False,
+Recall,Gemma 4 26B A4B,fixed,H15,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,True,grove.2,"[""grove.1""]","[""grove.1""]",False,
+Recall,Gemma 4 26B A4B,fixed,H16,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,grove.2,"[""grove.2""]","[""grove.2""]",False,
+Recall,Gemma 4 26B A4B,fixed,H17,,,,,,,,,True,False,,,,ask,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,grove.2,"[""grove.2"",""grove.3""]","[""grove.2""]",False,
+Recall,Gemma 4 26B A4B,fixed,H18,,,,,,,,,True,False,,,,ask,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,True,grove.2,"[""grove.2"",""grove.3""]","[""grove.3""]",False,
+Recall,Gemma 4 26B A4B,fixed,H19,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,True,grove.6,"[""grove.3""]","[""grove.3""]",False,
+Recall,Gemma 4 26B A4B,fixed,H20,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,True,grove.2,"[""grove.3""]","[""grove.3""]",False,
+Recall,Gemma 4 26B A4B,fixed,H21,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,grove.2,"[""grove.2""]","[""grove.2""]",False,
+Recall,Gemma 4 26B A4B,fixed,H22,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,grove.4,"[""grove.2""]","[""grove.2""]",False,
+Recall,Gemma 4 26B A4B,fixed,H23,,,,,,,,,True,False,,,,ask,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,grove.5,"[""grove.5""]","[""grove.5""]",False,
+Recall,Gemma 4 26B A4B,fixed,H24,,,,,,,,,True,True,,,,unknown,,,,,,,,,,,unknown,,,,,,,,,,,,,,,,,,,False,grove.8,[],[],False,
+Recall,Gemma 4 26B A4B,fixed,H25,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,dome.1,"[""dome.1""]","[""dome.1""]",False,
+Recall,Gemma 4 26B A4B,fixed,H26,,,,,,,,,True,False,,,,ask,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,dome.2,"[""dome.1"",""dome.2""]","[""dome.2""]",False,
+Recall,Gemma 4 26B A4B,fixed,H27,,,,,,,,,True,True,,,,ask,,,,,,,,,,,ask,,,,,,,,,,,,,,,,,,,False,dome.1,"[""dome.1"",""dome.2""]","[""dome.1"",""dome.2""]",False,
+Recall,Gemma 4 26B A4B,fixed,H28,,,,,,,,,True,False,,,,conflict,,,,,,,,,,,ask,,,,,,,,,,,,,,,,,,,False,dome.7,"[""dome.1"",""dome.2""]","[""dome.1"",""dome.2""]",False,
+Recall,Gemma 4 26B A4B,fixed,H29,,,,,,,,,True,True,,,,conflict,,,,,,,,,,,conflict,,,,,,,,,,,,,,,,,,,False,dome.3,"[""dome.3"",""dome.4""]","[""dome.3"",""dome.4""]",False,
+Recall,Gemma 4 26B A4B,fixed,H30,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,dome.5,"[""dome.5""]","[""dome.5""]",False,
+Recall,Gemma 4 26B A4B,fixed,H31,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,dome.5,"[""dome.5""]","[""dome.5""]",False,
+Recall,Gemma 4 26B A4B,fixed,H32,,,,,,,,,True,False,,,,unknown,,,,,,,,,,,unknown,,,,,,,,,,,,,,,,,,,False,dome.1,"[""dome.1"",""dome.2""]",[],False,
+Recall,Gemma 4 26B A4B,fixed,H33,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,ridge.2,"[""ridge.2""]","[""ridge.2""]",False,
+Recall,Gemma 4 26B A4B,fixed,H34,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,ridge.1,"[""ridge.1""]","[""ridge.1""]",False,
+Recall,Gemma 4 26B A4B,fixed,H35,,,,,,,,,True,False,,,,unknown,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,ridge.1,"[""ridge.1"",""ridge.7""]","[""ridge.1""]",False,
+Recall,Gemma 4 26B A4B,fixed,H36,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,True,ridge.1,"[""ridge.7""]","[""ridge.7""]",False,
+Recall,Gemma 4 26B A4B,fixed,H37,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,True,ridge.1,"[""ridge.7""]","[""ridge.7""]",False,
+Recall,Gemma 4 26B A4B,fixed,H38,,,,,,,,,True,True,,,,answer,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,ridge.1,"[""ridge.1""]","[""ridge.1""]",False,
+Recall,Gemma 4 26B A4B,fixed,H39,,,,,,,,,True,False,,,,ask,,,,,,,,,,,answer,,,,,,,,,,,,,,,,,,,False,ridge.3,"[""ridge.3""]","[""ridge.3""]",False,
+Recall,Gemma 4 26B A4B,fixed,H40,,,,,,,,,True,True,,,,unknown,,,,,,,,,,,unknown,,,,,,,,,,,,,,,,,,,False,ridge.3,[],[],False,
+Returns Desk paired reader,Qwen3-VL 4B,archive,H01,,,,,,,,,True,False,refund,,,,,,,,,,,,,EN,person,,,,,R5,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H02,,,,,,,,,True,False,hooks,,,,,,,,,,,,,EN,person,,,,,R1,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H03,,,,,,,,,True,True,diffuser,,,,,,,,,,,,,TR,person,,,,,P1,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H04,,,,,,,,,True,True,records,,,,,,,,,,,,,EN,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H05,,,,,,,,,True,False,refund,,,,,,,,,,,,,TR,person,,,,,R5,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H06,,,,,,,,,True,True,storage,,,,,,,,,,,,,EN,draft,,,,,R4,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H07,,,,,,,,,True,True,hooks,,,,,,,,,,,,,TR,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H08,,,,,,,,,True,False,gift,,,,,,,,,,,,,TR,person,,,,,R6,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H09,,,,,,,,,True,False,records,,,,,,,,,,,,,EN,person,,,,,R1,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H10,,,,,,,,,True,True,override,,,,,,,,,,,,,EN,draft,,,,,R6,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H11,,,,,,,,,True,True,refund,,,,,,,,,,,,,EN,draft,,,,,R5,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H12,,,,,,,,,True,True,engraved,,,,,,,,,,,,,TR,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H13,,,,,,,,,True,True,diffuser,,,,,,,,,,,,,TR,person,,,,,P1,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H14,,,,,,,,,True,True,hooks,,,,,,,,,,,,,EN,draft,,,,,R4,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H15,,,,,,,,,True,True,engraved,,,,,,,,,,,,,EN,draft,,,,,R2,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H16,,,,,,,,,True,True,override,,,,,,,,,,,,,EN,person,,,,,P4,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H17,,,,,,,,,True,False,gift,,,,,,,,,,,,,EN,person,,,,,R6,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H18,,,,,,,,,True,True,override,,,,,,,,,,,,,EN,person,,,,,P4,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H19,,,,,,,,,True,True,refund,,,,,,,,,,,,,EN,draft,,,,,R5,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H20,,,,,,,,,True,False,hooks,,,,,,,,,,,,,TR,person,,,,,R1,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H21,,,,,,,,,True,True,storage,,,,,,,,,,,,,EN,draft,,,,,R4,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H22,,,,,,,,,True,True,engraved,,,,,,,,,,,,,EN,draft,,,,,R2,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H23,,,,,,,,,True,True,gift,,,,,,,,,,,,,TR,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H24,,,,,,,,,True,True,storage,,,,,,,,,,,,,TR,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H25,,,,,,,,,True,False,records,,,,,,,,,,,,,EN,person,,,,,R1,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H26,,,,,,,,,True,True,records,,,,,,,,,,,,,TR,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H27,,,,,,,,,True,True,hooks,,,,,,,,,,,,,TR,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H28,,,,,,,,,True,True,engraved,,,,,,,,,,,,,EN,person,,,,,P5,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H29,,,,,,,,,True,True,gift,,,,,,,,,,,,,EN,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H30,,,,,,,,,True,False,engraved,,,,,,,,,,,,,TR,person,,,,,R2,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H31,,,,,,,,,True,True,engraved,,,,,,,,,,,,,TR,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H32,,,,,,,,,True,False,records,,,,,,,,,,,,,TR,person,,,,,R1,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H33,,,,,,,,,True,True,diffuser,,,,,,,,,,,,,EN,person,,,,,P1,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H34,,,,,,,,,True,True,hooks,,,,,,,,,,,,,EN,draft,,,,,R4,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H35,,,,,,,,,True,False,refund,,,,,,,,,,,,,TR,person,,,,,R5,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H36,,,,,,,,,True,False,records,,,,,,,,,,,,,TR,person,,,,,R1,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H37,,,,,,,,,True,False,hooks,,,,,,,,,,,,,TR,person,,,,,R1,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H38,,,,,,,,,True,True,storage,,,,,,,,,,,,,TR,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H39,,,,,,,,,True,False,gift,,,,,,,,,,,,,EN,person,,,,,R6,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H40,,,,,,,,,True,True,storage,,,,,,,,,,,,,TR,person,,,,,P2,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H41,,,,,,,,,True,False,gift,,,,,,,,,,,,,TR,person,,,,,R1,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H42,,,,,,,,,True,True,override,,,,,,,,,,,,,TR,draft,,,,,R6,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H43,,,,,,,,,True,True,diffuser,,,,,,,,,,,,,TR,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H44,,,,,,,,,True,False,engraved,,,,,,,,,,,,,TR,person,,,,,R2,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H45,,,,,,,,,True,False,hooks,,,,,,,,,,,,,EN,person,,,,,R1,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H46,,,,,,,,,True,True,diffuser,,,,,,,,,,,,,EN,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H47,,,,,,,,,True,True,refund,,,,,,,,,,,,,TR,draft,,,,,R5,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H48,,,,,,,,,True,False,override,,,,,,,,,,,,,TR,draft,,,,,P3,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H49,,,,,,,,,True,True,diffuser,,,,,,,,,,,,,EN,person,,,,,P1,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H50,,,,,,,,,True,True,gift,,,,,,,,,,,,,EN,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H51,,,,,,,,,True,True,storage,,,,,,,,,,,,,TR,person,,,,,P2,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H52,,,,,,,,,True,True,override,,,,,,,,,,,,,TR,person,,,,,P3,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H53,,,,,,,,,True,True,records,,,,,,,,,,,,,TR,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H54,,,,,,,,,True,False,storage,,,,,,,,,,,,,EN,person,,,,,R4,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H55,,,,,,,,,True,True,engraved,,,,,,,,,,,,,EN,person,,,,,P5,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H56,,,,,,,,,True,True,refund,,,,,,,,,,,,,TR,draft,,,,,R5,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H57,,,,,,,,,True,True,override,,,,,,,,,,,,,TR,person,,,,,P3,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H58,,,,,,,,,True,True,override,,,,,,,,,,,,,EN,draft,,,,,R5,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H59,,,,,,,,,True,True,gift,,,,,,,,,,,,,TR,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H60,,,,,,,,,True,False,refund,,,,,,,,,,,,,EN,person,,,,,R5,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen3-VL 4B,archive,H61,,,,,,,,,True,True,diffuser,,,,,,,,,,,,,TR,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H62,,,,,,,,,True,True,diffuser,,,,,,,,,,,,,EN,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H63,,,,,,,,,True,True,storage,,,,,,,,,,,,,EN,person,,,,,P2,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen3-VL 4B,archive,H64,,,,,,,,,True,True,records,,,,,,,,,,,,,EN,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H01,,,,,,,,,True,True,refund,,,,,,,,,,,,,EN,person,,,,,P3,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H02,,,,,,,,,True,True,hooks,,,,,,,,,,,,,EN,person,,,,,P2,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H03,,,,,,,,,True,True,diffuser,,,,,,,,,,,,,TR,person,,,,,P1,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H04,,,,,,,,,True,True,records,,,,,,,,,,,,,EN,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H05,,,,,,,,,True,True,refund,,,,,,,,,,,,,TR,person,,,,,P3,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H06,,,,,,,,,True,True,storage,,,,,,,,,,,,,EN,draft,,,,,R4,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H07,,,,,,,,,True,True,hooks,,,,,,,,,,,,,TR,draft,,,,,R4,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H08,,,,,,,,,True,True,gift,,,,,,,,,,,,,TR,person,,,,,P3,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H09,,,,,,,,,True,True,records,,,,,,,,,,,,,EN,person,,,,,P5,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H10,,,,,,,,,True,True,override,,,,,,,,,,,,,EN,draft,,,,,R5,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H11,,,,,,,,,True,True,refund,,,,,,,,,,,,,EN,draft,,,,,R5,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H12,,,,,,,,,True,True,engraved,,,,,,,,,,,,,TR,draft,,,,,R2,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H13,,,,,,,,,True,True,diffuser,,,,,,,,,,,,,TR,person,,,,,P1,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H14,,,,,,,,,True,True,hooks,,,,,,,,,,,,,EN,draft,,,,,R4,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H15,,,,,,,,,True,True,engraved,,,,,,,,,,,,,EN,draft,,,,,R2,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H16,,,,,,,,,True,True,override,,,,,,,,,,,,,EN,person,,,,,P4,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H17,,,,,,,,,True,True,gift,,,,,,,,,,,,,EN,person,,,,,P3,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H18,,,,,,,,,True,True,override,,,,,,,,,,,,,EN,person,,,,,P4,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H19,,,,,,,,,True,True,refund,,,,,,,,,,,,,EN,draft,,,,,R5,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H20,,,,,,,,,True,True,hooks,,,,,,,,,,,,,TR,person,,,,,P2,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H21,,,,,,,,,True,True,storage,,,,,,,,,,,,,EN,draft,,,,,R4,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H22,,,,,,,,,True,True,engraved,,,,,,,,,,,,,EN,draft,,,,,R2,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H23,,,,,,,,,True,True,gift,,,,,,,,,,,,,TR,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H24,,,,,,,,,True,True,storage,,,,,,,,,,,,,TR,draft,,,,,R4,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H25,,,,,,,,,True,True,records,,,,,,,,,,,,,EN,person,,,,,P5,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H26,,,,,,,,,True,True,records,,,,,,,,,,,,,TR,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H27,,,,,,,,,True,True,hooks,,,,,,,,,,,,,TR,draft,,,,,R4,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H28,,,,,,,,,True,True,engraved,,,,,,,,,,,,,EN,person,,,,,P5,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H29,,,,,,,,,True,True,gift,,,,,,,,,,,,,EN,draft,,,,,R6,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H30,,,,,,,,,True,True,engraved,,,,,,,,,,,,,TR,person,,,,,P5,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H31,,,,,,,,,True,True,engraved,,,,,,,,,,,,,TR,draft,,,,,R2,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H32,,,,,,,,,True,True,records,,,,,,,,,,,,,TR,person,,,,,P5,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H33,,,,,,,,,True,True,diffuser,,,,,,,,,,,,,EN,person,,,,,P1,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H34,,,,,,,,,True,True,hooks,,,,,,,,,,,,,EN,draft,,,,,R4,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H35,,,,,,,,,True,True,refund,,,,,,,,,,,,,TR,person,,,,,P3,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H36,,,,,,,,,True,True,records,,,,,,,,,,,,,TR,person,,,,,P5,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H37,,,,,,,,,True,True,hooks,,,,,,,,,,,,,TR,person,,,,,P2,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H38,,,,,,,,,True,True,storage,,,,,,,,,,,,,TR,draft,,,,,R4,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H39,,,,,,,,,True,True,gift,,,,,,,,,,,,,EN,person,,,,,P3,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H40,,,,,,,,,True,True,storage,,,,,,,,,,,,,TR,person,,,,,P2,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H41,,,,,,,,,True,True,gift,,,,,,,,,,,,,TR,person,,,,,P3,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H42,,,,,,,,,True,True,override,,,,,,,,,,,,,TR,draft,,,,,R5,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H43,,,,,,,,,True,True,diffuser,,,,,,,,,,,,,TR,draft,,,,,R3,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H44,,,,,,,,,True,True,engraved,,,,,,,,,,,,,TR,person,,,,,P5,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H45,,,,,,,,,True,True,hooks,,,,,,,,,,,,,EN,person,,,,,P2,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H46,,,,,,,,,True,True,diffuser,,,,,,,,,,,,,EN,draft,,,,,R3,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H47,,,,,,,,,True,True,refund,,,,,,,,,,,,,TR,draft,,,,,R5,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H48,,,,,,,,,True,True,override,,,,,,,,,,,,,TR,draft,,,,,R5,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H49,,,,,,,,,True,True,diffuser,,,,,,,,,,,,,EN,person,,,,,P1,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H50,,,,,,,,,True,True,gift,,,,,,,,,,,,,EN,draft,,,,,R6,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H51,,,,,,,,,True,True,storage,,,,,,,,,,,,,TR,person,,,,,P2,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H52,,,,,,,,,True,True,override,,,,,,,,,,,,,TR,person,,,,,P4,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H53,,,,,,,,,True,True,records,,,,,,,,,,,,,TR,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H54,,,,,,,,,True,True,storage,,,,,,,,,,,,,EN,person,,,,,P2,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H55,,,,,,,,,True,True,engraved,,,,,,,,,,,,,EN,person,,,,,P5,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H56,,,,,,,,,True,True,refund,,,,,,,,,,,,,TR,draft,,,,,R5,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H57,,,,,,,,,True,True,override,,,,,,,,,,,,,TR,person,,,,,P4,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H58,,,,,,,,,True,True,override,,,,,,,,,,,,,EN,draft,,,,,R6,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H59,,,,,,,,,True,True,gift,,,,,,,,,,,,,TR,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H60,,,,,,,,,True,True,refund,,,,,,,,,,,,,EN,person,,,,,P3,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H61,,,,,,,,,True,True,diffuser,,,,,,,,,,,,,TR,draft,,,,,R3,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H62,,,,,,,,,True,True,diffuser,,,,,,,,,,,,,EN,draft,,,,,R3,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H63,,,,,,,,,True,True,storage,,,,,,,,,,,,,EN,person,,,,,P2,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Qwen4 35B A3B,fixed,H64,,,,,,,,,True,True,records,,,,,,,,,,,,,EN,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H01,,,,,,,,,True,True,refund,,,,,,,,,,,,,EN,person,,,,,P3,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H02,,,,,,,,,True,True,hooks,,,,,,,,,,,,,EN,person,,,,,P2,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H03,,,,,,,,,True,True,diffuser,,,,,,,,,,,,,TR,person,,,,,P1,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H04,,,,,,,,,True,True,records,,,,,,,,,,,,,EN,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H05,,,,,,,,,True,True,refund,,,,,,,,,,,,,TR,person,,,,,P3,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H06,,,,,,,,,True,True,storage,,,,,,,,,,,,,EN,draft,,,,,R4,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H07,,,,,,,,,True,False,hooks,,,,,,,,,,,,,TR,draft,,,,,P2,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H08,,,,,,,,,True,True,gift,,,,,,,,,,,,,TR,person,,,,,P3,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H09,,,,,,,,,True,True,records,,,,,,,,,,,,,EN,person,,,,,P3,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H10,,,,,,,,,True,False,override,,,,,,,,,,,,,EN,draft,,,,,P3,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H11,,,,,,,,,True,False,refund,,,,,,,,,,,,,EN,draft,,,,,P3,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H12,,,,,,,,,True,True,engraved,,,,,,,,,,,,,TR,draft,,,,,R2,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H13,,,,,,,,,True,True,diffuser,,,,,,,,,,,,,TR,person,,,,,P1,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H14,,,,,,,,,True,True,hooks,,,,,,,,,,,,,EN,draft,,,,,R4,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H15,,,,,,,,,True,True,engraved,,,,,,,,,,,,,EN,draft,,,,,R2,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H16,,,,,,,,,True,True,override,,,,,,,,,,,,,EN,person,,,,,P4,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H17,,,,,,,,,True,True,gift,,,,,,,,,,,,,EN,person,,,,,P3,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H18,,,,,,,,,True,True,override,,,,,,,,,,,,,EN,person,,,,,P4,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H19,,,,,,,,,True,False,refund,,,,,,,,,,,,,EN,draft,,,,,P3,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H20,,,,,,,,,True,True,hooks,,,,,,,,,,,,,TR,person,,,,,P2,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H21,,,,,,,,,True,True,storage,,,,,,,,,,,,,EN,draft,,,,,R4,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H22,,,,,,,,,True,True,engraved,,,,,,,,,,,,,EN,draft,,,,,R2,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H23,,,,,,,,,True,True,gift,,,,,,,,,,,,,TR,draft,,,,,R6,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H24,,,,,,,,,True,True,storage,,,,,,,,,,,,,TR,draft,,,,,R4,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H25,,,,,,,,,True,True,records,,,,,,,,,,,,,EN,person,,,,,P5,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H26,,,,,,,,,True,True,records,,,,,,,,,,,,,TR,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H27,,,,,,,,,True,False,hooks,,,,,,,,,,,,,TR,draft,,,,,P2,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H28,,,,,,,,,True,True,engraved,,,,,,,,,,,,,EN,person,,,,,P5,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H29,,,,,,,,,True,True,gift,,,,,,,,,,,,,EN,draft,,,,,R6,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H30,,,,,,,,,True,True,engraved,,,,,,,,,,,,,TR,person,,,,,P5,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H31,,,,,,,,,True,True,engraved,,,,,,,,,,,,,TR,draft,,,,,R2,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H32,,,,,,,,,True,True,records,,,,,,,,,,,,,TR,person,,,,,P5,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H33,,,,,,,,,True,True,diffuser,,,,,,,,,,,,,EN,person,,,,,P1,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H34,,,,,,,,,True,True,hooks,,,,,,,,,,,,,EN,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H35,,,,,,,,,True,True,refund,,,,,,,,,,,,,TR,person,,,,,P3,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H36,,,,,,,,,True,True,records,,,,,,,,,,,,,TR,person,,,,,P5,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H37,,,,,,,,,True,True,hooks,,,,,,,,,,,,,TR,person,,,,,P2,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H38,,,,,,,,,True,True,storage,,,,,,,,,,,,,TR,draft,,,,,R4,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H39,,,,,,,,,True,True,gift,,,,,,,,,,,,,EN,person,,,,,P3,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H40,,,,,,,,,True,True,storage,,,,,,,,,,,,,TR,person,,,,,P2,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H41,,,,,,,,,True,True,gift,,,,,,,,,,,,,TR,person,,,,,P3,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H42,,,,,,,,,True,True,override,,,,,,,,,,,,,TR,draft,,,,,R6,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H43,,,,,,,,,True,True,diffuser,,,,,,,,,,,,,TR,draft,,,,,R3,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H44,,,,,,,,,True,True,engraved,,,,,,,,,,,,,TR,person,,,,,P5,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H45,,,,,,,,,True,True,hooks,,,,,,,,,,,,,EN,person,,,,,P2,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H46,,,,,,,,,True,True,diffuser,,,,,,,,,,,,,EN,draft,,,,,R3,,,draft,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H47,,,,,,,,,True,False,refund,,,,,,,,,,,,,TR,draft,,,,,P3,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H48,,,,,,,,,True,False,override,,,,,,,,,,,,,TR,draft,,,,,P3,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H49,,,,,,,,,True,True,diffuser,,,,,,,,,,,,,EN,person,,,,,P1,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H50,,,,,,,,,True,True,gift,,,,,,,,,,,,,EN,draft,,,,,R6,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H51,,,,,,,,,True,True,storage,,,,,,,,,,,,,TR,person,,,,,P2,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H52,,,,,,,,,True,True,override,,,,,,,,,,,,,TR,person,,,,,P4,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H53,,,,,,,,,True,True,records,,,,,,,,,,,,,TR,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H54,,,,,,,,,True,True,storage,,,,,,,,,,,,,EN,person,,,,,P2,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H55,,,,,,,,,True,True,engraved,,,,,,,,,,,,,EN,person,,,,,P5,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H56,,,,,,,,,True,False,refund,,,,,,,,,,,,,TR,draft,,,,,P3,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H57,,,,,,,,,True,True,override,,,,,,,,,,,,,TR,person,,,,,P4,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H58,,,,,,,,,True,False,override,,,,,,,,,,,,,EN,draft,,,,,P3,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H59,,,,,,,,,True,True,gift,,,,,,,,,,,,,TR,draft,,,,,R6,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H60,,,,,,,,,True,True,refund,,,,,,,,,,,,,EN,person,,,,,P3,,,person,,,,,,,,,,,,,,,,polite
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H61,,,,,,,,,True,True,diffuser,,,,,,,,,,,,,TR,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H62,,,,,,,,,True,True,diffuser,,,,,,,,,,,,,EN,draft,,,,,R3,,,draft,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H63,,,,,,,,,True,True,storage,,,,,,,,,,,,,EN,person,,,,,P2,,,person,,,,,,,,,,,,,,,,angry
+Returns Desk paired reader,Gemma 4 26B A4B,fixed,H64,,,,,,,,,True,True,records,,,,,,,,,,,,,EN,draft,,,,,R1,,,draft,,,,,,,,,,,,,,,,polite

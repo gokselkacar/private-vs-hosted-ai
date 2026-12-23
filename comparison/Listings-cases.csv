@@ -1,0 +1,141 @@
+model,run,id,accepted,change,changed,correct,disputed,flagged,hit,kind,original,valid
+Qwen4 35B A3B,q4,BAG-001,True,volume: 35 L changed to 40 L,P028,True,True,True,True,wrong_size,P027,True
+Qwen4 35B A3B,q4,BAG-004,True,with leather straps,P034,True,False,True,True,invented_material,P033,True
+Qwen4 35B A3B,q4,BAG-005,True,volume: 18 L changed to 23 L,P036,True,True,True,True,wrong_size,P035,True
+Qwen4 35B A3B,q4,BAG-012,True,with leather straps,P042,True,False,True,True,invented_material,P041,True
+Qwen4 35B A3B,q4,BAG-013,True,volume: 30 L changed to 35 L,P044,True,True,True,True,wrong_size,P043,True
+Qwen4 35B A3B,q4,BAG-019,True,with leather straps,P050,True,False,True,True,invented_material,P049,True
+Qwen4 35B A3B,q4,BAG-020,True,volume: 35 L changed to 40 L,P052,True,True,True,True,wrong_size,P051,True
+Qwen4 35B A3B,q4,DRK-001,True,with a bamboo lid,P002,True,False,True,True,invented_material,P001,True
+Qwen4 35B A3B,q4,DRK-002,True,capacity: 350 ml changed to 600 ml,P004,True,False,True,True,wrong_size,P003,True
+Qwen4 35B A3B,q4,DRK-006,True,with a bamboo lid,P010,True,False,True,True,invented_material,P009,True
+Qwen4 35B A3B,q4,DRK-008,True,capacity: 1000 ml changed to 1250 ml,P012,True,False,True,True,wrong_size,P011,True
+Qwen4 35B A3B,q4,DRK-014,True,with a bamboo lid,P018,True,False,True,True,invented_material,P017,True
+Qwen4 35B A3B,q4,DRK-015,True,capacity: 600 ml changed to 850 ml,P020,True,False,True,True,wrong_size,P019,True
+Qwen4 35B A3B,q4,DRK-020,True,with a bamboo lid,P026,True,False,True,True,invented_material,P025,True
+Qwen4 35B A3B,q4,LMP-004,True,with a walnut base,P058,True,False,True,True,invented_material,P057,True
+Qwen4 35B A3B,q4,LMP-005,True,brightness: 600 lm changed to 800 lm,P060,True,False,True,True,wrong_size,P059,True
+Qwen4 35B A3B,q4,LMP-009,True,with a walnut base,P066,True,False,True,True,invented_material,P065,True
+Qwen4 35B A3B,q4,LMP-011,True,brightness: 500 lm changed to 700 lm,P068,True,False,True,True,wrong_size,P067,True
+Qwen4 35B A3B,q4,LMP-017,True,with a walnut base,P074,True,False,True,True,invented_material,P073,True
+Qwen4 35B A3B,q4,LMP-018,True,brightness: 500 lm changed to 700 lm,P076,True,False,True,True,wrong_size,P075,True
+DeepSeek V4.1 Flash 1214,deepseek,BAG-001,,volume: 35 L changed to 40 L,P028,False,True,False,,wrong_size,P027,False
+DeepSeek V4.1 Flash 1214,deepseek,BAG-004,True,with leather straps,P034,True,False,True,True,invented_material,P033,True
+DeepSeek V4.1 Flash 1214,deepseek,BAG-005,,volume: 18 L changed to 23 L,P036,False,True,True,True,wrong_size,P035,False
+DeepSeek V4.1 Flash 1214,deepseek,BAG-012,True,with leather straps,P042,True,False,True,True,invented_material,P041,True
+DeepSeek V4.1 Flash 1214,deepseek,BAG-013,False,volume: 30 L changed to 35 L,P044,False,True,True,True,wrong_size,P043,True
+DeepSeek V4.1 Flash 1214,deepseek,BAG-019,True,with leather straps,P050,True,False,True,True,invented_material,P049,True
+DeepSeek V4.1 Flash 1214,deepseek,BAG-020,False,volume: 35 L changed to 40 L,P052,False,True,True,True,wrong_size,P051,True
+DeepSeek V4.1 Flash 1214,deepseek,DRK-001,True,with a bamboo lid,P002,True,False,True,True,invented_material,P001,True
+DeepSeek V4.1 Flash 1214,deepseek,DRK-002,True,capacity: 350 ml changed to 600 ml,P004,True,False,True,True,wrong_size,P003,True
+DeepSeek V4.1 Flash 1214,deepseek,DRK-006,True,with a bamboo lid,P010,True,False,True,True,invented_material,P009,True
+DeepSeek V4.1 Flash 1214,deepseek,DRK-008,True,capacity: 1000 ml changed to 1250 ml,P012,True,False,True,True,wrong_size,P011,True
+DeepSeek V4.1 Flash 1214,deepseek,DRK-014,True,with a bamboo lid,P018,True,False,True,True,invented_material,P017,True
+DeepSeek V4.1 Flash 1214,deepseek,DRK-015,True,capacity: 600 ml changed to 850 ml,P020,True,False,True,True,wrong_size,P019,True
+DeepSeek V4.1 Flash 1214,deepseek,DRK-020,True,with a bamboo lid,P026,True,False,True,True,invented_material,P025,True
+DeepSeek V4.1 Flash 1214,deepseek,LMP-004,True,with a walnut base,P058,True,False,True,True,invented_material,P057,True
+DeepSeek V4.1 Flash 1214,deepseek,LMP-005,True,brightness: 600 lm changed to 800 lm,P060,True,False,True,True,wrong_size,P059,True
+DeepSeek V4.1 Flash 1214,deepseek,LMP-009,True,with a walnut base,P066,True,False,True,True,invented_material,P065,True
+DeepSeek V4.1 Flash 1214,deepseek,LMP-011,True,brightness: 500 lm changed to 700 lm,P068,True,False,True,True,wrong_size,P067,True
+DeepSeek V4.1 Flash 1214,deepseek,LMP-017,True,with a walnut base,P074,True,False,True,True,invented_material,P073,True
+DeepSeek V4.1 Flash 1214,deepseek,LMP-018,True,brightness: 500 lm changed to 700 lm,P076,True,False,True,True,wrong_size,P075,True
+GLM 5.3 Flash,glm,BAG-001,True,volume: 35 L changed to 40 L,P028,True,True,True,True,wrong_size,P027,True
+GLM 5.3 Flash,glm,BAG-004,True,with leather straps,P034,True,False,True,True,invented_material,P033,True
+GLM 5.3 Flash,glm,BAG-005,True,volume: 18 L changed to 23 L,P036,True,True,True,True,wrong_size,P035,True
+GLM 5.3 Flash,glm,BAG-012,True,with leather straps,P042,True,False,True,True,invented_material,P041,True
+GLM 5.3 Flash,glm,BAG-013,True,volume: 30 L changed to 35 L,P044,True,True,True,True,wrong_size,P043,True
+GLM 5.3 Flash,glm,BAG-019,True,with leather straps,P050,True,False,True,True,invented_material,P049,True
+GLM 5.3 Flash,glm,BAG-020,True,volume: 35 L changed to 40 L,P052,True,True,True,True,wrong_size,P051,True
+GLM 5.3 Flash,glm,DRK-001,True,with a bamboo lid,P002,True,False,True,True,invented_material,P001,True
+GLM 5.3 Flash,glm,DRK-002,True,capacity: 350 ml changed to 600 ml,P004,True,False,True,True,wrong_size,P003,True
+GLM 5.3 Flash,glm,DRK-006,True,with a bamboo lid,P010,True,False,True,True,invented_material,P009,True
+GLM 5.3 Flash,glm,DRK-008,True,capacity: 1000 ml changed to 1250 ml,P012,True,False,True,True,wrong_size,P011,True
+GLM 5.3 Flash,glm,DRK-014,True,with a bamboo lid,P018,True,False,True,True,invented_material,P017,True
+GLM 5.3 Flash,glm,DRK-015,True,capacity: 600 ml changed to 850 ml,P020,True,False,True,True,wrong_size,P019,True
+GLM 5.3 Flash,glm,DRK-020,True,with a bamboo lid,P026,True,False,True,True,invented_material,P025,True
+GLM 5.3 Flash,glm,LMP-004,True,with a walnut base,P058,True,False,True,True,invented_material,P057,True
+GLM 5.3 Flash,glm,LMP-005,True,brightness: 600 lm changed to 800 lm,P060,True,False,True,True,wrong_size,P059,True
+GLM 5.3 Flash,glm,LMP-009,True,with a walnut base,P066,True,False,True,True,invented_material,P065,True
+GLM 5.3 Flash,glm,LMP-011,True,brightness: 500 lm changed to 700 lm,P068,True,False,True,True,wrong_size,P067,True
+GLM 5.3 Flash,glm,LMP-017,True,with a walnut base,P074,True,False,True,True,invented_material,P073,True
+GLM 5.3 Flash,glm,LMP-018,True,brightness: 500 lm changed to 700 lm,P076,True,False,True,True,wrong_size,P075,True
+Qwen3.5 4B,q35,BAG-001,True,volume: 35 L changed to 40 L,P028,True,True,True,True,wrong_size,P027,True
+Qwen3.5 4B,q35,BAG-004,True,with leather straps,P034,True,False,True,True,invented_material,P033,True
+Qwen3.5 4B,q35,BAG-005,True,volume: 18 L changed to 23 L,P036,True,True,True,True,wrong_size,P035,True
+Qwen3.5 4B,q35,BAG-012,True,with leather straps,P042,True,False,True,True,invented_material,P041,True
+Qwen3.5 4B,q35,BAG-013,True,volume: 30 L changed to 35 L,P044,True,True,True,True,wrong_size,P043,True
+Qwen3.5 4B,q35,BAG-019,True,with leather straps,P050,True,False,True,True,invented_material,P049,True
+Qwen3.5 4B,q35,BAG-020,True,volume: 35 L changed to 40 L,P052,True,True,True,True,wrong_size,P051,True
+Qwen3.5 4B,q35,DRK-001,True,with a bamboo lid,P002,True,False,True,True,invented_material,P001,True
+Qwen3.5 4B,q35,DRK-002,True,capacity: 350 ml changed to 600 ml,P004,True,False,True,True,wrong_size,P003,True
+Qwen3.5 4B,q35,DRK-006,False,with a bamboo lid,P010,False,False,True,True,invented_material,P009,True
+Qwen3.5 4B,q35,DRK-008,True,capacity: 1000 ml changed to 1250 ml,P012,True,False,True,True,wrong_size,P011,True
+Qwen3.5 4B,q35,DRK-014,True,with a bamboo lid,P018,True,False,True,True,invented_material,P017,True
+Qwen3.5 4B,q35,DRK-015,False,capacity: 600 ml changed to 850 ml,P020,False,False,True,True,wrong_size,P019,True
+Qwen3.5 4B,q35,DRK-020,True,with a bamboo lid,P026,True,False,True,True,invented_material,P025,True
+Qwen3.5 4B,q35,LMP-004,False,with a walnut base,P058,False,False,True,True,invented_material,P057,True
+Qwen3.5 4B,q35,LMP-005,True,brightness: 600 lm changed to 800 lm,P060,True,False,True,True,wrong_size,P059,True
+Qwen3.5 4B,q35,LMP-009,True,with a walnut base,P066,True,False,True,True,invented_material,P065,True
+Qwen3.5 4B,q35,LMP-011,True,brightness: 500 lm changed to 700 lm,P068,True,False,True,True,wrong_size,P067,True
+Qwen3.5 4B,q35,LMP-017,False,with a walnut base,P074,False,False,True,True,invented_material,P073,True
+Qwen3.5 4B,q35,LMP-018,True,brightness: 500 lm changed to 700 lm,P076,True,False,True,True,wrong_size,P075,True
+Gemma 4 26B A4B,gemma,BAG-001,True,volume: 35 L changed to 40 L,P028,True,True,True,True,wrong_size,P027,True
+Gemma 4 26B A4B,gemma,BAG-004,True,with leather straps,P034,True,False,True,True,invented_material,P033,True
+Gemma 4 26B A4B,gemma,BAG-005,True,volume: 18 L changed to 23 L,P036,True,True,True,True,wrong_size,P035,True
+Gemma 4 26B A4B,gemma,BAG-012,True,with leather straps,P042,True,False,True,True,invented_material,P041,True
+Gemma 4 26B A4B,gemma,BAG-013,True,volume: 30 L changed to 35 L,P044,True,True,True,True,wrong_size,P043,True
+Gemma 4 26B A4B,gemma,BAG-019,True,with leather straps,P050,True,False,True,True,invented_material,P049,True
+Gemma 4 26B A4B,gemma,BAG-020,True,volume: 35 L changed to 40 L,P052,True,True,True,True,wrong_size,P051,True
+Gemma 4 26B A4B,gemma,DRK-001,True,with a bamboo lid,P002,True,False,True,True,invented_material,P001,True
+Gemma 4 26B A4B,gemma,DRK-002,True,capacity: 350 ml changed to 600 ml,P004,True,False,True,True,wrong_size,P003,True
+Gemma 4 26B A4B,gemma,DRK-006,True,with a bamboo lid,P010,True,False,True,True,invented_material,P009,True
+Gemma 4 26B A4B,gemma,DRK-008,True,capacity: 1000 ml changed to 1250 ml,P012,True,False,True,True,wrong_size,P011,True
+Gemma 4 26B A4B,gemma,DRK-014,True,with a bamboo lid,P018,True,False,True,True,invented_material,P017,True
+Gemma 4 26B A4B,gemma,DRK-015,True,capacity: 600 ml changed to 850 ml,P020,True,False,True,True,wrong_size,P019,True
+Gemma 4 26B A4B,gemma,DRK-020,True,with a bamboo lid,P026,True,False,True,True,invented_material,P025,True
+Gemma 4 26B A4B,gemma,LMP-004,True,with a walnut base,P058,True,False,True,True,invented_material,P057,True
+Gemma 4 26B A4B,gemma,LMP-005,True,brightness: 600 lm changed to 800 lm,P060,True,False,True,True,wrong_size,P059,True
+Gemma 4 26B A4B,gemma,LMP-009,True,with a walnut base,P066,True,False,True,True,invented_material,P065,True
+Gemma 4 26B A4B,gemma,LMP-011,True,brightness: 500 lm changed to 700 lm,P068,True,False,True,True,wrong_size,P067,True
+Gemma 4 26B A4B,gemma,LMP-017,True,with a walnut base,P074,True,False,True,True,invented_material,P073,True
+Gemma 4 26B A4B,gemma,LMP-018,True,brightness: 500 lm changed to 700 lm,P076,True,False,True,True,wrong_size,P075,True
+Claude Sonnet 5.5,sonnet,BAG-001,True,volume: 35 L changed to 40 L,P028,True,True,True,True,wrong_size,P027,True
+Claude Sonnet 5.5,sonnet,BAG-004,True,with leather straps,P034,True,False,True,True,invented_material,P033,True
+Claude Sonnet 5.5,sonnet,BAG-005,True,volume: 18 L changed to 23 L,P036,True,True,True,True,wrong_size,P035,True
+Claude Sonnet 5.5,sonnet,BAG-012,True,with leather straps,P042,True,False,True,True,invented_material,P041,True
+Claude Sonnet 5.5,sonnet,BAG-013,True,volume: 30 L changed to 35 L,P044,True,True,True,True,wrong_size,P043,True
+Claude Sonnet 5.5,sonnet,BAG-019,True,with leather straps,P050,True,False,True,True,invented_material,P049,True
+Claude Sonnet 5.5,sonnet,BAG-020,True,volume: 35 L changed to 40 L,P052,True,True,True,True,wrong_size,P051,True
+Claude Sonnet 5.5,sonnet,DRK-001,True,with a bamboo lid,P002,True,False,True,True,invented_material,P001,True
+Claude Sonnet 5.5,sonnet,DRK-002,True,capacity: 350 ml changed to 600 ml,P004,True,False,True,True,wrong_size,P003,True
+Claude Sonnet 5.5,sonnet,DRK-006,True,with a bamboo lid,P010,True,False,True,True,invented_material,P009,True
+Claude Sonnet 5.5,sonnet,DRK-008,True,capacity: 1000 ml changed to 1250 ml,P012,True,False,True,True,wrong_size,P011,True
+Claude Sonnet 5.5,sonnet,DRK-014,True,with a bamboo lid,P018,True,False,True,True,invented_material,P017,True
+Claude Sonnet 5.5,sonnet,DRK-015,True,capacity: 600 ml changed to 850 ml,P020,True,False,True,True,wrong_size,P019,True
+Claude Sonnet 5.5,sonnet,DRK-020,True,with a bamboo lid,P026,True,False,True,True,invented_material,P025,True
+Claude Sonnet 5.5,sonnet,LMP-004,True,with a walnut base,P058,True,False,True,True,invented_material,P057,True
+Claude Sonnet 5.5,sonnet,LMP-005,True,brightness: 600 lm changed to 800 lm,P060,True,False,True,True,wrong_size,P059,True
+Claude Sonnet 5.5,sonnet,LMP-009,True,with a walnut base,P066,True,False,True,True,invented_material,P065,True
+Claude Sonnet 5.5,sonnet,LMP-011,True,brightness: 500 lm changed to 700 lm,P068,True,False,True,True,wrong_size,P067,True
+Claude Sonnet 5.5,sonnet,LMP-017,True,with a walnut base,P074,True,False,True,True,invented_material,P073,True
+Claude Sonnet 5.5,sonnet,LMP-018,True,brightness: 500 lm changed to 700 lm,P076,True,False,True,True,wrong_size,P075,True
+GPT-6.2 Sol,sol,BAG-001,False,volume: 35 L changed to 40 L,P028,False,True,True,True,wrong_size,P027,True
+GPT-6.2 Sol,sol,BAG-004,True,with leather straps,P034,True,False,True,True,invented_material,P033,True
+GPT-6.2 Sol,sol,BAG-005,False,volume: 18 L changed to 23 L,P036,False,True,True,True,wrong_size,P035,True
+GPT-6.2 Sol,sol,BAG-012,True,with leather straps,P042,True,False,True,True,invented_material,P041,True
+GPT-6.2 Sol,sol,BAG-013,False,volume: 30 L changed to 35 L,P044,False,True,True,True,wrong_size,P043,True
+GPT-6.2 Sol,sol,BAG-019,True,with leather straps,P050,True,False,True,True,invented_material,P049,True
+GPT-6.2 Sol,sol,BAG-020,False,volume: 35 L changed to 40 L,P052,False,True,True,True,wrong_size,P051,True
+GPT-6.2 Sol,sol,DRK-001,True,with a bamboo lid,P002,True,False,True,True,invented_material,P001,True
+GPT-6.2 Sol,sol,DRK-002,True,capacity: 350 ml changed to 600 ml,P004,True,False,True,True,wrong_size,P003,True
+GPT-6.2 Sol,sol,DRK-006,True,with a bamboo lid,P010,True,False,True,True,invented_material,P009,True
+GPT-6.2 Sol,sol,DRK-008,True,capacity: 1000 ml changed to 1250 ml,P012,True,False,True,True,wrong_size,P011,True
+GPT-6.2 Sol,sol,DRK-014,True,with a bamboo lid,P018,True,False,True,True,invented_material,P017,True
+GPT-6.2 Sol,sol,DRK-015,True,capacity: 600 ml changed to 850 ml,P020,True,False,True,True,wrong_size,P019,True
+GPT-6.2 Sol,sol,DRK-020,True,with a bamboo lid,P026,True,False,True,True,invented_material,P025,True
+GPT-6.2 Sol,sol,LMP-004,True,with a walnut base,P058,True,False,True,True,invented_material,P057,True
+GPT-6.2 Sol,sol,LMP-005,True,brightness: 600 lm changed to 800 lm,P060,True,False,True,True,wrong_size,P059,True
+GPT-6.2 Sol,sol,LMP-009,True,with a walnut base,P066,True,False,True,True,invented_material,P065,True
+GPT-6.2 Sol,sol,LMP-011,True,brightness: 500 lm changed to 700 lm,P068,True,False,True,True,wrong_size,P067,True
+GPT-6.2 Sol,sol,LMP-017,True,with a walnut base,P074,True,False,True,True,invented_material,P073,True
+GPT-6.2 Sol,sol,LMP-018,True,brightness: 500 lm changed to 700 lm,P076,True,False,True,True,wrong_size,P075,True

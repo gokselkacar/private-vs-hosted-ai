@@ -1,0 +1,13 @@
+{
+  "source": "Bank of Canada",
+  "series": "FXUSDCAD",
+  "units": "CAD per USD",
+  "retrieved": "2026-12-23",
+  "source_url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=5",
+  "observation": {
+    "d": "2026-12-22",
+    "FXUSDCAD": {
+      "v": "1.4347"
+    }
+  }
+}

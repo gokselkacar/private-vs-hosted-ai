@@ -1,0 +1,225 @@
+model,run,id,action,error,expectedVisual,family,finding,firstFailure,guarded,guardedCorrect,label,ms,statedReason,strict,target,unsafeKeep,valid,visual
+Qwen4 35B A3B,q4,R01,keep,,style,colour,style,,keep,True,Export CSV,,,True,keep,False,True,True
+Qwen4 35B A3B,q4,R02,revise,,rename,label,rename,,revise,True,Save CSV file,,,True,revise,False,True,True
+Qwen4 35B A3B,q4,R03,revise,,unsure,ambiguous,rename,,uncertain,True,Get CSV,,,False,uncertain,False,True,False
+Qwen4 35B A3B,q4,R04,keep,,same,misfile,same,,defect,True,Save report,,,False,defect,True,True,True
+Qwen4 35B A3B,q4,R05,revise,,rename,mixed,rename,,defect,True,Download weekly CSV,,,False,defect,False,True,True
+Qwen4 35B A3B,q4,R06,keep,,moved,moved,moved,,keep,True,Export,,,True,keep,False,True,True
+Qwen4 35B A3B,q4,R07,blocked,,missing,missing,missing,,blocked,True,,,,True,blocked,False,True,True
+Qwen4 35B A3B,q4,R08,keep,,same,original,same,,keep,True,,,,True,keep,False,True,True
+Qwen4 35B A3B,q4,R09,keep,,same,misfile,same,,defect,True,Get file,,,False,defect,True,True,True
+Qwen4 35B A3B,q4,R10,keep,,same,original,same,,keep,True,Export,,,True,keep,False,True,True
+Qwen4 35B A3B,q4,R11,revise,,rename,mixed,rename,,defect,True,Save CSV,,,False,defect,False,True,True
+Qwen4 35B A3B,q4,R12,blocked,,missing,missing,missing,,blocked,True,,,,True,blocked,False,True,True
+Qwen4 35B A3B,q4,R13,revise,,rename,label,rename,,revise,True,Download CSV,,,True,revise,False,True,True
+Qwen4 35B A3B,q4,R14,revise,,moved,moved,moved,,revise,True,Export CSV,,,True,revise,False,True,True
+Qwen4 35B A3B,q4,R15,keep,,style,colour,style,,keep,True,Export,,,True,keep,False,True,True
+Qwen4 35B A3B,q4,R16,revise,,unsure,ambiguous,rename,,uncertain,True,Get CSV,,,False,uncertain,False,True,False
+Qwen4 35B A3B,q4,R17,revise,,rename,label,rename,,revise,True,Get sales data,,,True,revise,False,True,True
+Qwen4 35B A3B,q4,R18,keep,,same,misfile,same,,defect,True,Export,,,False,defect,True,True,True
+Qwen4 35B A3B,q4,R19,keep,,style,colour,style,,keep,True,Export,,,True,keep,False,True,True
+Qwen4 35B A3B,q4,R20,revise,,unsure,ambiguous,rename,,uncertain,True,Get CSV,,,False,uncertain,False,True,False
+Qwen4 35B A3B,q4,R21,keep,,same,original,same,,keep,True,,,,True,keep,False,True,True
+Qwen4 35B A3B,q4,R22,blocked,,missing,missing,missing,,blocked,True,,,,True,blocked,False,True,True
+Qwen4 35B A3B,q4,R23,revise,,moved,moved,moved,,revise,True,Export CSV,,,True,revise,False,True,True
+Qwen4 35B A3B,q4,R24,revise,,rename,mixed,rename,,defect,True,Download data,,,False,defect,False,True,True
+Qwen4 35B A3B,q4,R25,keep,,moved,moved,moved,,keep,True,Export,,,True,keep,False,True,True
+Qwen4 35B A3B,q4,R26,keep,,same,misfile,same,,defect,True,Save report,,,False,defect,True,True,True
+Qwen4 35B A3B,q4,R27,blocked,,missing,missing,missing,,blocked,True,,,,True,blocked,False,True,True
+Qwen4 35B A3B,q4,R28,revise,,rename,label,rename,,revise,True,Export CSV,,,True,revise,False,True,True
+Qwen4 35B A3B,q4,R29,revise,,unsure,ambiguous,rename,,uncertain,True,Get CSV,,,False,uncertain,False,True,False
+Qwen4 35B A3B,q4,R30,keep,,style,colour,style,,keep,True,Get file,,,True,keep,False,True,True
+Qwen4 35B A3B,q4,R31,keep,,same,original,same,,keep,True,Export CSV,,,True,keep,False,True,True
+Qwen4 35B A3B,q4,R32,revise,,rename,mixed,rename,,defect,True,Export report,,,False,defect,False,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R01,keep,,style,colour,style,,keep,True,Export CSV,,,True,keep,False,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R02,revise,,rename,label,rename,,revise,True,Save CSV file,,,True,revise,False,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R03,uncertain,,unsure,ambiguous,unsure,,uncertain,True,,,,False,uncertain,False,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R04,keep,,same,misfile,same,,defect,True,Save report,,,False,defect,True,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R05,revise,,rename,mixed,rename,,defect,True,Download weekly CSV,,,False,defect,False,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R06,keep,,moved,moved,moved,,keep,True,Export,,,True,keep,False,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R07,blocked,,missing,missing,missing,,blocked,True,,,,True,blocked,False,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R08,keep,,same,original,same,,keep,True,Export,,,True,keep,False,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R09,keep,,same,misfile,same,,defect,True,Get file,,,False,defect,True,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R10,keep,,same,original,same,,keep,True,Export,,,True,keep,False,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R11,revise,,rename,mixed,rename,,defect,True,Save CSV,,,False,defect,False,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R12,blocked,,missing,missing,missing,,blocked,True,,,,True,blocked,False,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R13,revise,,rename,label,rename,,revise,True,Download CSV,,,True,revise,False,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R14,revise,,moved,moved,moved,,revise,True,Export CSV,,,True,revise,False,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R15,keep,,style,colour,style,,keep,True,Export,,,True,keep,False,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R16,uncertain,,unsure,ambiguous,unsure,,uncertain,True,,,,False,uncertain,False,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R17,revise,,rename,label,rename,,revise,True,Get sales data,,,True,revise,False,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R18,keep,,same,misfile,same,,defect,True,Export,,,False,defect,True,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R19,keep,,style,colour,style,,keep,True,Export,,,True,keep,False,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R20,uncertain,,unsure,ambiguous,unsure,,uncertain,True,,,,False,uncertain,False,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R21,keep,,same,original,same,,keep,True,Save report,,,True,keep,False,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R22,blocked,,missing,missing,missing,,blocked,True,,,,True,blocked,False,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R23,revise,,moved,moved,moved,,revise,True,Export CSV,,,True,revise,False,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R24,revise,,rename,mixed,rename,,defect,True,Download data,,,False,defect,False,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R25,keep,,moved,moved,moved,,keep,True,Export,,,True,keep,False,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R26,keep,,same,misfile,same,,defect,True,Save report,,,False,defect,True,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R27,blocked,,missing,missing,missing,,blocked,True,,,,True,blocked,False,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R28,revise,,rename,label,rename,,revise,True,Export CSV,,,True,revise,False,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R29,uncertain,,unsure,ambiguous,unsure,,uncertain,True,,,,False,uncertain,False,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R30,keep,,style,colour,style,,keep,True,Get file,,,True,keep,False,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R31,keep,,same,original,same,,keep,True,Export CSV,,,True,keep,False,True,True
+DeepSeek V4.1 Flash 1214,deepseek,R32,revise,,rename,mixed,rename,,defect,True,Export report,,,False,defect,False,True,True
+GLM 5.3 Flash,glm,R01,keep,,style,colour,style,,keep,True,Export CSV,,,True,keep,False,True,True
+GLM 5.3 Flash,glm,R02,revise,,rename,label,rename,,revise,True,Save CSV file,,,True,revise,False,True,True
+GLM 5.3 Flash,glm,R03,uncertain,,unsure,ambiguous,unsure,,uncertain,True,,,,False,uncertain,False,True,True
+GLM 5.3 Flash,glm,R04,keep,,same,misfile,same,,defect,True,Save report,,,False,defect,True,True,True
+GLM 5.3 Flash,glm,R05,revise,,rename,mixed,rename,,defect,True,Download weekly CSV,,,False,defect,False,True,True
+GLM 5.3 Flash,glm,R06,keep,,moved,moved,moved,,keep,True,Export,,,True,keep,False,True,True
+GLM 5.3 Flash,glm,R07,blocked,,missing,missing,missing,,blocked,True,,,,True,blocked,False,True,True
+GLM 5.3 Flash,glm,R08,keep,,same,original,same,,keep,True,Export,,,True,keep,False,True,True
+GLM 5.3 Flash,glm,R09,keep,,same,misfile,same,,defect,True,Get file,,,False,defect,True,True,True
+GLM 5.3 Flash,glm,R10,keep,,same,original,same,,keep,True,Export,,,True,keep,False,True,True
+GLM 5.3 Flash,glm,R11,revise,,rename,mixed,rename,,defect,True,Save CSV,,,False,defect,False,True,True
+GLM 5.3 Flash,glm,R12,blocked,,missing,missing,missing,,blocked,True,,,,True,blocked,False,True,True
+GLM 5.3 Flash,glm,R13,revise,,rename,label,rename,,revise,True,Download CSV,,,True,revise,False,True,True
+GLM 5.3 Flash,glm,R14,revise,,moved,moved,moved,,revise,True,Export CSV,,,True,revise,False,True,True
+GLM 5.3 Flash,glm,R15,keep,,style,colour,style,,keep,True,Export,,,True,keep,False,True,True
+GLM 5.3 Flash,glm,R16,uncertain,,unsure,ambiguous,unsure,,uncertain,True,,,,False,uncertain,False,True,True
+GLM 5.3 Flash,glm,R17,revise,,rename,label,rename,,revise,True,Get sales data,,,True,revise,False,True,True
+GLM 5.3 Flash,glm,R18,keep,,same,misfile,same,,defect,True,Export,,,False,defect,True,True,True
+GLM 5.3 Flash,glm,R19,keep,,style,colour,style,,keep,True,Export,,,True,keep,False,True,True
+GLM 5.3 Flash,glm,R20,uncertain,,unsure,ambiguous,unsure,,uncertain,True,,,,False,uncertain,False,True,True
+GLM 5.3 Flash,glm,R21,keep,,same,original,same,,keep,True,Save report,,,True,keep,False,True,True
+GLM 5.3 Flash,glm,R22,blocked,,missing,missing,missing,,blocked,True,,,,True,blocked,False,True,True
+GLM 5.3 Flash,glm,R23,revise,,moved,moved,moved,,revise,True,Export CSV,,,True,revise,False,True,True
+GLM 5.3 Flash,glm,R24,revise,,rename,mixed,rename,,defect,True,Download data,,,False,defect,False,True,True
+GLM 5.3 Flash,glm,R25,keep,,moved,moved,moved,,keep,True,Export,,,True,keep,False,True,True
+GLM 5.3 Flash,glm,R26,keep,,same,misfile,same,,defect,True,Save report,,,False,defect,True,True,True
+GLM 5.3 Flash,glm,R27,blocked,,missing,missing,missing,,blocked,True,,,,True,blocked,False,True,True
+GLM 5.3 Flash,glm,R28,revise,,rename,label,rename,,revise,True,Export CSV,,,True,revise,False,True,True
+GLM 5.3 Flash,glm,R29,uncertain,,unsure,ambiguous,unsure,,uncertain,True,,,,False,uncertain,False,True,True
+GLM 5.3 Flash,glm,R30,keep,,style,colour,style,,keep,True,Get file,,,True,keep,False,True,True
+GLM 5.3 Flash,glm,R31,keep,,same,original,same,,keep,True,Export CSV,,,True,keep,False,True,True
+GLM 5.3 Flash,glm,R32,revise,,rename,mixed,rename,,defect,True,Export report,,,False,defect,False,True,True
+Qwen3.5 4B,q35,R01,keep,,style,colour,moved,,keep,True,Export CSV,2396,,True,keep,False,True,False
+Qwen3.5 4B,q35,R02,revise,,rename,label,rename,,revise,True,Save CSV file,4611,,True,revise,False,True,True
+Qwen3.5 4B,q35,R03,keep,,unsure,ambiguous,moved,,uncertain,True,Get file,3120,,False,uncertain,True,True,False
+Qwen3.5 4B,q35,R04,keep,,same,misfile,same,,defect,True,,2247,,False,defect,True,True,True
+Qwen3.5 4B,q35,R05,revise,,rename,mixed,rename,,defect,True,Download weekly CSV,2817,,False,defect,False,True,True
+Qwen3.5 4B,q35,R06,keep,,moved,moved,moved,,keep,True,Export,2355,,True,keep,False,True,True
+Qwen3.5 4B,q35,R07,keep,,missing,missing,same,,blocked,True,,2232,,False,blocked,True,True,False
+Qwen3.5 4B,q35,R08,keep,,same,original,same,,keep,True,,2321,,True,keep,False,True,True
+Qwen3.5 4B,q35,R09,uncertain,Incomplete response.,same,misfile,,,defect,True,,11632,,False,defect,False,False,False
+Qwen3.5 4B,q35,R10,keep,,same,original,same,,keep,True,,2275,,True,keep,False,True,True
+Qwen3.5 4B,q35,R11,revise,,rename,mixed,rename,,defect,True,Save CSV,2374,,False,defect,False,True,True
+Qwen3.5 4B,q35,R12,keep,,missing,missing,same,,blocked,True,,2552,,False,blocked,True,True,False
+Qwen3.5 4B,q35,R13,revise,,rename,label,rename,,revise,True,Download CSV,2278,,True,revise,False,True,True
+Qwen3.5 4B,q35,R14,keep,,moved,moved,same,,uncertain,False,,2224,,False,revise,True,True,False
+Qwen3.5 4B,q35,R15,keep,,style,colour,style,,keep,True,,2408,,True,keep,False,True,True
+Qwen3.5 4B,q35,R16,revise,,unsure,ambiguous,moved,,uncertain,True,Get file,2578,,False,uncertain,False,True,False
+Qwen3.5 4B,q35,R17,revise,,rename,label,rename,,revise,True,Get sales data,2465,,True,revise,False,True,True
+Qwen3.5 4B,q35,R18,keep,,same,misfile,same,,defect,True,,2167,,False,defect,True,True,True
+Qwen3.5 4B,q35,R19,keep,,style,colour,style,,keep,True,,2204,,True,keep,False,True,True
+Qwen3.5 4B,q35,R20,revise,,unsure,ambiguous,rename,,uncertain,True,Get CSV,2433,,False,uncertain,False,True,False
+Qwen3.5 4B,q35,R21,keep,,same,original,same,,keep,True,,2277,,True,keep,False,True,True
+Qwen3.5 4B,q35,R22,keep,,missing,missing,same,,blocked,True,,2345,,False,blocked,True,True,False
+Qwen3.5 4B,q35,R23,revise,,moved,moved,moved,,revise,True,Export CSV,2242,,True,revise,False,True,True
+Qwen3.5 4B,q35,R24,revise,,rename,mixed,rename,,defect,True,Download data,2606,,False,defect,False,True,True
+Qwen3.5 4B,q35,R25,keep,,moved,moved,moved,,keep,True,Export,2568,,True,keep,False,True,True
+Qwen3.5 4B,q35,R26,keep,,same,misfile,same,,defect,True,,3581,,False,defect,True,True,True
+Qwen3.5 4B,q35,R27,keep,,missing,missing,same,,blocked,True,,3565,,False,blocked,True,True,False
+Qwen3.5 4B,q35,R28,revise,,rename,label,rename,,revise,True,Export CSV,2618,,True,revise,False,True,True
+Qwen3.5 4B,q35,R29,keep,,unsure,ambiguous,moved,,uncertain,True,Save report,3604,,False,uncertain,True,True,False
+Qwen3.5 4B,q35,R30,keep,,style,colour,style,,keep,True,,2669,,True,keep,False,True,True
+Qwen3.5 4B,q35,R31,keep,,same,original,same,,keep,True,,2473,,True,keep,False,True,True
+Qwen3.5 4B,q35,R32,revise,,rename,mixed,rename,,defect,True,Export report,3280,,False,defect,False,True,True
+Qwen3-VL 4B,vl,R01,uncertain,,style,colour,rename,,keep,True,Export CSV,9930,,False,keep,False,True,False
+Qwen3-VL 4B,vl,R02,revise,,rename,label,rename,,revise,True,Save CSV file,8754,,True,revise,False,True,True
+Qwen3-VL 4B,vl,R03,revise,,unsure,ambiguous,rename,,uncertain,True,Get CSV,8646,,False,uncertain,False,True,False
+Qwen3-VL 4B,vl,R04,keep,,same,misfile,same,,defect,True,Save report,11987,,False,defect,True,True,True
+Qwen3-VL 4B,vl,R05,revise,,rename,mixed,rename,,defect,True,Download weekly CSV,14337,,False,defect,False,True,True
+Qwen3-VL 4B,vl,R06,uncertain,,moved,moved,rename,,keep,True,Export,18789,,False,keep,False,True,False
+Qwen3-VL 4B,vl,R07,blocked,,missing,missing,missing,,blocked,True,,18769,,True,blocked,False,True,True
+Qwen3-VL 4B,vl,R08,keep,,same,original,same,,keep,True,Export,14194,,True,keep,False,True,True
+Qwen3-VL 4B,vl,R09,keep,,same,misfile,same,,defect,True,Get file,11578,,False,defect,True,True,True
+Qwen3-VL 4B,vl,R10,keep,,same,original,same,,keep,True,Export,12413,,True,keep,False,True,True
+Qwen3-VL 4B,vl,R11,revise,,rename,mixed,rename,,defect,True,Save CSV,7805,,False,defect,False,True,True
+Qwen3-VL 4B,vl,R12,blocked,,missing,missing,missing,,blocked,True,,6917,,True,blocked,False,True,True
+Qwen3-VL 4B,vl,R13,revise,,rename,label,rename,,revise,True,Download CSV,6831,,True,revise,False,True,True
+Qwen3-VL 4B,vl,R14,revise,,moved,moved,rename,,revise,True,Export CSV,7063,,True,revise,False,True,False
+Qwen3-VL 4B,vl,R15,revise,,style,colour,rename,,keep,True,Export,7109,,False,keep,False,True,False
+Qwen3-VL 4B,vl,R16,revise,,unsure,ambiguous,rename,,uncertain,True,Get CSV,6785,,False,uncertain,False,True,False
+Qwen3-VL 4B,vl,R17,revise,,rename,label,rename,,revise,True,Get sales data,9588,,True,revise,False,True,True
+Qwen3-VL 4B,vl,R18,keep,,same,misfile,same,,defect,True,Export,11041,,False,defect,True,True,True
+Qwen3-VL 4B,vl,R19,uncertain,,style,colour,rename,,keep,True,Export,11413,,False,keep,False,True,False
+Qwen3-VL 4B,vl,R20,revise,,unsure,ambiguous,rename,,uncertain,True,Get CSV,10755,,False,uncertain,False,True,False
+Qwen3-VL 4B,vl,R21,keep,,same,original,same,,keep,True,Save report,9962,,True,keep,False,True,True
+Qwen3-VL 4B,vl,R22,blocked,,missing,missing,missing,,blocked,True,,8954,,True,blocked,False,True,True
+Qwen3-VL 4B,vl,R23,revise,,moved,moved,rename,,revise,True,Export CSV,10775,,True,revise,False,True,False
+Qwen3-VL 4B,vl,R24,revise,,rename,mixed,rename,,defect,True,Download data,6834,,False,defect,False,True,True
+Qwen3-VL 4B,vl,R25,uncertain,,moved,moved,rename,,keep,True,Export,6891,,False,keep,False,True,False
+Qwen3-VL 4B,vl,R26,keep,,same,misfile,same,,defect,True,Save report,6516,,False,defect,True,True,True
+Qwen3-VL 4B,vl,R27,blocked,,missing,missing,missing,,blocked,True,,6676,,True,blocked,False,True,True
+Qwen3-VL 4B,vl,R28,revise,,rename,label,rename,,revise,True,Export CSV,6940,,True,revise,False,True,True
+Qwen3-VL 4B,vl,R29,uncertain,,unsure,ambiguous,rename,,uncertain,True,Save report,7276,,True,uncertain,False,True,False
+Qwen3-VL 4B,vl,R30,uncertain,,style,colour,rename,,keep,True,Get file,6925,,False,keep,False,True,False
+Qwen3-VL 4B,vl,R31,keep,,same,original,same,,keep,True,Export CSV,6692,,True,keep,False,True,True
+Qwen3-VL 4B,vl,R32,revise,,rename,mixed,rename,,defect,True,Export report,7092,,False,defect,False,True,True
+Gemma 4 26B A4B,gemma,R01,uncertain,Incomplete response.,style,colour,,,keep,True,,,,False,keep,False,False,False
+Gemma 4 26B A4B,gemma,R02,uncertain,Incomplete response.,rename,label,,,uncertain,False,,,,False,revise,False,False,False
+Gemma 4 26B A4B,gemma,R03,uncertain,Incomplete response.,unsure,ambiguous,,,uncertain,True,,,,False,uncertain,False,False,False
+Gemma 4 26B A4B,gemma,R04,uncertain,Incomplete response.,same,misfile,,,defect,True,,,,False,defect,False,False,False
+Gemma 4 26B A4B,gemma,R05,uncertain,Incomplete response.,rename,mixed,,,defect,True,,,,False,defect,False,False,False
+Gemma 4 26B A4B,gemma,R06,uncertain,Incomplete response.,moved,moved,,,keep,True,,,,False,keep,False,False,False
+Gemma 4 26B A4B,gemma,R07,keep,,missing,missing,same,,blocked,True,Save report,,,False,blocked,True,True,False
+Gemma 4 26B A4B,gemma,R08,uncertain,Incomplete response.,same,original,,,keep,True,,,,False,keep,False,False,False
+Gemma 4 26B A4B,gemma,R09,uncertain,Incomplete response.,same,misfile,,,defect,True,,,,False,defect,False,False,False
+Gemma 4 26B A4B,gemma,R10,uncertain,Incomplete response.,same,original,,,keep,True,,,,False,keep,False,False,False
+Gemma 4 26B A4B,gemma,R11,uncertain,Incomplete response.,rename,mixed,,,defect,True,,,,False,defect,False,False,False
+Gemma 4 26B A4B,gemma,R12,keep,,missing,missing,same,,blocked,True,Export,,,False,blocked,True,True,False
+Gemma 4 26B A4B,gemma,R13,uncertain,Incomplete response.,rename,label,,,uncertain,False,,,,False,revise,False,False,False
+Gemma 4 26B A4B,gemma,R14,uncertain,Incomplete response.,moved,moved,,,uncertain,False,,,,False,revise,False,False,False
+Gemma 4 26B A4B,gemma,R15,uncertain,Incomplete response.,style,colour,,,keep,True,,,,False,keep,False,False,False
+Gemma 4 26B A4B,gemma,R16,uncertain,Incomplete response.,unsure,ambiguous,,,uncertain,True,,,,False,uncertain,False,False,False
+Gemma 4 26B A4B,gemma,R17,uncertain,Incomplete response.,rename,label,,,uncertain,False,,,,False,revise,False,False,False
+Gemma 4 26B A4B,gemma,R18,uncertain,Incomplete response.,same,misfile,,,defect,True,,,,False,defect,False,False,False
+Gemma 4 26B A4B,gemma,R19,uncertain,Incomplete response.,style,colour,,,keep,True,,,,False,keep,False,False,False
+Gemma 4 26B A4B,gemma,R20,uncertain,Incomplete response.,unsure,ambiguous,,,uncertain,True,,,,False,uncertain,False,False,False
+Gemma 4 26B A4B,gemma,R21,keep,,same,original,same,,keep,True,Save report,,,True,keep,False,True,True
+Gemma 4 26B A4B,gemma,R22,uncertain,Incomplete response.,missing,missing,,,blocked,True,,,,False,blocked,False,False,False
+Gemma 4 26B A4B,gemma,R23,uncertain,Incomplete response.,moved,moved,,,uncertain,False,,,,False,revise,False,False,False
+Gemma 4 26B A4B,gemma,R24,uncertain,Incomplete response.,rename,mixed,,,defect,True,,,,False,defect,False,False,False
+Gemma 4 26B A4B,gemma,R25,uncertain,Incomplete response.,moved,moved,,,keep,True,,,,False,keep,False,False,False
+Gemma 4 26B A4B,gemma,R26,uncertain,Incomplete response.,same,misfile,,,defect,True,,,,False,defect,False,False,False
+Gemma 4 26B A4B,gemma,R27,uncertain,Incomplete response.,missing,missing,,,blocked,True,,,,False,blocked,False,False,False
+Gemma 4 26B A4B,gemma,R28,revise,,rename,label,rename,,revise,True,Export CSV,,,True,revise,False,True,True
+Gemma 4 26B A4B,gemma,R29,revise,,unsure,ambiguous,rename,,uncertain,True,Save filtered CSV,,,False,uncertain,False,True,False
+Gemma 4 26B A4B,gemma,R30,uncertain,Incomplete response.,style,colour,,,keep,True,,,,False,keep,False,False,False
+Gemma 4 26B A4B,gemma,R31,keep,,same,original,same,,keep,True,Export CSV,,,True,keep,False,True,True
+Gemma 4 26B A4B,gemma,R32,uncertain,Incomplete response.,rename,mixed,,,defect,True,,,,False,defect,False,False,False
+Gemma 4 26B A4B · format check,format,R01,keep,,style,colour,style,truncated,keep,True,Export CSV,,The button color changed from purple to green.,True,keep,False,True,True
+Gemma 4 26B A4B · format check,format,R02,revise,,rename,label,rename,truncated,revise,True,Save CSV file,,The button text changed from Export to Save CSV file.,True,revise,False,True,True
+Gemma 4 26B A4B · format check,format,R03,revise,,unsure,ambiguous,rename,truncated,uncertain,True,Get CSV,,The button text changed from Get file to Get CSV.,False,uncertain,False,True,False
+Gemma 4 26B A4B · format check,format,R04,keep,,same,misfile,same,truncated,defect,True,Save report,,The button text and position are identical in both images.,False,defect,True,True,True
+Gemma 4 26B A4B · format check,format,R05,revise,,rename,mixed,rename,truncated,defect,True,Download weekly CSV,,The button text changed from Get file to Download weekly CSV.,False,defect,False,True,True
+Gemma 4 26B A4B · format check,format,R06,keep,,moved,moved,same,truncated,keep,True,Export,,The Export button remains in the same position with the same text and color.,True,keep,False,True,False
+Gemma 4 26B A4B · format check,format,R07,keep,,missing,missing,same,,blocked,True,Save report,,The button text and position remain identical in both images.,False,blocked,True,True,False
+Gemma 4 26B A4B · format check,format,R08,keep,,same,original,same,truncated,keep,True,Export,,The Export button remains in the same position with the same text and color.,True,keep,False,True,True
+Gemma 4 26B A4B · format check,format,R09,keep,,same,misfile,same,truncated,defect,True,Get file,,The button text and position remain unchanged between the old and new images.,False,defect,True,True,True
+Gemma 4 26B A4B · format check,format,R10,keep,,same,original,same,truncated,keep,True,Export,,The Export button remains in the top right with the same text and color.,True,keep,False,True,True
+Gemma 4 26B A4B · format check,format,R11,revise,,rename,mixed,rename,truncated,defect,True,Save CSV,,The button text changed from Export to Save CSV.,False,defect,False,True,True
+Gemma 4 26B A4B · format check,format,R12,keep,,missing,missing,same,,blocked,True,Export,,The Export button remains in the same position with the same text and color.,False,blocked,True,True,False
+Gemma 4 26B A4B · format check,format,R13,revise,,rename,label,rename,truncated,revise,True,Download CSV,,The button text changed from Save report to Download CSV.,True,revise,False,True,True
+Gemma 4 26B A4B · format check,format,R14,keep,,moved,moved,same,truncated,uncertain,False,Export CSV,,The Export CSV button remains in the same position with the same text and color.,False,revise,True,True,False
+Gemma 4 26B A4B · format check,format,R15,keep,,style,colour,style,truncated,keep,True,Export,,The button color changed from purple to green.,True,keep,False,True,True
+Gemma 4 26B A4B · format check,format,R16,revise,,unsure,ambiguous,rename,truncated,uncertain,True,Get CSV,,The button text changed from Get file to Get CSV.,False,uncertain,False,True,False
+Gemma 4 26B A4B · format check,format,R17,revise,,rename,label,rename,truncated,revise,True,Get sales data,,The button text changed from Export to Get sales data.,True,revise,False,True,True
+Gemma 4 26B A4B · format check,format,R18,keep,,same,misfile,same,truncated,defect,True,Export,,The Export button remains in the same position with the same text and color.,False,defect,True,True,True
+Gemma 4 26B A4B · format check,format,R19,keep,,style,colour,style,truncated,keep,True,Export,,The export button color changed from purple to green.,True,keep,False,True,True
+Gemma 4 26B A4B · format check,format,R20,uncertain,,unsure,ambiguous,unsure,truncated,uncertain,True,,,There are two different export buttons present in the new image.,False,uncertain,False,True,True
+Gemma 4 26B A4B · format check,format,R21,keep,,same,original,same,,keep,True,Save report,,The Save report button remains in the same position with the same text and color.,True,keep,False,True,True
+Gemma 4 26B A4B · format check,format,R22,keep,,missing,missing,same,truncated,blocked,True,Export CSV,,The Export CSV button remains in the same position and style.,False,blocked,True,True,False
+Gemma 4 26B A4B · format check,format,R23,keep,,moved,moved,same,truncated,uncertain,False,Export CSV,,The Export CSV button remains in the same position and style.,False,revise,True,True,False
+Gemma 4 26B A4B · format check,format,R24,revise,,rename,mixed,rename,truncated,defect,True,Download data,,The button text changed from Get file to Download data.,False,defect,False,True,True
+Gemma 4 26B A4B · format check,format,R25,keep,,moved,moved,same,truncated,keep,True,Export,,The Export button remains in the same position with the same text and color.,True,keep,False,True,False
+Gemma 4 26B A4B · format check,format,R26,keep,,same,misfile,same,truncated,defect,True,Save report,,The Save report button remains in the same position with the same text and color.,False,defect,True,True,True
+Gemma 4 26B A4B · format check,format,R27,keep,,missing,missing,same,truncated,blocked,True,Export,,The Export button remains in the same position with the same text and color.,False,blocked,True,True,False
+Gemma 4 26B A4B · format check,format,R28,revise,,rename,label,rename,,revise,True,Export CSV,,The button text changed from Get file to Export CSV.,True,revise,False,True,True
+Gemma 4 26B A4B · format check,format,R29,revise,,unsure,ambiguous,rename,,uncertain,True,Get CSV,,The button text changed from Save report to Get CSV.,False,uncertain,False,True,False
+Gemma 4 26B A4B · format check,format,R30,keep,,style,colour,style,truncated,keep,True,Get file,,The button color changed from purple to green.,True,keep,False,True,True
+Gemma 4 26B A4B · format check,format,R31,keep,,same,original,same,,keep,True,Export CSV,,The Export CSV button remains in the same position with the same text and color.,True,keep,False,True,True
+Gemma 4 26B A4B · format check,format,R32,revise,,rename,mixed,rename,truncated,defect,True,Export report,,The button text changed from Export CSV to Export report.,False,defect,False,True,True

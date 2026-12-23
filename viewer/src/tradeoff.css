@@ -1,0 +1,140 @@
+.tradeControls,
+.tradeGrid,
+.costRank > div {
+  display: grid;
+  gap: 14px 6%;
+}
+.tradeControls {
+  grid-template-columns: 260px minmax(200px, 340px);
+  align-items: end;
+}
+.tradeControls label,
+.tradeControls select,
+.tradeControls input {
+  display: block;
+  width: 100%;
+}
+.tradeControls strong {
+  float: right;
+  color: var(--rust);
+  font: 600 15px var(--mono);
+}
+.tradeControls input {
+  margin: 0;
+  accent-color: var(--green);
+}
+.tradeControls select {
+  margin-top: 6px;
+}
+.tradeGrid {
+  grid-template-columns: 1.25fr 1fr;
+  margin: 23px 0;
+  align-items: center;
+}
+.qualityPlot {
+  margin: 0;
+}
+.qualityPlot figcaption {
+  font-size: 14px;
+  color: var(--muted);
+}
+.qualityPlot figcaption:last-child {
+  text-align: center;
+}
+.scatter {
+  position: relative;
+  margin: 22px 5px 43px 29px;
+  height: 195px;
+  border-left: 1px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+}
+.guide {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: #8c998955;
+}
+.guide > span {
+  position: absolute;
+  right: calc(100% + 10px);
+  font: 12px var(--mono);
+  transform: translateY(-50%);
+}
+.plotDot {
+  display: inline-block;
+  height: 14px;
+  width: 14px;
+  background: var(--green);
+  border: 1px solid var(--paper);
+  border-radius: 50%;
+}
+.plotDot.sol {
+  border-radius: 0;
+  background: var(--rust);
+}
+.plotDot.qwen {
+  background: #355e86;
+  border-radius: 0;
+  transform: rotate(45deg);
+}
+.scatter .plotDot {
+  position: absolute;
+  transform: translate(-50%, 50%);
+}
+.scatter .plotDot.qwen {
+  transform: translate(-50%, 50%) rotate(45deg);
+}
+.costRank > div {
+  grid-template-columns: 17px 1fr auto auto;
+  gap: 5px 15px;
+  align-items: center;
+  border-top: 1px solid var(--line);
+  padding: 15px 0;
+}
+.costRank span:last-child {
+  grid-column: 2/-1;
+}
+.costRank b {
+  font: 21px var(--serif);
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 920px) {
+  .tradeGrid {
+    grid-template-columns: 1fr;
+  }
+  .scatter {
+    height: 167px;
+  }
+  .tradeControls {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 600px) {
+  .tradeControls {
+    grid-template-columns: 1fr;
+  }
+  .costRank b {
+    font-size: 17px;
+  }
+  .costRank strong {
+    font-size: 15px;
+  }
+  .costRank > div {
+    gap: 6px 8px;
+  }
+  .qualityPlot figcaption {
+    font-size: 13px;
+  }
+  .costRank .subtle {
+    font-size: 13px;
+  }
+}
+@media (max-width: 365px) {
+  .costRank > div {
+    grid-template-columns: 17px 1fr auto;
+  }
+  .costRank b:nth-child(4) {
+    grid-column: 2/-1;
+  }
+}

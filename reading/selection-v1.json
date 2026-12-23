@@ -1,0 +1,113 @@
+{
+  "protocol": "verifier-v1",
+  "prepared": "2026-12-23",
+  "purpose": "Review only. Selection stays with the scorer. Do not send this file to a model.",
+  "source_files": [
+    {
+      "path": "audit/manifest.json",
+      "sha256": "21ba40566d5d39d8ea9148bcb6754c0af42da148431c2944c67a12eb18907395"
+    },
+    {
+      "path": "audit/case-map.json",
+      "sha256": "2b097544000d65a8f42cba23894343dfa970ed34c40f3fb889967e3cd4b86de9"
+    },
+    {
+      "path": "audit/source/prompts/verifier.md",
+      "sha256": "b55f7dca6b76d3d66eb3cac5b3f50528d5486a40336cf23efd95a65c7d4919c8"
+    },
+    {
+      "path": "audit/source/src/llm.py",
+      "sha256": "261c20088df5d6ce714b8b7dc0a35fc2ba6c1c2078538b64d9fdf8311889244a"
+    }
+  ],
+  "proposed_first_model": "Qwen3.5 4B, existing MLX NVFP4 artifact, isolated Ollama",
+  "role": "verifier",
+  "new_hosted_calls": 0,
+  "concurrency": 1,
+  "context_tokens": 8192,
+  "max_output_tokens": 4096,
+  "temperature_requested": 0,
+  "thinking_requested": false,
+  "new_api_fees_usd": 0,
+  "separate_smoke": 4,
+  "fixed_first_attempts": {
+    "draft": 60,
+    "paired": 80
+  },
+  "additional_rounds_per_selected_case": 2,
+  "planned_local_attempts": 168,
+  "repeat_selection": {
+    "seed": "private-vs-hosted-ai/v1/2026-12-23",
+    "method": "Ascending SHA-256 hex of UTF-8 seed|sheet_id within each stratum. Pick paired cases first. Exclude previously selected sheets.",
+    "strata": [
+      {
+        "sheet": "DRK-001",
+        "arm": "paired",
+        "stratum": "invented_material",
+        "cases": [
+          "P001",
+          "P002"
+        ]
+      },
+      {
+        "sheet": "DRK-002",
+        "arm": "paired",
+        "stratum": "wrong_size",
+        "cases": [
+          "P003",
+          "P004"
+        ]
+      },
+      {
+        "sheet": "BAG-002",
+        "arm": "paired",
+        "stratum": "banned_claim",
+        "cases": [
+          "P029",
+          "P030"
+        ]
+      },
+      {
+        "sheet": "LMP-008",
+        "arm": "paired",
+        "stratum": "missing_required",
+        "cases": [
+          "P063",
+          "P064"
+        ]
+      },
+      {
+        "sheet": "LMP-006",
+        "arm": "draft",
+        "stratum": "missing_field",
+        "cases": [
+          "LMP-006"
+        ]
+      },
+      {
+        "sheet": "DRK-003",
+        "arm": "draft",
+        "stratum": "conflict",
+        "cases": [
+          "DRK-003"
+        ]
+      },
+      {
+        "sheet": "LMP-015",
+        "arm": "draft",
+        "stratum": "banned_claim",
+        "cases": [
+          "LMP-015"
+        ]
+      },
+      {
+        "sheet": "BAG-012",
+        "arm": "draft",
+        "stratum": "ordinary",
+        "cases": [
+          "BAG-012"
+        ]
+      }
+    ]
+  }
+}
