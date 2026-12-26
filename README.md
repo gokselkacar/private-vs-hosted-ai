@@ -57,7 +57,7 @@ One person reviewed 368 of 849 claim rows across 13 of 60 first drafts. I kept t
 
 ## Video and slides
 
-- [Watch the video](walkthrough.mp4) or [read the transcript](transcript.md). The video shows the current page and the test with 20 pairs of listings. I recorded it on 26 December 2026. It runs for 67 seconds and has captions and no sound.
+- [Watch the video](https://gokselkacar.github.io/how-i-work/private-vs-hosted/walkthrough.mp4) or [read the transcript](transcript.md). The video shows the current page and the test with 20 pairs of listings. I recorded it on 26 December 2026. It runs for 67 seconds and has captions and no sound.
 - [Read the slides and speaker notes](briefing.pptx) from the original study of 40 listings and 40 changed copies. I made the slides on 23 December 2026 with an earlier design. The results of that study are unchanged. The speaker notes name some files from the original project that aren't here. You can find the matching data in [evidence](evidence/).
 
 ## Build the viewer
