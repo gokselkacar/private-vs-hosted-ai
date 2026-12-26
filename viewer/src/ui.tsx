@@ -1,6 +1,6 @@
 import { type ReactNode } from "react";
 
-export const site = "https://gokselkacar.github.io/how-i-work/";
+export const site = "https://gokselkacar.github.io/";
 const icons = {
   up: "M10 18V2m-6 6 6-6 6 6",
   down: "M10 2v16m-6-6 6 6 6-6",
