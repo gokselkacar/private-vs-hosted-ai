@@ -15,7 +15,7 @@ import {
   type Observation,
   type Product,
 } from "./data";
-import { Note } from "./ui";
+import { Icon, Note } from "./ui";
 
 export type Topic =
   "adapter" | "source" | "sleeve" | "coating" | "dimming" | "edit" | "other";
@@ -140,10 +140,7 @@ export function Verdict({
     <article className={"verdict " + (focus ? "chosenVerdict" : "")}>
       <div className="vTop">
         <h3>{modelNames[model]}</h3>
-        <b className={"outcome " + (o.passed ? "good" : "bad")}>
-          {o.passed ? "✓ " : "! "}
-          {flag(o)}
-        </b>
+        <b className={"outcome " + (o.passed ? "good" : "bad")}>{flag(o)}</b>
       </div>
       <div className="decisionContent">
         {claim && !target && (
@@ -204,7 +201,7 @@ export function Verdict({
             details.scrollIntoView({ block: "start" });
           }}
         >
-          All {o.claims.length} claims ↓
+          All {o.claims.length} claims <Icon name="down" />
         </button>
       </div>
     </article>
@@ -301,7 +298,7 @@ export function FullEvidence({ c, model }: { c: Product; model: Model }) {
                   Human ·{" "}
                   {human.first === human.final
                     ? human.final
-                    : "first " + human.first + " → revised " + human.final}
+                    : "first " + human.first + ", revised " + human.final}
                 </small>
               )}
             </div>
@@ -318,7 +315,7 @@ export function FullEvidence({ c, model }: { c: Product; model: Model }) {
           parent.querySelector("summary")?.focus();
         }}
       >
-        Close claims ↑
+        Close claims <Icon name="up" />
       </button>
     </details>
   );
@@ -381,8 +378,8 @@ export function Evidence({
             : topic === "coating"
               ? "What does water resistance prove?"
               : c.fault
-                ? "What did each verifier catch?"
-                : "How did the verifiers decide?";
+                ? "What did each model catch?"
+                : "How did the models decide?";
   return (
     <div className="verification">
       <div className="claimHead">
@@ -409,8 +406,8 @@ export function Evidence({
           </>
         ) : (
           <>
-            <b>Store rules passed.</b> The verifiers checked the facts
-            separately.
+            <b>The listing passed the store's rules.</b> Each model checked the
+            facts separately.
           </>
         )}
       </p>
@@ -448,9 +445,10 @@ export function Evidence({
         </Note>
       ) : topic === "sleeve" ? (
         <Note>
-          <b>Why it matters.</b> The supplier gives a laptop size limit. The
-          template adds a sleeve. A strict verifier could be right to flag a
-          listing that the test calls clean.
+          <b>Why it matters.</b> The supplier says what size laptop fits. The
+          listing template adds a claim that the bag has a laptop sleeve. A
+          model could reasonably question that claim even though the test treats
+          the original as correct.
         </Note>
       ) : topic === "coating" ? (
         <Note>

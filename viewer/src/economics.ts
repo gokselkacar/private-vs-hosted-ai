@@ -1,7 +1,7 @@
 export const groups = [
   [
     "Manual review and correction",
-    "Independent of the model price. A review includes reading the sources and making any correction.",
+    "I calculate review costs separately from the price of running the AI. A review includes reading the sources and correcting any mistakes.",
     [
       ["wage", "Reviewer USD / hour", 30],
       ["minutes", "Minutes per flag", 2],
@@ -15,7 +15,7 @@ export const groups = [
   ],
   [
     "API usage and operations",
-    "Rates in USD per million tokens. Include updates, logging and monitoring in operations. Optional monthly limits should reflect request and token quotas, the serving window and tested throughput. Leave unknown limits blank.",
+    "Tokens are the pieces of text an AI reads and writes. Enter prices in USD per million tokens. Count time spent on updates, keeping records and monitoring the service as operations. For monthly limits, allow for the provider's limits on requests and tokens, the hours the service runs and how many checks it can handle in that time. Leave unknown limits blank.",
     [
       ["tin", "Input tokens / task", 177820 / 140],
       ["tout", "Output tokens / task", 188205 / 140],
@@ -31,10 +31,10 @@ export const groups = [
   ],
   [
     "Owned hardware",
-    "Set purchase and residual to zero for a paid-off machine. Enter only incremental watts for shared hardware. Assumed service time affects both energy and capacity.",
+    "For a paid-off machine, enter zero for both the purchase price and the value at the end of use. If you share the machine with other work, enter only the extra watts these checks use. The time you allow per check affects electricity use and how many checks the machine can finish.",
     [
       ["purchase", "Purchase CAD", 3000],
-      ["residual", "Residual CAD", 0],
+      ["residual", "Value at end of use (CAD)", 0],
       ["life", "Life in months", 36, 1],
       ["power", "CAD / kWh", 0.127],
       ["active", "Active watts", 50],
@@ -47,7 +47,7 @@ export const groups = [
   ],
   [
     "Dedicated GPU",
-    "Assume one H100 SXM. GPU pricing covers scheduled hours, including idle time. Leave throughput blank when unknown. A typed value is only a scenario.",
+    "This estimate assumes one H100 SXM. You pay for all scheduled hours, even when the GPU is idle. Leave checks per hour blank if you don't know the speed. Any speed you enter is an assumption.",
     [
       ["hr", "USD / GPU hour", 4.39],
       ["gpuHours", "Billed hours / month", 730, 0.01, 744],
@@ -110,7 +110,7 @@ export function validate(raw: Raw): Inputs | string {
       );
   }
   if (+raw.residual > +raw.purchase)
-    return "Residual value cannot exceed purchase cost.";
+    return "Value at end of use (CAD) can't be more than the purchase cost.";
   if (+raw.active < +raw.idle)
     return "Active power must be at least idle power.";
   return Object.fromEntries(

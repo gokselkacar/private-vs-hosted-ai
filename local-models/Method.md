@@ -40,7 +40,7 @@ The report shows model tags, abbreviated digests and settings from the recorded 
 
 The runs used one local model at a time. A response that reached its output limit stayed in the original results.
 
-The original generation settings, including token ceilings, stay fixed within each task. A model that rejects a required option gets a separate compatibility record. Timing includes the call and any model loading it triggers. Clock readings affected by memory pressure, monitor gaps, power or thermal changes, or another computation are excluded. The original Qwen measurements used the runtime’s default disk cache. On 23 December I disabled the disk cache in the isolated servers for subsequent runs. Loading and cache behaviour both affect latency. Runs happen on a shared desktop. Model size, architecture, quantization, runtime and training change together.
+The original generation settings, including token ceilings, stay fixed within each task. A model that rejects a required option gets a separate compatibility record. Timing includes the call and any model loading it triggers. Clock readings affected by memory pressure, monitor gaps, power or thermal changes, or another computation are excluded. The original Qwen measurements used the runtime's default disk cache. On 23 December I disabled the disk cache in the isolated servers for subsequent runs. Loading and cache behaviour both affect latency. Runs happen on a shared desktop. Model size, architecture, quantization, runtime and training change together.
 
 ## Separate formatting check
 

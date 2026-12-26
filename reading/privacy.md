@@ -1,12 +1,18 @@
 # Who can see a listing?
 
-A company can choose open weights and still send every record to a third party. A private network route can keep traffic off the public internet while a cloud service still processes it. Start with the data boundary and the contract. Then choose a model that fits.
+I checked drafts on a Mac, but a hosted writer had already received the fictional supplier sheets. Start by deciding who may see each record and checking the contract.
+
+Open weights let you run a model yourself. If a provider runs it for you, it still receives your requests. Even a private connection that avoids the public internet can lead to a cloud service that processes the data.
 
 ![Five deployment paths and what crosses the device boundary](data-paths.svg)
 
+The picture shows five setups. The table below adds a local router and lists the two kinds of private cloud separately.
+
 ## Data that moves
 
-All examples are fictional. The new evaluation keeps expected answers, human labels, old verdicts and route decisions outside the inputs. Each model call includes role instructions and an output schema. Each external request also exposes account and transport metadata to the serving provider. A gateway or router adds another party.
+All examples are fictional. The writer (called the worker below) drafts the listing. The verifier checks it against the supplier sheet. A router decides where to send each case.
+
+In the new test, each model received instructions for its role and a required answer format. I excluded expected answers, human labels, past verdicts and routing decisions. Outside providers also see account and connection details. A gateway or router can add another recipient.
 
 | Configuration | What leaves this device for inference | Who may handle it |
 |---|---|---|
@@ -18,11 +24,11 @@ All examples are fictional. The new evaluation keeps expected answers, human lab
 | Managed private endpoint | The same role payload leaves the Mac for a customer-selected network and service. | Cloud service, authorized tenant roles, logging destinations and contracted operators |
 | Self-managed cloud GPU | The same role payload reaches the tenant machine. Keep routing, disks, identity and logs under tenant controls. | Tenant operators plus the underlying cloud trust boundary. Dedicated compute does not imply exclusive administrative control |
 
-**Historical exception.** The original external grader received the canonical key and the submitted listing. The historical worker and verifier did not. For future work the scoring process alone reads the key. Any later hosted grader would be a new disclosure requiring a separate decision. No call is needed to replay the recordings.
+**Who saw the answer key?** The original external grader received the key and the submitted listing. The writer and verifier didn't receive the key. In future tests, only the scoring process will read it. Sending it to a hosted grader again would require a separate decision. Replaying saved results requires no model requests.
 
 ## Provider checks
 
-These are public policy summaries checked 23 December 2026. They do not attest to any account's settings, contractual carve-outs or historical retention. A training opt-out does not settle storage, abuse review, geography or support access.
+I checked these public policies on 23 December 2026. They don't establish any account's settings, contract exceptions or past retention. Opting out of training still leaves questions about storage, abuse reviews, processing locations and support access.
 
 | Route | What official documentation says | Before a real deployment |
 |---|---|---|
@@ -37,7 +43,7 @@ These are public policy summaries checked 23 December 2026. They do not attest t
 ## A defensible operating check
 
 1. Inventory fields and recipients, including model gateway, prompt cache, observability vendor, support access, crash reports, screenshots, human review tools and backups. Remove unused fields before a client trial. Confirm what must remain within an office, tenant, province or country.
-2. For the Mac, use an isolated loopback runner with cloud features off and no tools. Check outbound connections during the smoke test. Avoid sync folders. Keep private raw records separate from minimal operational logs. Restrict local file access. A localhost listener is reachable by other permitted local processes.
+2. Isolate the model service so it listens only on the Mac itself (loopback). Disable cloud features and give the model no tools. Check for outgoing connections during the initial test. Avoid synced folders. Keep private records separate from minimal operational logs. Restrict local file access. Other permitted processes on the Mac can still reach a service on localhost.
 3. For a provider, review its data agreement, subprocessors, training default, feedback exceptions, retention, deletion, processing location and incident process. Verify actual project controls and quotas. Keep credentials out of screenshots, recorded requests, browser bundles and logs. Use scoped credentials only after authorization.
 4. Choose a retention duration and owner for raw records and backups before sensitive use. Follow [OWASP logging guidance](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) for redaction and restricted access. Re-test controls after model, region, tooling and policy changes.
 5. The replay uses saved fictional cases. The site host can receive visitor request metadata. The replay runs without analytics or requests to model providers. I also tested the offline copy with external requests blocked.

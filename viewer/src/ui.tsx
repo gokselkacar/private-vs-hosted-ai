@@ -1,5 +1,39 @@
 import { type ReactNode } from "react";
-import { data, ready } from "./data";
+
+export const site = "https://gokselkacar.github.io/how-i-work/";
+const icons = {
+  up: "M10 18V2m-6 6 6-6 6 6",
+  down: "M10 2v16m-6-6 6 6 6-6",
+  save: "M10 2v11m-5-5 5 5 5-5M3 17.5h14",
+  right: "M2 10h16m-6-6 6 6-6 6",
+  left: "M18 10H2m6-6-6 6 6 6",
+  chevron: "m7 3 7 7-7 7",
+  reset: "M3.5 10a6.5 6.5 0 1 1 2 4.7M3 16v-4.5h4.5",
+};
+export function Icon({ name }: { name: keyof typeof icons }) {
+  return (
+    <svg className="link-icon" viewBox="0 0 20 20" aria-hidden="true">
+      <path d={icons[name]} />
+    </svg>
+  );
+}
+// A long section stays closed until someone wants it.
+export function Fold({
+  title,
+  children,
+}: {
+  title: string;
+  children: ReactNode;
+}) {
+  return (
+    <details className="fold">
+      <summary>
+        <h2>{title}</h2>
+      </summary>
+      <div className="inside">{children}</div>
+    </details>
+  );
+}
 export function Arrow({ back = false }: { back?: boolean }) {
   return (
     <svg
@@ -18,27 +52,6 @@ export function Arrow({ back = false }: { back?: boolean }) {
         strokeLinejoin="round"
       />
     </svg>
-  );
-}
-export function Scope({
-  label,
-  children,
-}: {
-  label: string;
-  children?: ReactNode;
-}) {
-  return (
-    <div className="top">
-      <div className="label">{label}</div>
-      <div className="meta">
-        {children ??
-          (ready
-            ? "23 Nov + 23 Dec 2026 · Saved synthetic results"
-            : "Recorded results · " +
-              data.pilot.first +
-              " / 140 local attempts")}
-      </div>
-    </div>
   );
 }
 export function SectionTitle({

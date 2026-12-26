@@ -59,7 +59,9 @@ export function Tradeoff({ mode }: { mode: "plain" | "combined" }) {
       </div>
       <div className="tradeGrid">
         <figure className="qualityPlot">
-          <figcaption>Factual pairs correct, out of 20 ↑</figcaption>
+          <figcaption>
+            Factual pairs correct, out of 20 (higher is better)
+          </figcaption>
           <div className="scatter">
             {[0, 5, 10, 15, 20].map((n) => (
               <span className="guide" key={n} style={{ bottom: n * 5 + "%" }}>
@@ -84,7 +86,7 @@ export function Tradeoff({ mode }: { mode: "plain" | "combined" }) {
             </div>
           </div>
           <figcaption>
-            → {review ? "API and review estimate" : "Recorded API fee estimate"}{" "}
+            {review ? "API and review estimate" : "Recorded API fee estimate"}{" "}
             in USD
           </figcaption>
         </figure>

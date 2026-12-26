@@ -1,8 +1,8 @@
 # Prices and assumptions
 
-23 December 2026 · All provider prices are planning estimates in USD. These newer endpoints did not supply the recorded results. A local API charge of zero excludes hardware, electricity, support and review time.
+23 December 2026 · Provider prices are planning estimates in US dollars (USD). The services in the first table didn't produce the recorded results. A zero fee for local checks excludes hardware, electricity, support and review time.
 
-**API arithmetic.** Published standard text prices are USD per million. No discount, caching or credit balance assumed. The middle column uses Sonnet's token counts only to size requests. Real tokens vary. The last column prices 168 attempts each at a maximum of 3,000 input and 4,096 output tokens. This is a planning envelope only until input bounds and all chargeable features are verified.
+**How I estimated API fees.** The rates below are standard prices per million tokens, the units of text a model reads or writes. I assumed no discounts, caching or credits. For 140 checks, I used Sonnet's recorded token counts to estimate request sizes. Actual counts vary by model. For 168 attempts, I assumed up to 3,000 input and 4,096 output tokens each. Until I verify input limits and all billable features, that figure is only a planning estimate.
 
 | Candidate | Input / output | 140 historical-size checks | 168 attempts at the envelope |
 |---|---:|---:|---:|
@@ -13,7 +13,7 @@
 
 ## Workload sensitivity
 
-One task in the pricing worksheet is **one listing verification**, excluding a worker, grading and content rewrites. The workflow costs in the historical audit have different denominators. Published unit rates and a recorded token mix produce estimates, never an observed production bill.
+One task here is **one check of one listing**. It excludes writing, grading and rewrites. The historical audit counts work differently for whole workflows. I estimated fees from published rates and recorded token use. I didn't measure a production bill.
 
 | Verifications per month | Luna API usage | Groq 120B API usage | One H100 SXM running 730 h | Required sustained tasks/h at 70% of 730 h |
 |---:|---:|---:|---:|---:|
@@ -22,19 +22,19 @@ One task in the pricing worksheet is **one listing verification**, excluding a w
 | 10,000 | $7.99 | $13.74 | $3,204.70 | 19.57 |
 | 100,000 | $79.92 | $137.36 | $3,204.70 | 195.69 |
 
-The H100 column is one **rental quote multiplied by hours**. It excludes storage, networking, backups, uptime coverage and labour. It does not establish how much traffic the card can serve. [Runpod Secure Cloud](https://www.runpod.io/pricing) lists $4.39/hour for H100 SXM and $2.89/hour for H100 PCIe. The first choice gives a comparable 80 GB class for a sizing exercise. Four billed hours would be $17.56 before extras. Price and availability require a fresh check. No machine was rented. Idle but allocated GPU hours still cost money.
+The H100 column shows the hourly rental price for one graphics processor (GPU) multiplied by the billed hours. It excludes storage, networking, backups, uptime coverage and labour. The last column shows the speed needed to finish the work in the usable hours. I didn't measure the GPU's speed. [Runpod Secure Cloud](https://www.runpod.io/pricing) lists $4.39/hour for H100 SXM and $2.89/hour for H100 PCIe. The first choice gives a comparable 80 GB class for a sizing exercise. Four billed hours would be $17.56 before extras. Price and availability require a fresh check. No machine was rented. Idle but allocated GPU hours still cost money.
 
-At the assumed token mix, matching only the 120B API token fee to a constantly rented $3,204.70 GPU takes about 2.33 million checks a month. At 70% useful hours the device would need about 4,566 checks/hour. That arithmetic is a feasibility test, not a break-even finding. Neither the endpoint configuration nor equivalent private throughput or quality is proven. Do not claim that this machine can do it.
+At the assumed token mix, Groq's 120B API fees would match the $3,204.70 monthly GPU rent at about 2.33 million checks a month. With 70% of hours usable, the GPU would need to sustain about 4,566 checks per hour. That compares token fees with rent alone. I haven't verified the hosted configuration or shown that a private setup could handle that volume at comparable quality. This calculation can't establish a business break-even point.
 
 ## Where a business can lose money
 
-The archived Sol verifier saved $0.10571 relative to Sonnet on the planted set. Its seven extra flags would erase the entire fee difference if each took about 1.8 seconds to inspect at an assumed USD $30/hour. A two-minute review of each would cost $7. This compares workload, not correctness. A genuine unsupported detail can be worth catching. No actual reviewer time, incident cost or revenue loss was measured.
+In the paired test, Sol's estimated fee was $0.10571 below Sonnet's. Sol flagged seven originals that Sonnet passed. At an assumed $30 an hour, spending about 1.8 seconds on each of those flags would erase the saving. At two minutes each, the reviews would cost $7. A flag that catches a real problem may be worth that time. I didn't measure review time, incident costs or lost revenue.
 
 Use [Costs in the offline viewer](../index.html#costs) to test a different case mix. Starting inputs include an illustrative CAD $3,000 purchase, 36 months of use, zero residual, CAD $0.127/kWh, 50 W running and 8 W idle. Hardware price and wattage are assumptions. The [BC Hydro flat residential rate](https://www.bchydro.com/accounts-billing/rates-energy-use/electricity-rates/residential-rates/flat.html) is an energy-only example, not a business tariff. The [Bank of Canada FXUSDCAD series](https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=5) showed 1 USD = 1.4347 CAD for 22 December. The live link rolls forward. The [dated observation](fx-2026-12-22.json) records the value used here. It is indicative and excludes conversion fees.
 
 - Monthly cash outlay and accounting cost differ. For an existing Mac, set acquisition and idle watts to zero to see incremental operating costs. Keep opportunity cost separate if it displaces other work.
 - Monthly infrastructure = allocated depreciation + electricity + billed GPU hours + storage and network + operating hours × labour rate. Include model updates, monitoring, backups, testing and security reviews. Include cloud administration on hosted paths too.
-- Add expected review and correction time per attempted listing for each path. Show how a one percentage point change affects the whole decision. For a workflow add the worker fee, expected retry cost and any escalations once. Never apply a review rate to an already reviewed subgroup.
+- For each option, estimate review and correction time per attempted listing. Show how a change of one percentage point in the review rate affects total cost. For a whole workflow, count the writer's fee, expected retry costs and any referrals to another model once each. Don't apply the review rate again to listings already selected for review.
 - Weekly peaks, outages and queue delays matter. Required throughput = tasks / (scheduled hours × usable fraction). Capacity is unknown until measured under comparable sustained load. If a device cannot fit the requested volume, do not report a feasible cost for a single device. Reprice more capacity or leave the scenario unresolved.
 - Optional monthly API limits should reflect both account quotas and measured throughput under the planned schedule. Unknown limits stay blank. A price curve can still cross on paper when capacity is unknown. Read this only as a required volume.
 - Compare fixed plus variable costs only inside a feasible region. For two linear plans the candidate volume is (fixed B − fixed A) / (variable A − variable B). Reject a nonpositive or undefined crossing. Recalculate at each extra-device step. Report a business break-even only after similar quality, data handling, service levels and measured capacity have been established.

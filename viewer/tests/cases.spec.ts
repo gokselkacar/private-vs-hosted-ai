@@ -3,7 +3,9 @@ import { readFileSync, mkdirSync } from "node:fs";
 import path from "node:path";
 const proof = path.join(process.env.E ?? path.resolve("../state"), "render");
 mkdirSync(proof, { recursive: true });
-const d = JSON.parse(readFileSync("../evidence/synthetic-study-v1.json", "utf8"));
+const d = JSON.parse(
+  readFileSync("../evidence/synthetic-study-v1.json", "utf8"),
+);
 async function fit(p: Page) {
   const issues = await p.evaluate(() => ({
     overflow: document.documentElement.scrollWidth - innerWidth,
@@ -196,7 +198,8 @@ test.describe("phone reading order", () => {
     if (run) {
       await page.getByRole("link", { name: /Hosted baseline/ }).tap();
       await expect(page.locator(".hero h1")).toBeInViewport();
-      await expect(page.locator(".top .meta")).toBeInViewport();
+      await expect(page.locator(".hero h1")).toContainText("hosted models");
+      await expect(page.locator(".top .meta")).toContainText("Hosted only");
       await expect(page.locator(".squares a")).toHaveCount(80);
       await page.getByRole("link", { name: /Add the local pilot/ }).tap();
       await expect(page.locator(".hero h1")).toBeInViewport();

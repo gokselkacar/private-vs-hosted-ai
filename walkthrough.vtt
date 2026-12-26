@@ -1,0 +1,33 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.500
+Can AI tell that 600 ml should be 350 ml?
+Does it need a company’s servers, or can it run on my Mac?
+
+00:00:07.500 --> 00:00:15.500
+I invented every product. For each pair,
+I changed one fact in a copy of the listing.
+
+00:00:15.500 --> 00:00:22.500
+The AI had to accept the original
+and say exactly what changed in the copy.
+
+00:00:22.500 --> 00:00:32.000
+I tested 7 AI models on the same 20 pairs.
+Sol ran on company servers. Qwen4 ran on my Mac.
+
+00:00:32.000 --> 00:00:41.000
+Both passed all 16 clear pairs.
+They disagreed on 4 original backpack listings.
+
+00:00:41.000 --> 00:00:49.000
+The supplier says a laptop fits.
+I’d ask a person to check for a sleeve.
+
+00:00:49.000 --> 00:00:57.500
+I used different models in each place.
+So I can’t tell if location affected the scores.
+
+00:00:57.500 --> 00:01:07.000
+I’d let AI check first and ask a person to settle disputes.
+20 invented pairs can’t tell me which AI is best.

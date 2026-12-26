@@ -1,5 +1,5 @@
 import { data, routeCase } from "./data";
-import { Arrow, Scope, SectionTitle, Note } from "./ui";
+import { Arrow, SectionTitle, Note } from "./ui";
 import "./flow.css";
 
 type Step = [string, string, boolean];
@@ -298,17 +298,13 @@ export function Flow({ query }: { query: URLSearchParams }) {
   const chosen = routes[id];
   return (
     <>
-      <Scope label="04　 /　 Data flow">
-        Synthetic inputs · Policies checked 23 Dec 2026
-      </Scope>
       <div className="page">
         <h1>
           Who can see <em>the listing?</em>
         </h1>
         <p className="lede">
-          Follow one check from the source sheet to a decision. Every shaded
-          step takes data outside the device. Select a route to see which fields
-          travel and who can access them.
+          Pick a setup and follow one check from start to finish. Every shaded
+          step takes data outside the device.
         </p>
         <div className="paths">
           <nav className="routes" aria-label="Deployment">
@@ -338,14 +334,14 @@ export function Flow({ query }: { query: URLSearchParams }) {
             </select>
           </label>
           <section key={id} className="flowBody" aria-live="polite">
-            <div className="tag">{chosen.note}</div>
             <h2>{chosen.title}</h2>
+            <p className="subtle">{chosen.note}</p>
             <ol className="flowSteps">
               {chosen.steps.map(([step, detail, remote], index) => (
                 <li key={index} className={remote ? "remote" : "here"}>
                   <div>
                     <span className="tag">
-                      0{index + 1}　{remote ? "Off device" : "On device"}
+                      {remote ? "Off device" : "On device"}
                     </span>
                     <b>{step}</b>
                     <span>{detail}</span>
@@ -380,7 +376,7 @@ export function Flow({ query }: { query: URLSearchParams }) {
           </a>
           .
         </Note>
-        <SectionTitle note="Documentation summaries · actual accounts and contracts unverified">
+        <SectionTitle note="Policies checked 23 Dec 2026. Actual accounts and contracts unverified.">
           What needs a contract check?
         </SectionTitle>
         <Policies />

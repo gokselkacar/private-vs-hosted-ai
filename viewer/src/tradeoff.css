@@ -17,7 +17,7 @@
 .tradeControls strong {
   float: right;
   color: var(--rust);
-  font: 600 15px var(--mono);
+  font: 600 15px var(--sans);
 }
 .tradeControls input {
   margin: 0;
@@ -58,7 +58,7 @@
 .guide > span {
   position: absolute;
   right: calc(100% + 10px);
-  font: 12px var(--mono);
+  font: 14px var(--sans);
   transform: translateY(-50%);
 }
 .plotDot {
@@ -124,10 +124,10 @@
     gap: 6px 8px;
   }
   .qualityPlot figcaption {
-    font-size: 13px;
+    font-size: 14px;
   }
   .costRank .subtle {
-    font-size: 13px;
+    font-size: 14px;
   }
 }
 @media (max-width: 365px) {

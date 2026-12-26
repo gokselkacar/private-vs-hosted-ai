@@ -1,0 +1,1004 @@
+/* Shared look of the four project pages. Loaded last. */
+body {
+  font-size: 16px;
+  line-height: 1.5;
+}
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+em {
+  font-style: italic;
+}
+.wrap {
+  width: auto;
+  max-width: 1330px;
+  padding: 0 4.4%;
+}
+.link-icon {
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.15em;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+summary:focus-visible,
+[tabindex="0"]:focus-visible {
+  outline-color: #156f9e;
+}
+
+.mast {
+  height: 74px;
+  gap: 0 26px;
+  justify-content: flex-start;
+  border-color: var(--line);
+}
+.mast a.home {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  color: var(--green);
+  font-size: 15px;
+  font-weight: 600;
+}
+.home span {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.brand {
+  position: relative;
+  gap: 11px;
+  min-height: 44px;
+  padding-left: 26px;
+  font: 600 22px/1.2 var(--serif);
+  letter-spacing: -0.03em;
+}
+.brand:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 11px;
+  bottom: 11px;
+  border-left: 1px solid var(--line);
+}
+.brand svg {
+  width: 29px;
+  height: 26px;
+  color: var(--green);
+}
+.mast a:hover,
+.mast nav a:hover {
+  color: var(--green);
+}
+.where {
+  display: none;
+}
+.mast nav {
+  margin-left: auto;
+  gap: 28px;
+  font-size: 16px;
+}
+.mast nav a[aria-current] {
+  border: 0;
+  padding: 0;
+  margin-bottom: -1px;
+  font-weight: 650;
+  color: var(--green);
+  box-shadow: inset 0 -3px var(--green);
+}
+
+h1,
+.page h1 {
+  font-size: clamp(34px, 4.3vw, 62px);
+  line-height: 1.06;
+  letter-spacing: -0.035em;
+  margin: 0;
+}
+.hero h1 {
+  font-size: clamp(34px, 4vw, 56px);
+}
+.hero {
+  margin: 52px 0 0;
+  gap: 4.5%;
+}
+.stand,
+.lede {
+  margin: 16px 0 0;
+  font-size: 19px;
+  line-height: 1.5;
+  color: var(--muted);
+  max-width: 46em;
+}
+.lede {
+  margin-bottom: 28px;
+}
+.page {
+  margin: 52px 0 0;
+}
+.backlink {
+  margin: -22px 0 14px;
+}
+.subhead {
+  margin-top: 34px;
+  border-top: 1px solid var(--ink);
+}
+.subhead h2,
+.sectionTitle h2 {
+  font: 500 clamp(24px, 2.1vw, 30px)/1.16 var(--serif);
+  letter-spacing: -0.025em;
+}
+.key {
+  font-size: 15px;
+}
+.count {
+  font: 500 26px var(--serif);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.name {
+  letter-spacing: 0;
+  font-weight: 650;
+}
+.name span,
+.small,
+.rowDetail,
+.note,
+.subtle,
+.asideNote {
+  font-size: 15px;
+}
+.note {
+  max-width: 74ch;
+}
+.more-result {
+  margin-top: 26px;
+  font-size: 17px;
+  max-width: 74ch;
+}
+.more-result a {
+  margin-right: 14px;
+  color: var(--green);
+  font-weight: 600;
+}
+.top {
+  margin: 16px 0 0;
+  font-weight: 400;
+  display: block;
+}
+.top .meta {
+  font: 400 15px/1.5 var(--sans);
+}
+.homeLinks {
+  gap: 0 30px;
+  margin-top: 18px;
+}
+.homeLinks a,
+.homeLinks .fileBtn {
+  font-size: 16px;
+}
+.spot {
+  padding: 22px 26px 26px;
+  margin: 0;
+}
+.spot .caseTitle {
+  font-size: 17px;
+}
+.spot .caseTitle small {
+  display: block;
+  font: 400 14px/1.4 var(--sans);
+  color: #40584e;
+}
+.spot .foot {
+  align-items: flex-start;
+  border-color: #b4c2aa;
+}
+.spot .foot button {
+  font: 600 15px/1.4 var(--sans);
+}
+.spot h2 {
+  font: 500 29px/1.14 var(--serif);
+  letter-spacing: -0.025em;
+}
+.spot p,
+.spot .stat {
+  font-size: 16px;
+}
+.cta {
+  border-radius: 6px;
+  background: var(--green);
+}
+.caseNotes {
+  margin: 72px 0 0;
+}
+.caseNotes h2 {
+  font: 500 clamp(25px, 2.35vw, 34px)/1.14 var(--serif);
+}
+.caseNotes a {
+  grid-template-columns: minmax(190px, 1.2fr) 2.2fr 6em 26px;
+}
+.caseNotes a strong {
+  font-weight: 500;
+  font-size: 23px;
+}
+.caseNotes a span:nth-child(3) {
+  max-width: none;
+  color: var(--muted);
+}
+.caseNotes a span:nth-child(2) {
+  max-width: 55ch;
+}
+
+select,
+input:not([type="range"]) {
+  border-radius: 6px;
+  border-color: #859e92;
+  background-color: #fffdf6;
+}
+select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 38px;
+  text-overflow: ellipsis;
+  font-weight: 550;
+  background: #fffdf6
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23145941' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3 6 5 5 5-5'/%3E%3C/svg%3E")
+    no-repeat right 13px center/16px;
+}
+label {
+  font-size: 15px;
+}
+.toggle,
+.choose {
+  border-color: #859e92;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.toggle a,
+.choose button {
+  min-height: 44px;
+  font-size: 15px;
+  display: grid;
+  place-items: center;
+}
+.toggle a:focus-visible,
+.choose button:focus-visible {
+  outline-offset: -4px;
+}
+.fileBtn,
+.ruler a,
+.issueList a,
+.textBtn,
+.stepFoot > a:not(.cta) {
+  font-size: 16px;
+}
+.fileBtn {
+  min-height: 44px;
+}
+.estimate span {
+  font-size: 14px;
+}
+.tableScroll th,
+.costResults table td:last-child {
+  font-size: 15px;
+}
+.tableScroll thead th {
+  background: none;
+  color: var(--muted);
+  font-weight: 550;
+}
+.tableScroll thead th:first-child {
+  padding-left: 0;
+}
+.sectionTitle {
+  margin-top: 44px;
+  border-top: 1px solid var(--ink);
+}
+.readerNote {
+  font-size: 16px;
+  background: #f6e9d2;
+}
+.faultColumn h3 {
+  font-weight: 500;
+  font-size: 21px;
+}
+.faultRow b {
+  font: 600 15px var(--sans);
+}
+
+.fold {
+  border-bottom: 1px solid var(--line);
+}
+.fold:not(.fold + .fold) {
+  margin-top: 48px;
+  border-top: 1px solid var(--ink);
+}
+.fold > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  min-height: 68px;
+  padding: 14px 0;
+  list-style: none;
+}
+.fold > summary::-webkit-details-marker {
+  display: none;
+}
+.fold > summary:after {
+  content: "";
+  width: 10px;
+  height: 10px;
+  margin: -5px 6px 0 0;
+  flex: none;
+  border: solid var(--green);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.fold[open] > summary:after {
+  transform: rotate(-135deg);
+  margin-top: 6px;
+}
+.fold > summary:hover h2 {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+.fold > summary h2 {
+  font: 500 24px/1.2 var(--serif);
+  letter-spacing: -0.02em;
+}
+.fold > .inside {
+  padding: 0 0 30px;
+}
+.fold > .inside > .sectionTitle:first-child,
+.fold > .inside > section > .sectionTitle:first-child {
+  margin: 0;
+  padding: 0 0 14px;
+  border: 0;
+}
+.fold > .inside > .sectionTitle:first-child h2,
+.fold > .inside > section > .sectionTitle:first-child h2 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+summary {
+  color: var(--green);
+}
+.fold > summary h2 {
+  color: var(--ink);
+}
+.readout summary,
+.assumptions summary {
+  width: fit-content;
+}
+
+.rail {
+  padding-top: 6px;
+}
+.rail h2 {
+  font-weight: 500;
+}
+.railList a {
+  border-left: 0;
+  padding: 11px 14px;
+}
+.railList strong {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  padding-right: 14px;
+}
+.eyeline,
+.claimLabel {
+  font: 400 14px/1.45 var(--sans);
+}
+.pointer {
+  font-size: 15px;
+  top: calc(50% - 11px);
+}
+.railEnd {
+  font-size: 14px;
+}
+.caseHead .eyeline,
+.caseHead .arrows {
+  font: 400 16px/1.45 var(--sans);
+  color: var(--muted);
+}
+.caseFrame {
+  margin-top: 34px;
+}
+.caseName h1 {
+  font-size: clamp(32px, 3.4vw, 48px);
+  letter-spacing: -0.035em;
+  line-height: 1.08;
+}
+.caseName p {
+  font-size: 16px;
+}
+.switcher a,
+.topics button {
+  min-height: 44px;
+  font-size: 15px;
+  display: grid;
+  place-items: center;
+}
+.steps a {
+  font-size: 16px;
+}
+.steps a span {
+  font: 600 14px var(--sans);
+}
+.steps a:not([aria-current]) {
+  font-weight: 500;
+}
+.fields {
+  font: 15px/1.5 var(--sans);
+}
+.miniHeading {
+  font-size: 16px;
+}
+.claimLabel {
+  margin: 6px 0 14px;
+}
+.claimCount,
+.vFooter,
+.vFooter button {
+  font-size: 14px;
+}
+.vFooter button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 28px;
+  text-decoration: none;
+}
+.outcome {
+  font-size: 15px;
+}
+.recordBar,
+.trace {
+  border-left: 0;
+}
+.savedOn {
+  margin-top: 26px;
+}
+.claimHead h2,
+.routePaper h2 {
+  font-weight: 500;
+}
+
+.calculator {
+  align-items: flex-end;
+}
+.calculator .choose button {
+  padding-inline: 18px;
+}
+.costResults {
+  padding: 34px;
+  margin-top: 28px;
+}
+.costResults h2 {
+  font: 500 clamp(25px, 2.35vw, 34px)/1.14 var(--serif);
+  margin: 0;
+}
+.costResults > p {
+  margin-top: 20px;
+  max-width: 74ch;
+}
+.costResults .readout {
+  margin-top: 18px;
+  padding-bottom: 0;
+  border-color: #b4c2aa;
+}
+/* All four rows share one set of columns, so the bars share one scale. */
+.bars {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: 210px minmax(0, 1fr) auto;
+  column-gap: 24px;
+}
+.bars > .costKey {
+  grid-column: 1 / -1;
+}
+.costKey,
+.legendCosts {
+  font-size: 15px;
+}
+.moneyBar {
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
+  gap: 0 24px;
+  padding: 17px 0;
+  border-color: #b4c2aa;
+  font-size: 17px;
+  font-weight: 650;
+}
+.moneyBar small {
+  display: block;
+  font: 400 15px/1.4 var(--sans);
+  color: #40584e;
+}
+.moneyBar > div {
+  height: 26px;
+  background: #cdd8c0;
+}
+.moneyBar b {
+  font: 500 25px var(--serif);
+  font-variant-numeric: lining-nums tabular-nums;
+  min-width: 120px;
+}
+.moneyBar .subtle {
+  font-weight: 500;
+  color: #8a2f0e;
+}
+.allocation {
+  display: block;
+  margin: 48px 0 0;
+}
+.allocation h2 {
+  font: 500 clamp(24px, 2.1vw, 30px)/1.16 var(--serif);
+  letter-spacing: -0.025em;
+}
+.allocation p {
+  font-size: 16px;
+  max-width: 74ch;
+  margin-left: 0;
+}
+.references {
+  margin: 0;
+  border: 0;
+  padding: 0;
+}
+.references p,
+.readout p {
+  font-size: 16px;
+  margin-left: 0;
+  max-width: 80ch;
+}
+.assumptions summary {
+  min-height: 28px;
+}
+
+.paths {
+  border-top: 1px solid var(--ink);
+}
+.routes a {
+  font-size: 16px;
+}
+.flowBody > h2 {
+  font: 500 clamp(25px, 2.35vw, 34px)/1.14 var(--serif);
+  letter-spacing: -0.025em;
+  margin: 0;
+}
+.flowBody > .subtle {
+  margin: 6px 0 22px;
+}
+.flowSteps li > div {
+  font-size: 16px;
+}
+.flowSteps li .tag {
+  font-size: 14px;
+  font-weight: 600;
+}
+.methodIntro h2 {
+  font: 500 clamp(26px, 2.35vw, 34px)/1.14 var(--serif);
+  margin: 0;
+}
+.methodIntro .subtle {
+  margin: 4px 0 12px;
+}
+.countsBar span {
+  font-size: 38px;
+}
+
+.fallback p {
+  margin: 14px 0;
+  font-size: 19px;
+}
+.fallback a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--green);
+  font-weight: 600;
+}
+.more {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 34px;
+  margin-top: 64px;
+  padding-top: 26px;
+  border-top: 1px solid var(--ink);
+}
+.more h2 {
+  grid-column: 1/-1;
+  font: 500 24px/1.2 var(--serif);
+  letter-spacing: -0.025em;
+  margin-bottom: 12px;
+}
+.more a {
+  color: var(--ink);
+  text-decoration: none;
+  padding: 10px 0;
+}
+.more a b {
+  display: block;
+  color: var(--green);
+  font-size: 17px;
+  font-weight: 650;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.more a:hover b {
+  text-decoration-thickness: 2px;
+}
+.more a span {
+  display: block;
+  color: var(--muted);
+  margin-top: 5px;
+}
+footer {
+  margin-top: 28px;
+  padding: 20px 0 34px;
+  border-color: var(--line);
+  color: var(--muted);
+  font: 400 15px/1.5 var(--sans);
+  flex-wrap: wrap;
+  gap: 10px 24px;
+}
+.exception a,
+.simResult a,
+.workflowRow h3 a,
+.tableScroll th a {
+  display: inline-block;
+  min-height: 24px;
+}
+footer div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 26px;
+}
+footer a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  color: var(--green);
+  font-weight: 600;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 1110px) {
+  .mast nav {
+    gap: 18px;
+    font-size: 15px;
+  }
+  .mast {
+    gap: 0 18px;
+  }
+  .brand {
+    font-size: 20px;
+    padding-left: 18px;
+  }
+}
+@media (max-width: 920px) {
+  .mast {
+    height: auto;
+    flex-wrap: wrap;
+    padding-top: 6px;
+  }
+  .brand {
+    min-height: 46px;
+  }
+  .where {
+    display: flex;
+    align-items: center;
+    width: calc(100% - 110px);
+    min-height: 44px;
+    font-weight: 650;
+    color: var(--green);
+  }
+  .menu {
+    margin-left: auto;
+    color: var(--green);
+  }
+  .mast nav {
+    margin: 0;
+  }
+  .mast nav a,
+  .mast nav a[aria-current] {
+    box-shadow: none;
+    padding: 12px 15px;
+  }
+  .hero,
+  .page {
+    margin-top: 28px;
+  }
+  .hero {
+    gap: 38px;
+  }
+  .stand,
+  .lede {
+    font-size: 17px;
+    margin-top: 10px;
+  }
+  .lede {
+    margin-bottom: 22px;
+  }
+  .backlink {
+    margin: -14px 0 6px;
+  }
+  .spot .art {
+    float: none;
+    width: 100%;
+    height: 190px;
+    margin: 12px auto 0;
+  }
+  .more {
+    grid-template-columns: 1fr;
+    margin-top: 44px;
+  }
+  .costResults {
+    padding: 24px 22px;
+  }
+  .bars {
+    grid-template-columns: 170px minmax(0, 1fr) auto;
+    column-gap: 16px;
+  }
+  .moneyBar {
+    gap: 0 16px;
+  }
+  .moneyBar b {
+    min-width: 0;
+  }
+}
+@media (max-width: 800px) {
+  .caseNotes a {
+    grid-template-columns: 1fr 24px;
+  }
+}
+@media (max-width: 620px) {
+  .wrap {
+    padding: 0 5%;
+  }
+  .mast {
+    gap: 0 14px;
+  }
+  .mast a.home {
+    font-size: 14px;
+    gap: 6px;
+  }
+  .brand {
+    font-size: 18px;
+    gap: 8px;
+    padding-left: 14px;
+  }
+  .brand svg {
+    width: 22px;
+    height: 20px;
+  }
+  .note,
+  .lede,
+  .stand {
+    font-size: 16px;
+  }
+  .subhead {
+    margin-top: 26px;
+  }
+  .page h1 {
+    margin: 0;
+  }
+  .toggle a {
+    font-size: 15px;
+  }
+  .controls .toggle {
+    width: 100%;
+  }
+  .costResults {
+    padding: 20px 16px 14px;
+  }
+  .moneyBar {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 8px 12px;
+    padding: 14px 0;
+  }
+  .moneyBar > div {
+    height: 18px;
+  }
+  .moneyBar b {
+    font: 650 18px var(--sans);
+  }
+  .fold > summary h2 {
+    font-size: 21px;
+  }
+  .steps a {
+    min-height: 48px;
+    font-size: 15px;
+  }
+  .stepFoot .cta,
+  .stepFoot > a:not(.cta) {
+    font-size: 15px;
+  }
+  .fields,
+  .paper.full .fields div {
+    font-size: 15px;
+  }
+  .caseNotes {
+    margin-top: 48px;
+  }
+}
+@media (max-width: 350px) {
+  .brand {
+    font-size: 16px;
+    padding-left: 10px;
+  }
+  .brand svg {
+    display: none;
+  }
+  .steps a {
+    font-size: 14px;
+  }
+}
+@media (max-width: 720px) {
+  .caseHead {
+    flex-wrap: wrap;
+    gap: 6px 12px;
+  }
+  .caseHead .eyeline {
+    flex: 1 0 100%;
+  }
+  .caseHead .arrows {
+    width: 100%;
+  }
+  .caseHead .arrows a:first-of-type {
+    margin-left: auto;
+  }
+  .caseName {
+    margin-top: 12px;
+  }
+  .switcher {
+    grid-template-columns: repeat(auto-fit, minmax(min(9em, 100%), 1fr));
+  }
+  .switcher a {
+    white-space: normal;
+  }
+  .steps {
+    flex-wrap: wrap;
+  }
+}
+
+/* The model's own part of a total, the part store rules added, and the way in for new readers. */
+.estimate .parts {
+  display: block;
+  margin-top: 5px;
+  color: var(--muted);
+  font: 500 14px/1.35 var(--sans);
+}
+.strip .added {
+  border-color: #145941;
+  background: repeating-linear-gradient(
+    120deg,
+    #145941 0 1.5px,
+    transparent 1.5px 4px
+  );
+}
+.first {
+  margin-top: 8px;
+}
+.first a {
+  font-weight: 600;
+}
+.more p {
+  grid-column: 1/-1;
+  max-width: 86ch;
+}
+
+/* The example is a band under the grid: picture on the left, question and answers on the right. */
+.hero {
+  grid-template-columns: minmax(0, 1fr);
+}
+.spot {
+  display: grid;
+  grid-template-columns: minmax(180px, 27%) minmax(0, 1fr);
+  column-gap: 44px;
+  margin: 34px 0 8px;
+}
+.spot > * {
+  grid-column: 2;
+}
+.spot .foot {
+  grid-column: 1/-1;
+}
+.spot > .art,
+.spot > svg {
+  grid-column: 1;
+  grid-row: 2 / span 7;
+  align-self: center;
+}
+.spot .stat {
+  margin-top: 10px;
+  padding-top: 10px;
+}
+.spot .cta {
+  justify-self: start;
+  gap: 28px;
+}
+.takeaway {
+  margin-top: 64px;
+  padding: 30px 34px 32px;
+  background: #e2e7d6;
+}
+.takeaway h2 {
+  font: 500 clamp(25px, 2.35vw, 34px)/1.14 var(--serif);
+  letter-spacing: -0.025em;
+}
+.takeaway p {
+  margin-top: 10px;
+  max-width: 86ch;
+  font-size: 19px;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+@media (max-width: 640px) {
+  .spot {
+    display: block;
+  }
+  .takeaway {
+    margin-top: 46px;
+    padding: 20px 5.5% 22px;
+  }
+}
+
+@media (min-width: 921px) {
+  .rail .selectors select {
+    height: auto;
+    min-height: 42px;
+    white-space: normal;
+  }
+}
+.costResults .graphValues :is(th, td) {
+  white-space: nowrap;
+  overflow-wrap: normal;
+}
+.costResults .graphValues thead th {
+  white-space: normal;
+}
+@media (max-width: 620px) {
+  .graphValues :is(table, tbody, tr) {
+    display: block;
+  }
+  .graphValues thead {
+    display: none;
+  }
+  .graphValues tr {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .graphValues tbody :is(th, td) {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 3px 0;
+    border: 0;
+  }
+  .graphValues tbody :is(th, td)::before {
+    content: attr(data-label);
+    font-weight: 400;
+    color: var(--muted);
+  }
+}

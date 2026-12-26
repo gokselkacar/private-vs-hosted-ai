@@ -1,45 +1,64 @@
 # Private vs. Hosted AI
 
-A lamp listing never mentioned an adapter. A model flagged one anyway. It had picked up a detail from the supplier notes. I wanted to know how much extra work those flags would create for a reviewer.
+Can an AI spot one wrong fact in a product listing? And does it have to run on a company's servers, or can it run on my own Mac?
 
-**[Inspect the listings](https://gokselkacar.github.io/how-i-work/private-vs-hosted/)** · [Try the cost calculator](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#costs) · [Watch the walkthrough](walkthrough.mp4)
+I asked seven AI models to check 20 pairs of invented product listings against the supplier's facts. Each pair has an original and a copy with one fact changed. To pass, a model must accept the original and spot the change. A wrong fact misleads buyers. A false alarm wastes someone's time.
 
-![The results chart and the lamp listing that a verifier challenged](reading/findings.webp)
+**[Open the listings](https://gokselkacar.github.io/how-i-work/private-vs-hosted/)** · [Five tasks](https://gokselkacar.github.io/how-i-work/comparison/) · [On my own Mac](https://gokselkacar.github.io/how-i-work/local-models/) · [Monthly costs](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#costs)
 
-## Three ways to read the results
+All products, messages and notes are invented. The pages show saved answers and run no models.
 
-| Study | What stayed fixed | What to look for |
+## What I found
+
+Sol, DeepSeek and Qwen4 passed all 16 clear pairs. The other four originals are disputed, because the supplier's wording leaves room for doubt. The page shows these three models first. **Show all 7** adds the others.
+
+| Model shown first | Ran on | Clear pairs passed | Four disputed originals |
+| --- | --- | ---: | --- |
+| GPT-6.2 Sol | Company servers | 16 of 16 | Flagged all four |
+| DeepSeek V4.1 Flash | Company servers | 16 of 16 | Flagged two, did not finish two |
+| Qwen4 35B | My Mac | 16 of 16 | Accepted all four |
+
+I would let an AI do the first check and ask a person to settle cases like those four.
+
+## What this does not prove
+
+- 20 pairs of invented listings cannot say which AI is best, or how much time a shop would save.
+- I used different models on my Mac and on company servers. The scores can't tell us how much difference the choice of computer made.
+- I marked the four pairs as disputed because Sol questioned them. The score on the clear pairs therefore favours Sol.
+
+## Four pages, in reading order
+
+| Page | What was tested | What to look for |
 | --- | --- | --- |
-| [Original study](reading/case-study.md) | 80 synthetic listings. Hosted runs on 23 November 2026 and a local pilot on 23 December. | Qwen3.5 4B named 20 of 20 altered facts and flagged six original listings. |
-| [Local comparison](https://gokselkacar.github.io/how-i-work/local-models/) | 20 matched listing pairs and three other projects. | What changes when the model changes? Inspect the cases, including unfinished responses. |
-| [Local and hosted models](https://gokselkacar.github.io/how-i-work/comparison/) | The same four projects. Local Qwen4, hosted DeepSeek and GLM. | All three passed the same 16 undisputed pairs. The other four originals had disputed labels. |
+| [The listings](https://gokselkacar.github.io/how-i-work/listings/) | Seven models on 20 pairs from the original study. | The three models shown first passed all 16 clear pairs. Four originals are disputed. |
+| [Five tasks](https://gokselkacar.github.io/how-i-work/comparison/) | Qwen4 on my Mac and DeepSeek and GLM on company servers did the same five tasks. | Qwen4 tied for best on four jobs. It fell behind on finding the right rule for a date. |
+| [On my own Mac](https://gokselkacar.github.io/how-i-work/local-models/) | Local models on the listings and three other projects. | On its first run, Gemma didn't finish reviewing any drafts. The software automatically held those drafts for review. |
+| [The original study](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#findings) | 80 listings. Hosted runs on 23 November 2026, a local run on 23 December. | Qwen3.5 4B named 20 of 20 changed facts and flagged six of 40 originals. |
 
-The follow-ups use 40 of the original 80 listings. The same input can lead to different decisions because the model, reasoning settings, serving software and limits also differ. I report scores by task.
+The follow-ups use 40 of the original study's 80 listings. The models, settings, software and limits changed between runs, so I report scores separately for each task.
 
 [Local data and checker](local-models/) · [Hosted data, request costs and checker](comparison/)
 
-## Inspect the original study
+## The original study
 
-The viewer runs offline with JavaScript enabled. Its findings are saved. Changing a filter, downloading a table or watching the walkthrough runs no model. External policy sources open only if you choose to visit them.
+![The original study. A grid shows which of the 40 original listings each AI passed. Claude Sonnet 5.5 passed 40, GPT-6.2 Sol 33 and Qwen3.5 4B on my Mac 34.](reading/findings.webp)
 
-**The finding.** Qwen3.5 4B named all 20 planted material and measurement changes. It challenged six originals. In four of those six cases, Qwen challenged details that appeared only in the supplier notes. In the [lamp case](index.html#cases?id=P073&list=rejected&stage=check&focus=qwen), try switching from the original to the altered copy.
+[Open the study](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#findings), or open `index.html` from this folder in a browser. It works offline and needs JavaScript.
+
+**The finding.** Qwen3.5 4B named all 20 planted material and measurement changes. It challenged six originals. In four of those six cases, the detail appeared only in the supplier notes. In the [lamp case](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#cases?id=P073&list=rejected&stage=check&focus=qwen), Qwen flagged a power adapter that the listing never mentioned. Select **Altered P074** to compare the changed copy.
+
+**What the store rules caught.** Of the 40 changed listings, Sonnet flagged 30, Sol 31 and Qwen3.5 4B 26. The store rules caught another 10 for Sonnet, 9 for Sol and 14 for Qwen3.5 4B. With the rules, each model's checks flagged all 40 listings. This count includes flags for the wrong reason. For example, Sol flagged P038 and P048 over a different claim.
 
 [Executive summary](reading/executive-summary.md) · [Technical case study](reading/case-study.md) · [Methods and limits](reading/methodology.md) · [Historical audit](reading/historical-audit.md)
 
 [Business costs](reading/economics.md) · [Data handling](reading/privacy.md) · [Data paths](reading/data-paths.svg) · [Architecture](reading/architecture.svg) · [Review protocol](reading/review-protocol.md)
 
-The human review covered only part of the writer study. I kept the original and revised judgments in the [historical audit](reading/historical-audit.md).
+One person reviewed 368 of 849 claim rows across 13 of 60 first drafts. I kept the original and revised judgments in the [historical audit](reading/historical-audit.md).
 
-## Watch the walkthrough
+## Video and slides
 
-[Briefing with speaker notes](briefing.pptx) · [Captioned video](walkthrough.mp4) · [Transcript](transcript.md)
-
-- 0:00 · Findings
-- 0:10 · The lamp
-- 0:35 · Model checks
-- 0:47 · Review cost
-- 1:00 · Data flow
-- 1:13 · Evidence
+- [Watch the video](walkthrough.mp4) or [read the transcript](transcript.md). The video shows the current page and the test with 20 pairs of listings. I recorded it on 26 December 2026. It runs for 67 seconds and has captions and no sound.
+- [Read the slides and speaker notes](briefing.pptx) from the original study of 40 listings and 40 changed copies. I made the slides on 23 December 2026 with an earlier design. The results of that study are unchanged. The speaker notes name some files from the original project that aren't here. You can find the matching data in [evidence](evidence/).
 
 ## Build the viewer
 
@@ -53,11 +72,11 @@ pnpm exec playwright install chromium
 pnpm test
 ```
 
-The build reads the synthetic evidence and writes `index.html` in the repository root. The test server listens on the loopback interface. The recorded study, local model comparison and hosted follow-up can all be inspected without an API key. The model runner, private accounts and raw service logs are outside this release.
+The build reads the saved study records and creates `index.html` in the project's top folder. The test server accepts connections only from your computer. You can read all the results without an API key. This repository does not include the program that ran the models or the raw service logs.
 
 ## Check the evidence
 
-The November 2026 hosted checks came from a saved experiment. The December run tested one verifier on a Mac. The private GPU plan is a cost estimate. No customer data or credentials are included.
+I used saved results from the November 2026 checks on company servers. I ran one model on a Mac in the original study. In December, I ran follow-up tests with three local models. I estimated the cost of renting a dedicated graphics processor (GPU). No customer data or credentials are included.
 
 The Python checker needs Python 3.12 and its standard library. From this folder run the command below.
 
@@ -66,17 +85,17 @@ python3 -IB evidence/verify_pilot.py --export evidence/synthetic-study-v1.json
 python3 -IB evidence/latency.py evidence/synthetic-study-v1.json
 ```
 
-The first command recalculates scores from the exported records. The second shows how the timings change when replacement measurements are excluded. The full project retains the original source snapshots and local logs for a separate audit. The file hashes detect changes since this copy was assembled. They do not authenticate its author.
+The first command recalculates scores from the exported records. The second shows how the timings change when replacement measurements are excluded. The full project retains the original source snapshots and local logs for a separate audit. The file hashes let you check whether files have changed since I assembled this copy. They cannot prove who created it.
 
 | Evidence | What to check |
 |---|---|
 | [Decisions](evidence/checks.csv) | One row per model and case, with the role and the store rules distinguished |
-| [Local attempts](evidence/attempts.csv) | Smoke tests, first checks, repeated checks and invalid timing records |
+| [Local attempts](evidence/attempts.csv) | Initial tests to see whether the software worked, first checks, repeated checks and invalid timing records |
 | [Hosted pairs](evidence/hosted-pairs.csv) | Compare the original and altered listing in the November archives |
 | [Changed facts](evidence/target-matches.csv) | Which model named the changed number or material |
 | [Attribute and source flags](evidence/attribute-and-source-alerts.csv) | What the model thought the listing claimed |
-| [Repeat trials](evidence/repeats.csv) | Variability on preselected examples |
-| [Routing exercise](evidence/simulated-routes.csv) | How alternative checks would have routed these saved inputs |
+| [Repeat trials](evidence/repeats.csv) | How results varied when I repeated checks on examples chosen in advance |
+| [Routing exercise](evidence/simulated-routes.csv) | Where different checking rules would have sent each saved case |
 | [Synthetic records](evidence/synthetic-study-v1.json) | Complete data used by the viewer |
 | [Integrity list](SHA256SUMS) | SHA-256 file digests |
 

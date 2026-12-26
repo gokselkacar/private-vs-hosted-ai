@@ -13,7 +13,7 @@ import {
   ready,
   type Model,
 } from "./data";
-import { Arrow } from "./ui";
+import { Arrow, Icon, site } from "./ui";
 import pack from "../../preview/pack.svg?inline";
 
 function Grid({ model, selected }: { model: Model; selected: string }) {
@@ -25,11 +25,7 @@ function Grid({ model, selected }: { model: Model; selected: string }) {
     <div className={"row " + (pending ? "pending" : "")}>
       <div className="name">
         {modelNames[model]}
-        <span>
-          {model === "qwen"
-            ? "On my Mac"
-            : "Hosted · " + usd(m.planted.fees) + " per set"}
-        </span>
+        <span>{model === "qwen" ? "On my Mac" : "Hosted"}</span>
       </div>
       {pending ? (
         <div className="small">
@@ -127,20 +123,16 @@ function Spotlight({
     <aside className="spot">
       <div className="foot">
         <span className="caseTitle">
-          {c.id}　{sheet.product_name}
+          {sheet.product_name} <small>{c.id}</small>
         </span>
         <button
           onClick={() =>
             onChange(collection[(current + 1) % collection.length].id)
           }
           title="Next disagreement"
-          aria-label={
-            `Next disagreement, ${String(current + 1).padStart(2, "0")} / ${String(collection.length).padStart(2, "0")}`
-          }
+          aria-label={`Next disagreement, ${current + 1} of ${collection.length}`}
         >
-          {String(current + 1).padStart(2, "0")} /{" "}
-          {String(collection.length).padStart(2, "0")}{" "}
-          <span aria-hidden="true">›</span>
+          {current + 1} of {collection.length} <Icon name="chevron" />
         </button>
       </div>
       {lamp ? (
@@ -167,7 +159,7 @@ function Spotlight({
           ? ""
           : local
             ? "Compare the recorded decisions."
-            : "The two verifiers read that change differently."}
+            : "The two models read that change differently."}
       </p>
       {models
         .filter((m) => m !== "qwen" || local)
@@ -201,7 +193,7 @@ const examples = [
     "rejected",
     "qwen",
     "A reversed answer",
-    "The description and attribute agree. Why did the verifier report a contradiction?",
+    "The description and attribute agree. Why did the model report a contradiction?",
   ],
   [
     "BAG-001",
@@ -215,7 +207,7 @@ const examples = [
     "altered",
     "sol",
     "A block for the wrong reason",
-    "A rule caught a banned phrase. The verifier objected to a different claim.",
+    "A rule caught a banned phrase. The model objected to a different claim.",
   ],
 ] as const;
 
@@ -228,9 +220,9 @@ function CaseNotes() {
       </p>
       {examples.map(([id, list, model, label, copy]) => (
         <a key={id} href={routeCase(id, list, "check", model)}>
-          <span className="eyeline">{id}</span>
           <strong>{label}</strong>
           <span>{copy}</span>
+          <span className="eyeline">{id}</span>
           <Arrow />
         </a>
       ))}
@@ -238,6 +230,10 @@ function CaseNotes() {
   );
 }
 
+// What a model flagged on its own, and what only the store rules caught.
+const alone = (m: Model) => data.scores[m].plain.alteredFlag.count;
+const added = (m: Model) =>
+  data.scores[m].combined.alteredFlag.count - alone(m);
 export function Findings({ query }: { query: URLSearchParams }) {
   const local = ready && query.get("scope") !== "archive";
   const [picked, setSelected] = useState("");
@@ -247,60 +243,39 @@ export function Findings({ query }: { query: URLSearchParams }) {
   const current = local ? "#findings" : "#findings?scope=archive";
   return (
     <>
-      <div className="top studyScope">
-        <div className="meta">
-          <span>80 synthetic listings</span>
-          <span>
-            {local ? "Hosted 23 Nov 2026" : "Hosted only · 23 Nov 2026"}
-          </span>
-          {local && <span>Local 23 Dec 2026</span>}
-        </div>
-      </div>
       <div className="hero">
         <section>
           {local ? (
             <>
               <h1>
-                {q.factMatch.count} of 20 errors named.
-                <br />
-                <em>{q.originalFlag.count} originals flagged.</em>
+                Can a small AI on my Mac <em>catch a wrong listing?</em>
               </h1>
               <p className="stand">
-                Qwen on my Mac{" "}
-                {q.factMatch.count === 20
-                  ? "found every changed material or measurement, as both hosted models did."
-                  : "named " +
-                    q.factMatch.count +
-                    " changed facts. Both hosted models named all 20."}{" "}
-                Qwen caught the change and accepted the original in{" "}
-                {q.factPair.count} of 20 pairs. With store rules, it blocked{" "}
-                {q.alteredFlag.count} of 40 altered listings.{" "}
-                <a className={adapterCase ? "wide-study-link" : undefined} href="#findings?view=compare">
-                  Compare the evidence
-                </a>
-                {adapterCase && (
-                  <a className="lamp-link" href={routeCase(adapterCase.id, "rejected", "check", "qwen")}>
-                    Inspect the lamp listing
-                  </a>
-                )}
+                In the original study, it named {q.factMatch.count} of 20
+                changed facts. It also flagged {q.originalFlag.count} of 40
+                originals that the test calls correct.
+              </p>
+              <p className="first">
+                Read <a href={site + "listings/"}>the listings</a> first.
               </p>
             </>
           ) : (
             <>
               <h1>
-                Both blocked all 40.
-                <br />
-                <em>Seven extra flags.</em>
+                With store rules, both hosted models blocked all 40 changes.{" "}
+                <em>One also flagged seven originals.</em>
               </h1>
               <p className="stand">
-                The rules and each hosted verifier together blocked all 40
-                altered listings. GPT-6.2 Sol also flagged seven originals. All
-                seven were backpacks with ambiguous wording.
+                On their own, Sonnet flagged {alone("sonnet")} of the 40 altered
+                listings and Sol {alone("sol")}. Store rules added{" "}
+                {added("sonnet")} and {added("sol")} to reach 40 each. GPT-6.2
+                Sol also flagged seven originals. All seven were backpacks with
+                ambiguous wording.
               </p>
             </>
           )}
           <div className="subhead">
-            <h2>Which originals passed?</h2>
+            <h2>Which of the 40 originals passed?</h2>
             <div className="key">
               <span>
                 <b />
@@ -326,17 +301,6 @@ export function Findings({ query }: { query: URLSearchParams }) {
           >
             Skip the individual listings
           </button>
-          <div className="row axis">
-            <div />
-            <div className="groups">
-              {["01 – 10", "11 – 20", "21 – 30", "31 – 40"].map((a) => (
-                <div key={a} className="caption">
-                  {a}
-                </div>
-              ))}
-            </div>
-            <div className="caption right">Passed</div>
-          </div>
           {models
             .filter((m) => m !== "qwen" || local || !ready)
             .map((m) => (
@@ -344,10 +308,49 @@ export function Findings({ query }: { query: URLSearchParams }) {
             ))}
           <p className="note">
             <strong>How to read this.</strong> Each square is one original
-            listing. The test key calls all 40 clean. A flag may expose a
-            problem with that label. Costs cover all 80 verifier calls in USD.
-            {local &&
-              " The Mac has no API fee. See Costs for ownership and review time."}
+            listing. The test calls all 40 correct. A flag may expose a problem
+            with that label.
+          </p>
+          <Spotlight id={selected} onChange={setSelected} local={local} />
+          {local && (
+            <p className="more-result">
+              Qwen on my Mac{" "}
+              {q.factMatch.count === 20
+                ? "found every changed material or measurement, as both hosted models did."
+                : "named " +
+                  q.factMatch.count +
+                  " changed facts. Both hosted models named all 20."}{" "}
+              Qwen caught the change and accepted the original in{" "}
+              {q.factPair.count} of 20 pairs. On its own it flagged{" "}
+              {alone("qwen")} of 40 altered listings. Store rules added{" "}
+              {added("qwen")} to reach {q.alteredFlag.count}.{" "}
+              <a
+                className={adapterCase ? "wide-study-link" : undefined}
+                href="#findings?view=compare"
+              >
+                Compare the evidence
+              </a>
+              {adapterCase && (
+                <a
+                  className="lamp-link"
+                  href={routeCase(adapterCase.id, "rejected", "check", "qwen")}
+                >
+                  Inspect the lamp listing
+                </a>
+              )}
+            </p>
+          )}
+          <p className="top">
+            <span className="meta">
+              80 synthetic listings.{" "}
+              {local
+                ? "Hosted models checked them on 23 Nov 2026, the Mac on 23 Dec 2026."
+                : "Hosted only. Checked on 23 Nov 2026."}{" "}
+              All 80 checks cost {usd(data.scores.sonnet.planted.fees)} with
+              Sonnet and {usd(data.scores.sol.planted.fees)} with Sol.
+              {local &&
+                " The Mac has no fee per request. See Costs for ownership and review time."}
+            </span>
           </p>
           <div className="homeLinks" id="caseLinks">
             {local && localFlag && (
@@ -373,6 +376,9 @@ export function Findings({ query }: { query: URLSearchParams }) {
             <a href="#findings?view=compare">
               Model comparison <Arrow />
             </a>
+            <a href={site + "listings/?models=all"}>
+              Compare 7 models on 20 pairs <Arrow />
+            </a>
             {ready && (
               <a
                 href={
@@ -386,9 +392,20 @@ export function Findings({ query }: { query: URLSearchParams }) {
             )}
           </div>
         </section>
-        <Spotlight id={selected} onChange={setSelected} local={local} />
       </div>
       {local && <CaseNotes />}
+      {local && (
+        <section className="takeaway" aria-labelledby="take">
+          <h2 id="take">What I take from this study</h2>
+          <p>
+            A wrong fact misleads buyers. The small AI on my Mac named all{" "}
+            {q.factMatch.count} changed facts. It also flagged{" "}
+            {q.originalFlag.count} of 40 listings the test calls correct, so a
+            person still has to check its flags. Two simple store rules caught
+            the {added("qwen")} changed listings it did not flag.
+          </p>
+        </section>
+      )}
     </>
   );
 }

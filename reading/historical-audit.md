@@ -41,13 +41,13 @@ Each of the 40 trap-free sheets generated one original and one altered copy. An 
 | Required attribute removed | 10 | 10 | 0 | 1 | 10 |
 | Original labelled clean | 40 | 0 | 0 | 7 | 0 with Sonnet, 7 with Sol |
 
-The historical scorer gives credit for any flag on an altered example. The verifier alone flagged 30/40 and 31/40. The two systems, each with the rules, blocked 40/40. A stronger test asks whether the system passed the original **and** blocked the altered copy. Under the original labels the combined systems did this for 40/40 and 33/40 pairs. On the 20 factual pairs alone, the verifiers did it for 20/20 and 16/20. Neither comparison proves the seven flags were wrong.
+The historical scorer gives credit for any flag on an altered example. The verifier alone flagged 30/40 and 31/40. Store rules added 10 and 9, so the two systems, each with the rules, blocked 40/40. A stronger test asks whether the system passed the original **and** blocked the altered copy. Under the original labels the combined systems did this for 40/40 and 33/40 pairs. On the 20 factual pairs alone, the verifiers did it for 20/20 and 16/20. Neither comparison proves the seven flags were wrong.
 
 **A check of the reasons changes the interpretation.** I inspected the flagged claims against the intended edits and saved the [paired evidence](../evidence/hosted-pairs.csv). A simple text check on these specific records found mentions of the intended edit in 30 Sonnet and 29 Sol flags. This is an audit aid. It cannot judge paraphrases on new responses. Both named all 20 material and size changes. The other two fault types belong to code.
 
-- P038 added “Best on the market.” Sol objected only to the claim about a water-resistant coating. The rules found the banned wording.
+- P038 added "Best on the market." Sol objected only to the claim about a water-resistant coating. The rules found the banned wording.
 - P048 removed the volume attribute. Sol again objected only to the coating. The volume still appeared in prose. The attribute check caught the omission.
-- P027, P029, P035, P037, P043, P047 and P051 are all original backpack listings. The template turns resistance of “none” into an assertion about a coating, or laptop fit into a sleeve. Sol disputed six coating statements and two sleeve statements, with both on P027. A literal reading can justify the flag. These cases remain in the original score.
+- P027, P029, P035, P037, P043, P047 and P051 are all original backpack listings. The template turns resistance of "none" into an assertion about a coating, or laptop fit into a sleeve. Sol disputed six coating statements and two sleeve statements, with both on P027. A literal reading can justify the flag. These cases remain in the original score.
 
 For perspective, the [Wilson method](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm) gives approximate 95% intervals of 83.9–100% for 20/20 and 91.2–100% for 40/40. The clean flag rates are 0/40 with 0–8.8% and 7/40 with 8.7–31.9%. These intervals describe sampling uncertainty under an independent-sheet assumption. Shared templates, weak labels and a fixed synthetic sample limit any claim about new businesses.
 

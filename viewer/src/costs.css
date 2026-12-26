@@ -89,7 +89,7 @@
 .legendCosts {
   gap: 12px 19px;
   margin-bottom: 10px;
-  font-size: 13px;
+  font-size: 14px;
 }
 .costKey span,
 .legendCosts span {
@@ -214,7 +214,7 @@
 }
 .dollars,
 .tickLabels {
-  font: 13px/1.3 var(--mono);
+  font: 14px/1.3 var(--sans);
   color: var(--muted);
   display: flex;
   justify-content: space-between;
@@ -324,7 +324,7 @@
   }
   .choose button {
     flex: 1;
-    font-size: 13px;
+    font-size: 14px;
     padding: 10px 6px;
   }
   .costResults {
@@ -351,11 +351,11 @@
     gap: 13px;
   }
   .inputGrid label {
-    font-size: 13px;
+    font-size: 14px;
   }
   .dollars,
   .tickLabels {
-    font-size: 11px;
+    font-size: 14px;
   }
   .curves {
     height: 158px;
@@ -366,7 +366,7 @@
   }
   .projection figcaption {
     text-align: left;
-    font-size: 13px;
+    font-size: 14px;
   }
   .calcLead {
     font-size: 22px;
@@ -384,7 +384,6 @@
     margin-top: 24px;
   }
   .costResults .tag {
-    letter-spacing: 0.55px;
   }
   .plans select {
     max-width: 100%;
@@ -415,7 +414,7 @@
   grid-template-columns: minmax(0, max-content) minmax(150px, 1fr);
 }
 .projection .tickLabels {
-  font-size: clamp(10px, 1.4vw, 13px);
+  font-size: 14px;
 }
 @media (max-width: 490px) {
   .plans .choose {

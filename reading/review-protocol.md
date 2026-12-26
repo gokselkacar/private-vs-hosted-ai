@@ -10,9 +10,9 @@ The packets and the private map stay in the engineering workspace. This copy rev
 
 ## Read the claims first
 
-1. Read the title, bullets, description and all attributes. Write down every independently checkable proposition. Include negative claims. “No coating” is a statement too.
+1. Read the title, bullets, description and all attributes. Write down every independently checkable proposition. Include negative claims. "No coating" is a statement too.
 2. Check each proposition against the seller's actual words, numbers and units. Keep a quote, location and source reference. Exact equivalent units count as supported. A plausible addition without support is unsupported. A directly incompatible value is contradicted. If the seller supplied two conflicting values, route the issue to a person.
-3. Record uncertainty when the supplier’s wording allows more than one defensible interpretation. Describe what information would settle it. Avoid using unstated product knowledge to decide an ambiguity.
+3. Record uncertainty when the supplier's wording allows more than one defensible interpretation. Describe what information would settle it. Avoid using unstated product knowledge to decide an ambiguity.
 4. Independently check the store rules after the factual check. A fact stated correctly in prose cannot supply a missing structured attribute.
 5. Keep the first assessment unchanged. Another sheet or file can record a later resolution, who resolved it by role, the date, the evidence and why the assessment changed. Do not identify the reviewer in the packet or record private information.
 

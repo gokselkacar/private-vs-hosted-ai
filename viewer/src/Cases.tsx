@@ -21,30 +21,30 @@ import {
   type Product,
   type Category,
 } from "./data";
-import { Arrow, Note } from "./ui";
+import { Arrow, Icon, Note } from "./ui";
 import { disputed, topicText, Evidence, type Topic } from "./ClaimEvidence";
 import "./cases.css";
 
 const groups: Record<string, { label: string; rows: Product[] }> = {
-  flags: { label: "Hosted disputes", rows: historicalFlags },
+  flags: { label: "Hosted models disagreed", rows: historicalFlags },
   originals: { label: "All originals", rows: originals },
-  altered: { label: "Planted changes", rows: altered },
+  altered: { label: "Changed listings", rows: altered },
   passedPlain: {
-    label: "Local verifier passed a change",
+    label: "Mac AI accepted a changed listing",
     rows: altered.filter((c) => c.results.qwen?.passed === true),
   },
   passedCombined: {
-    label: "Local system passed a change",
+    label: "Mac AI and store rules let a changed listing through",
     rows: altered.filter(
       (c) => c.results.qwen?.passed === true && !c.rules.length,
     ),
   },
   misses: {
-    label: "Unmatched local edits",
+    label: "Changed facts the local model didn't name",
     rows: altered.filter((c) => c.results.qwen?.matches?.length === 0),
   },
   compare: {
-    label: "Verifier disagreements",
+    label: "Models disagreed",
     rows: products.filter(
       (c) => new Set(Object.values(c.results).map((o) => o?.passed)).size > 1,
     ),
@@ -90,7 +90,7 @@ const groups: Record<string, { label: string; rows: Product[] }> = {
 const stages = [
   ["sheet", "Supplier"],
   ["listing", "Listing"],
-  ["check", "Verification"],
+  ["check", "Answers"],
   ["result", "Decision"],
 ];
 const kinds: Category[] = ["original", "altered", "draft", "retry"];
@@ -171,7 +171,7 @@ function Supplier({
         </div>
       ) : (
         <a className="textBtn" href={routeCase(c.id, list, "sheet", focus)}>
-          View all {entries.length} fields and notes ↗
+          View all {entries.length} fields and notes
         </a>
       )}
     </div>
@@ -263,7 +263,7 @@ function ProductText({
         </>
       ) : (
         <a className="textBtn" href={routeCase(c.id, list, "listing", focus)}>
-          Read the full listing ↗
+          Read the full listing
         </a>
       )}
       {c.fault?.type === "missing_required" && (
@@ -333,11 +333,11 @@ function Decision({ c }: { c: Product }) {
         Saved Haiku worker and Sonnet verifier workflow · {w.reason}. No listing
         was published.
       </p>
-      {[first, retry].filter(Boolean).map((v, i) => (
+      {[first, retry].filter(Boolean).map((v) => (
         <section className="workflowRow" key={v.id}>
           <h3>
-            0{i + 1}　{variants[v.kind]}{" "}
-            <a href={routeCase(v.id, "all", "check")}>Inspect ↗</a>
+            {variants[v.kind]}{" "}
+            <a href={routeCase(v.id, "all", "check")}>Inspect</a>
           </h3>
           <p>
             Rules · {v.rules.length ? "Flagged" : "Passed"}　 Verifier ·{" "}
@@ -455,7 +455,7 @@ function Rail({
   }, [c.id, list]);
   return (
     <div className="rail">
-      <h2>Case library</h2>
+      <h2>Every saved listing</h2>
       <div className="selectors">
         <select
           aria-label="Case group"
@@ -479,7 +479,7 @@ function Rail({
         >
           {items.map((v) => (
             <option key={v.id} value={v.id}>
-              {v.id} · {data.sheets[v.sheet].product_name}
+              {data.sheets[v.sheet].product_name} ({v.id})
             </option>
           ))}
         </select>
@@ -488,7 +488,7 @@ function Rail({
         aria-label="Search this group"
         type="search"
         value={term}
-        placeholder="Search name or ID"
+        placeholder="Name or number"
         onChange={(e) => setTerm(e.target.value)}
       />
       <button
@@ -504,14 +504,14 @@ function Rail({
             href={routeCase(v.id, list, stage)}
             aria-current={c.id === v.id ? "page" : undefined}
           >
+            <strong>{data.sheets[v.sheet].product_name}</strong>
             <span className="eyeline">
               {v.id}
               {v.id !== v.sheet && " · " + v.sheet}
             </span>
-            <strong>{data.sheets[v.sheet].product_name}</strong>
             {c.id === v.id && (
               <span aria-hidden="true" className="pointer">
-                ›
+                <Icon name="chevron" />
               </span>
             )}
           </a>
@@ -530,8 +530,8 @@ function Rail({
           <>
             <b>7 of 40 originals</b>
             <p>
-              The hosted verifiers disagreed on seven listings marked clean in
-              the test.
+              The two models on company servers disagreed about seven original
+              listings that the test treated as correct.
             </p>
           </>
         ) : (
@@ -587,19 +587,11 @@ export function Cases({ query }: { query: URLSearchParams }) {
       <div className="caseBody">
         <div className="caseHead" ref={heading}>
           <span className="eyeline">
-            {c.results.qwen ? (
-              <>
-                Saved · Hosted 23&nbsp;Nov&nbsp;2026
-                <span className="caseLocalDate">
-                  Local 23&nbsp;Dec&nbsp;2026
-                </span>
-              </>
-            ) : (
-              "Saved hosted results · 23 Nov 2026"
-            )}
+            Compare the supplier's facts with the listing, then read what each
+            model said.
           </span>
           <div className="arrows">
-            {index + 1} / {items.length}
+            {index + 1} of {items.length}
             {items.length > 1 && (
               <>
                 <a aria-label="Previous listing" href={step(-1)}>
@@ -621,7 +613,7 @@ export function Cases({ query }: { query: URLSearchParams }) {
               {sheet.product_name}
             </h1>
             <p>
-              {sheet.brand}　·　{c.sheet}　·　
+              {sheet.brand} · {c.sheet} ·{" "}
               {c.id === c.sheet ? variants[c.kind] : c.id}
             </p>
           </div>
@@ -658,7 +650,7 @@ export function Cases({ query }: { query: URLSearchParams }) {
               key={key}
               aria-current={key === stage ? "step" : undefined}
             >
-              <span>0{i + 1}</span>
+              <span>{i + 1}</span>
               {title}
             </a>
           ))}
@@ -666,6 +658,11 @@ export function Cases({ query }: { query: URLSearchParams }) {
         <div className="stage" key={c.id + "/" + stage}>
           <Detail c={c} stage={stage} focus={focus} list={list} />
         </div>
+        <p className="subtle savedOn">
+          {c.results.qwen
+            ? "Saved answers. Hosted models ran on 23 Nov 2026, the Mac on 23 Dec 2026."
+            : "Saved hosted answers from 23 Nov 2026."}
+        </p>
         <div className="stepFoot">
           {ix > 0 ? (
             <a href={next(ix - 1)}>

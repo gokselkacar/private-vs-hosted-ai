@@ -1,7 +1,7 @@
 import { Sensitivity, Human } from "./Uncertainty";
 import { Routes } from "./Routes";
 import { Tradeoff } from "./Tradeoff";
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import {
   data,
   models,
@@ -27,17 +27,18 @@ import {
   type Model,
   type Product,
 } from "./data";
-import { Arrow, Note, Scope, SectionTitle, Toggle } from "./ui";
+import { Arrow, Fold, Icon, Note, SectionTitle, Toggle } from "./ui";
 import "./compare.css";
 
 type Arm = "planted" | "drafts";
 type Mode = "plain" | "combined";
 const all: System[] = [...models, "rules"];
-function Metric({ v }: { v: Fraction }) {
+function Metric({ v, children }: { v: Fraction; children?: ReactNode }) {
   return (
     <span className="estimate">
       <strong>{fraction(v)}</strong>
       {v.interval && <span>{range(v)}</span>}
+      {children}
     </span>
   );
 }
@@ -77,7 +78,7 @@ function Results({ arm, mode }: { arm: Arm; mode: Mode }) {
         }
       >
         {plants
-          ? "Which checks distinguish a changed fact?"
+          ? "Did it pass the original and flag the change?"
           : "What would reach a reviewer?"}
       </SectionTitle>
       <div className="tableScroll stacked">
@@ -118,6 +119,12 @@ function Results({ arm, mode }: { arm: Arm; mode: Mode }) {
                     ["Passed", row.draftPass],
                     ["Flagged", row.draftFlag],
                   ];
+              // With the rules on, a total mixes two sources. Show both parts.
+              const bare = data.scores[m].plain;
+              const own: Record<string, Fraction> = {
+                "Changes flagged": bare.alteredFlag,
+                Flagged: bare.draftFlag,
+              };
               return (
                 <tr key={m} className={m === "qwen" ? "localRow" : ""}>
                   <th scope="row">
@@ -135,7 +142,15 @@ function Results({ arm, mode }: { arm: Arm; mode: Mode }) {
                   </th>
                   {pairs.map(([k, v]) => (
                     <td key={k} data-label={k}>
-                      <Metric v={v} />
+                      <Metric v={v}>
+                        {mode === "combined" && m !== "rules" && own[k] && (
+                          <span className="parts">
+                            {own[k].count} by the model,
+                            <br />
+                            {v.count - own[k].count} added by rules
+                          </span>
+                        )}
+                      </Metric>
                     </td>
                   ))}
                   {!plants && (
@@ -170,11 +185,10 @@ function Results({ arm, mode }: { arm: Arm; mode: Mode }) {
           needs a pass on the original and a flag naming the changed material or
           measurement in its twin. ¹ The wider test includes all 40 pairs and
           counts any flag on the altered twin, even one about an unrelated
-          claim.{" "}
-          <a href={routeCase("P038", "altered", "check", "sol")}>
-            See a wrong-reason flag
-          </a>
-          .
+          claim. Sol did that on{" "}
+          <a href={routeCase("P038", "altered", "check", "sol")}>P038</a> and{" "}
+          <a href={routeCase("P048", "altered", "check", "sol")}>P048</a>. It
+          questioned the coating and never named the change.
         </Note>
       ) : (
         <Note>
@@ -190,8 +204,8 @@ function Results({ arm, mode }: { arm: Arm; mode: Mode }) {
           <SectionTitle
             note={
               mode === "plain"
-                ? "Any verifier flag · rules row is a separate reference"
-                : "Any flag from rules or verifier"
+                ? "Any flag from the model. The rules row is a separate reference."
+                : "Any flag from the rules or the model"
             }
           >
             Which changes triggered a flag?
@@ -207,6 +221,10 @@ function Results({ arm, mode }: { arm: Arm; mode: Mode }) {
                 </p>
                 {systems.map((m) => {
                   const s = score(m).matrix[kind];
+                  const ownFlags =
+                    m === "rules"
+                      ? s.count
+                      : data.scores[m].plain.matrix[kind].count;
                   return (
                     <div className="faultRow" key={m}>
                       <span>
@@ -220,7 +238,16 @@ function Results({ arm, mode }: { arm: Arm; mode: Mode }) {
                       </span>
                       <span className="strip" aria-hidden>
                         {Array.from({ length: s.total }, (_, i) => (
-                          <i key={i} className={i < s.count ? "inked" : ""} />
+                          <i
+                            key={i}
+                            className={
+                              i < ownFlags
+                                ? "inked"
+                                : i < s.count
+                                  ? "added"
+                                  : ""
+                            }
+                          />
                         ))}
                       </span>
                       <b>{fraction(s)}</b>
@@ -242,8 +269,10 @@ function Results({ arm, mode }: { arm: Arm; mode: Mode }) {
             ))}
           </div>
           <p className="note">
-            Filled marks count altered listings flagged for any reason. Hollow
-            marks include missed and failed checks. Each column has ten
+            Filled marks count altered listings flagged for any reason.{" "}
+            {mode === "combined" &&
+              "Striped marks were added by the store rules, after the model missed them. "}
+            Hollow marks include missed and failed checks. Each column has ten
             listings. The same store rules catch all twenty policy changes on
             their own.
           </p>
@@ -737,20 +766,18 @@ export function Compare({ query }: { query: URLSearchParams }) {
   );
   return (
     <>
-      <Scope label="01　 /　 Comparison" />
       <section className="page">
         <a className="backlink" href="#findings">
           <Arrow back /> Main finding
         </a>
         <h1>
-          What did each verifier <em>catch?</em>
+          What did each model <em>catch?</em>
         </h1>
         <p className="lede">
-          Switch off store rules to isolate the model. Then compare the same
-          checks on{" "}
           {arm === "planted"
-            ? "real drafts from the synthetic workflow."
-            : "paired listings with known changes."}
+            ? "Each model read 40 listings twice, as written and with one change. A good check passes the first and flags the second."
+            : "Each model checked the first drafts that an AI wrote for 60 products."}{" "}
+          Switch off the store rules to see the model alone.
         </p>
         <div className="controls">
           <Toggle
@@ -763,8 +790,8 @@ export function Compare({ query }: { query: URLSearchParams }) {
           />
           <Toggle
             items={[
-              ["Rules + verifier", route(arm, "combined")],
-              ["Verifier only", route(arm, "plain")],
+              ["Rules + model", route(arm, "combined")],
+              ["Model only", route(arm, "plain")],
             ]}
             label="Scoring"
             active={route(arm, mode)}
@@ -773,21 +800,33 @@ export function Compare({ query }: { query: URLSearchParams }) {
             className="fileBtn"
             onClick={() => exportCSV(arm, mode, systems)}
           >
-            Download checks ↓
+            Download checks <Icon name="save" />
           </button>
         </div>
         <Results arm={arm} key={arm} mode={mode} />
         {arm === "planted" ? (
           <>
-            <Sensitivity />
-            <Tradeoff mode={mode} />
+            <Fold title="How much do disputed labels matter?">
+              <Sensitivity />
+            </Fold>
+            <Fold title="What does a stronger result cost?">
+              <Tradeoff mode={mode} />
+            </Fold>
           </>
         ) : (
-          <Human />
+          <Fold title="Where did a person agree?">
+            <Human />
+          </Fold>
         )}
-        <Speed arm={arm} key={"time" + arm} systems={systems} />
-        <Usage arm={arm} systems={systems} />
-        <Routes key={"replay-" + arm} arm={arm} />
+        <Fold title="How long did a check take?">
+          <Speed arm={arm} key={"time" + arm} systems={systems} />
+        </Fold>
+        <Fold title="What did each attempt use, and what ran on the Mac?">
+          <Usage arm={arm} systems={systems} />
+        </Fold>
+        <Fold title="Would escalation help?">
+          <Routes key={"replay-" + arm} arm={arm} />
+        </Fold>
         <div className="homeLinks">
           <a href="#method">
             Inspect the method <Arrow />

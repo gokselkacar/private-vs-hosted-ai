@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { data, value, download } from "./data";
-import { Scope, SectionTitle, Note } from "./ui";
+import { Fold, Icon, SectionTitle, Note } from "./ui";
 import {
   crossing,
   unitCosts,
@@ -104,9 +104,10 @@ function CapacityChart({
       </div>
       {showGap ? (
         <p className="note">
-          Monthly difference = {two.name} less {one.name}. Above zero,{" "}
-          {one.name} costs less. Below zero, {two.name} costs less. The circle
-          marks equal cost when the two plans cross within the plotted range.
+          I subtract the monthly cost of {one.name} from the cost of {two.name}.
+          Above zero, {one.name} costs less. Below zero, {two.name} costs less.
+          A circle marks where the plans cost the same, if that point falls
+          within the graph.
         </p>
       ) : (
         <div className="legendCosts">
@@ -220,19 +221,23 @@ function CapacityChart({
         </p>
       )}
       <p className="subtle">
-        This is a pricing scenario. We have no measured business break-even. It
-        requires comparable quality, availability, privacy and proven sustained
-        throughput. The graph ends at the first known capacity limit. An unknown
-        limit remains untested.
+        I compared estimated prices only. To know when switching would pay off
+        in practice, you'd need comparable quality, availability and privacy,
+        plus evidence that both plans could keep up with the workload. The graph
+        stops at the first known capacity limit. I haven't tested the unknown
+        limits.
       </p>
       <details className="readout">
         <summary>Show values and calculation</summary>
         <p>
-          Monthly cost = fixed monthly spending + checks × variable cost. The
-          crossing is the difference in fixed costs divided by the opposite
-          difference in unit costs. Equal slopes have no single crossing.
+          Monthly cost = fixed monthly spending + number of checks × cost per
+          additional check. To find where the plans cost the same, subtract one
+          plan's fixed costs from the other's. Then subtract their costs per
+          additional check in the reverse order. Divide the first difference by
+          the second. If both plans charge the same per additional check, there
+          is no single crossing point.
         </p>
-        <div className="tableScroll">
+        <div className="tableScroll graphValues">
           <table>
             <thead>
               <tr>
@@ -245,10 +250,12 @@ function CapacityChart({
             <tbody>
               {graphData.map((n) => (
                 <tr key={n}>
-                  <th scope="row">{value(n, 2)}</th>
-                  <td>{money(total(one, n))}</td>
-                  <td>{money(total(two, n))}</td>
-                  <td>{money(gap(n))}</td>
+                  <th scope="row" data-label="Checks">
+                    {value(n, 2)}
+                  </th>
+                  <td data-label={one.name}>{money(total(one, n))}</td>
+                  <td data-label={two.name}>{money(total(two, n))}</td>
+                  <td data-label="Difference">{money(gap(n))}</td>
                 </tr>
               ))}
             </tbody>
@@ -297,63 +304,10 @@ function CostSummary({
   return (
     <>
       <section className="costResults" aria-live="polite">
-        <div className="tag">Illustrative monthly totals · {unit}</div>
         <h2>
-          {pretty(x.n)} checks at <em>{money(m.perReview)}</em> per manual
-          review
+          {pretty(x.n)} checks a month, estimated in {unit}
         </h2>
-        <p>
-          One extra percentage point of review adds{" "}
-          <b>{money((m.perReview * x.n) / 100)}</b> per month.
-        </p>
-        <div className="tableScroll stacked">
-          <table aria-label="Monthly scenario costs">
-            <thead>
-              <tr>
-                {[
-                  "Scenario",
-                  "API or device",
-                  "Operations",
-                  "Review",
-                  "Total",
-                  "Per attempt",
-                  "Capacity",
-                ].map((k) => (
-                  <th key={k}>{k}</th>
-                ))}
-              </tr>
-            </thead>
-            <tbody>
-              {m.rows.map((p) => (
-                <tr key={p.name}>
-                  <th scope="row">
-                    {p.name}
-                    <span className="rowDetail">{p.kind}</span>
-                  </th>
-                  <td data-label="API or device">{money(p.compute)}</td>
-                  <td data-label="Operations">{money(p.operations)}</td>
-                  <td data-label="Review">{money(p.manual)}</td>
-                  <td data-label="Total">
-                    <strong>{money(p.total)}</strong>
-                  </td>
-                  <td data-label="Per attempt">
-                    {money(p.total === null ? null : p.total / x.n, 4)}
-                  </td>
-                  <td
-                    data-label="Capacity"
-                    className={p.total === null ? "rust" : ""}
-                  >
-                    {p.capacityLabel}
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </section>
-      <div className="allocation">
-        <div>
-          <h3>Where does the money go?</h3>
+        <div className="bars">
           <div className="costKey">
             {["API or device", "Operations", "Review"].map((s) => (
               <span key={s}>{s}</span>
@@ -361,7 +315,13 @@ function CostSummary({
           </div>
           {m.rows.map((p) => (
             <div className="moneyBar" key={p.name}>
-              <span>{p.name}</span>
+              <span>
+                {p.name}
+                <small>
+                  {p.kind}
+                  {p.capacity === null && ", " + p.capacityLabel.toLowerCase()}
+                </small>
+              </span>
               {p.total === null ? (
                 <span className="subtle">Over capacity</span>
               ) : (
@@ -375,8 +335,64 @@ function CostSummary({
             </div>
           ))}
         </div>
+        <p>
+          I started with the same share of checks going to a person under all
+          four plans. At {pretty(x.n)} checks a month and{" "}
+          <b>{money(m.perReview)}</b> per review, each extra percentage point
+          sent for review adds <b>{money((m.perReview * x.n) / 100)}</b> a
+          month.
+        </p>
+        <details className="readout">
+          <summary>See every amount in a table</summary>
+          <div className="tableScroll stacked">
+            <table aria-label="Monthly scenario costs">
+              <thead>
+                <tr>
+                  {[
+                    "Scenario",
+                    "API or device",
+                    "Operations",
+                    "Review",
+                    "Total",
+                    "Per attempt",
+                    "Capacity",
+                  ].map((k) => (
+                    <th key={k}>{k}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {m.rows.map((p) => (
+                  <tr key={p.name}>
+                    <th scope="row">
+                      {p.name}
+                      <span className="rowDetail">{p.kind}</span>
+                    </th>
+                    <td data-label="API or device">{money(p.compute)}</td>
+                    <td data-label="Operations">{money(p.operations)}</td>
+                    <td data-label="Review">{money(p.manual)}</td>
+                    <td data-label="Total">
+                      <strong>{money(p.total)}</strong>
+                    </td>
+                    <td data-label="Per attempt">
+                      {money(p.total === null ? null : p.total / x.n, 4)}
+                    </td>
+                    <td
+                      data-label="Capacity"
+                      className={p.total === null ? "rust" : ""}
+                    >
+                      {p.capacityLabel}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </details>
+      </section>
+      <div className="allocation">
         <div>
-          <h3>Will it fit?</h3>
+          <h2>Will the machines keep up?</h2>
           <p>
             The Mac allows <strong>{pretty(Math.floor(m.macCap))}</strong>{" "}
             checks under the chosen schedule.
@@ -390,11 +406,11 @@ function CostSummary({
             )}
           </p>
           <p>
-            The GPU needs{" "}
+            To handle this workload, the rented GPU would need to complete{" "}
             <strong>{value(x.n / m.gpuHours)} checks per usable hour</strong>.
             You pay for idle hours too.{" "}
             {x.gpuRate === null
-              ? "Without a speed assumption the price is a reservation quote only."
+              ? "Until you enter a speed, the price only tells you what it costs to reserve the GPU."
               : "This uses your assumed throughput."}
           </p>
         </div>
@@ -406,20 +422,19 @@ function CostSummary({
 function Sources() {
   return (
     <div className="references">
-      <h3>Where the numbers come from</h3>
       <p>
-        Prices checked 23 Dec 2026.{" "}
+        I checked prices on 23 Dec 2026.{" "}
         <a href="https://developers.openai.com/api/docs/pricing/">
-          OpenAI standard
+          OpenAI's standard rates
         </a>{" "}
         and{" "}
         <a href="https://console.groq.com/docs/model/openai/gpt-oss-120b">
-          Groq GPT-OSS 120B
+          Groq's rates for GPT-OSS 120B
         </a>{" "}
-        publish US dollars per million text tokens.{" "}
-        <a href="https://www.runpod.io/pricing">Runpod Secure Cloud</a> lists
-        hourly H100 SXM rates. None of these three endpoints was tested in this
-        study.
+        are in US dollars per million text tokens.{" "}
+        <a href="https://www.runpod.io/pricing">Runpod Secure Cloud</a> lists an
+        hourly price for the H100 SXM. None of these three endpoints was tested
+        in this study.
       </p>
       <p>
         The{" "}
@@ -434,7 +449,8 @@ function Sources() {
         quote when budgeting.
       </p>
       <p>
-        Token averages use 140 archived Sonnet checks. Tokenizers vary.
+        I estimated average token counts from 140 saved Sonnet checks. Different
+        models can split the same text into different numbers of tokens.
         Staffing, review, hardware, watts, lifetimes and schedules are
         assumptions. Excludes workers, graders, retries, taxes, provider
         minimums, downtime and harm from missed mistakes. The estimates apply to
@@ -468,17 +484,15 @@ export function Costs() {
   const price = x ? currency(unit, x.fx) : null;
   return (
     <>
-      <Scope label="03　 /　 Economics">
-        Planning assumptions · Prices checked 23 Dec 2026
-      </Scope>
       <div className="page" id="economics">
         <h1>
-          What does one more review <em>cost?</em>
+          What could these checks <em>cost each month?</em>
         </h1>
         <p className="lede">
-          Estimate the monthly cost of checking one listing at a time. Review
-          rates start equal so you can isolate infrastructure costs. Change them
-          to see when human work dominates the bill.
+          Choose how many listings to check each month. Compare two online AI
+          services (APIs), a Mac and a rented graphics processor (GPU). I
+          estimated the costs using prices I checked on 23 Dec 2026. These
+          aren't actual bills.
         </p>
         <div className="calculator">
           <label>
@@ -528,10 +542,10 @@ export function Costs() {
           <details className="readout unitCosts">
             <summary>What does one acceptable result cost?</summary>
             <p>
-              Use your own counts for one monthly scenario. A completed check
-              returns usable data. An independently accepted check also meets
-              your quality standard. The pilot has no complete independent
-              review.
+              For one month on the selected plan, enter how many checks returned
+              usable data. Then enter how many of those met your quality
+              standard in an independent review. The study did not include an
+              independent review of every result.
             </p>
             <div className="inputGrid">
               <label>
@@ -552,7 +566,7 @@ export function Costs() {
                 </select>
               </label>
               <label>
-                Completed of {pretty(x.n)} attempts
+                Checks completed out of {pretty(x.n)} attempts
                 <input
                   id="completed"
                   type="number"
@@ -596,9 +610,10 @@ export function Costs() {
               </div>
             )}
             <p>
-              Divide the entire monthly estimate by each count. Blank or zero
-              counts and workloads beyond capacity have no unit price. Switching
-              the plan or volume clears both counts.
+              Each cost uses the full monthly estimate divided by the
+              corresponding count. No cost per check appears if the count is
+              blank or zero, or if the workload exceeds capacity. Changing the
+              plan or the number of checks clears both counts.
             </p>
           </details>
         )}
@@ -613,19 +628,20 @@ export function Costs() {
                 clearCounts();
               }}
             >
-              Reset assumptions ↺
+              Reset assumptions <Icon name="reset" />
             </button>
           }
         >
           Change assumptions
         </SectionTitle>
         <p className="subtle">
-          Values retain the units shown on each input. Currency switches only
-          affect displayed costs. Leave unknown API limits and GPU speed empty.
+          Open a group to change its values. Each value keeps the unit shown.
+          Switching the currency only changes the displayed costs. Leave unknown
+          API limits and GPU speed empty.
         </p>
         <div className="assumptions">
           {groups.map(([name, note, fields], i) => (
-            <details key={name} open={i === 0}>
+            <details key={name}>
               <summary>{name}</summary>
               <div className="inputGrid">
                 {fields.map((field) => {
@@ -657,14 +673,15 @@ export function Costs() {
               <p className="subtle">{note}</p>
               {i === 2 && per !== null && (
                 <div className="samplePrice">
-                  This pilot averaged {value(per, 2)} seconds per completion
-                  during fully timed primary blocks. A small serial sample
-                  cannot establish sustained capacity.{" "}
+                  In the main test sessions with complete timing records, the
+                  Mac averaged {value(per, 2)} seconds per completed check. I
+                  ran a small sample one check at a time. That cannot tell us
+                  how many checks the Mac could keep up with over time.{" "}
                   <button
                     className="textBtn"
                     onClick={() => set("macsec", String(+per.toFixed(3)))}
                   >
-                    Try this timing as an assumption ↗
+                    Try this timing as an assumption
                   </button>
                 </div>
               )}
@@ -699,17 +716,21 @@ export function Costs() {
                 )
               }
             >
-              Save assumptions and USD calculations ↓
+              Save assumptions and USD calculations <Icon name="save" />
             </button>
-            <CapacityChart
-              m={m}
-              x={x}
-              money={currency(unit, x.fx)}
-              unit={unit}
-            />
+            <Fold title="When could the costs cross?">
+              <CapacityChart
+                m={m}
+                x={x}
+                money={currency(unit, x.fx)}
+                unit={unit}
+              />
+            </Fold>
           </>
         )}
-        <Sources />
+        <Fold title="Where the numbers come from">
+          <Sources />
+        </Fold>
       </div>
     </>
   );

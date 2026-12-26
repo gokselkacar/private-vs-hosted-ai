@@ -1,8 +1,8 @@
 :root {
-  --paper: #fbf9f1;
-  --ink: #142f2a;
-  --green: #185942;
-  --rust: #994121;
+  --paper: #faf8ef;
+  --ink: #102f2a;
+  --green: #145941;
+  --rust: #a33c16;
   --line: #c3c7b8;
   --muted: #52655d;
   --serif: "Iowan Old Style", Georgia, serif;
@@ -86,9 +86,7 @@ small,
 .meta,
 .tag,
 footer {
-  font: 500 11.5px/1.4 var(--mono);
-  text-transform: uppercase;
-  letter-spacing: 1.15px;
+  font: 500 14px/1.4 var(--sans);
 }
 .date {
   display: flex;
@@ -152,7 +150,7 @@ em {
 }
 .key {
   gap: 14px;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 500;
 }
 .key b {
@@ -234,9 +232,8 @@ em {
 }
 .caption {
   color: var(--muted);
-  font-size: 10px;
+  font-size: 14px;
   text-align: center;
-  letter-spacing: 0.4px;
   margin: 0 0 9px;
 }
 .axis {
@@ -334,7 +331,7 @@ footer {
   color: #425c4f;
   padding: 17px 0 22px;
   gap: 15px;
-  font-size: 10.8px;
+  font-size: 14px;
   text-align: left;
 }
 @media (max-width: 1110px) {
@@ -342,7 +339,7 @@ footer {
     gap: 18px;
   }
   .date {
-    font-size: 10px;
+    font-size: 14px;
   }
   .hero {
     gap: 3%;
@@ -369,7 +366,7 @@ footer {
     padding: 24px;
   }
   .caption {
-    font-size: 9px;
+    font-size: 14px;
   }
 }
 .lamp-link {
@@ -412,7 +409,7 @@ footer {
   .top .meta {
     display: block;
     margin-top: 9px;
-    font-size: 11px;
+    font-size: 14px;
     text-transform: none;
     letter-spacing: -0.26px;
   }
@@ -436,7 +433,7 @@ footer {
   }
   .date:after {
     content: "SAVED RUN";
-    font-size: 10px;
+    font-size: 14px;
   }
   .brand {
     font-size: 20px;
@@ -449,7 +446,7 @@ footer {
     margin-top: 23px;
   }
   .label {
-    font-size: 10px;
+    font-size: 14px;
   }
   .label:before {
     width: 22px;
@@ -488,7 +485,7 @@ footer {
   }
   .name span {
     margin-top: 1px;
-    font-size: 12px;
+    font-size: 14px;
   }
   .pending .name span {
     display: none;
@@ -503,20 +500,20 @@ footer {
     padding: 18px;
   }
   .note {
-    font-size: 13px;
+    font-size: 14px;
   }
   footer {
     flex-wrap: wrap;
-    font-size: 10px;
+    font-size: 14px;
   }
   h1 {
     font-size: clamp(30px, 9.15vw, 48px);
   }
   .top .meta {
-    font-size: clamp(10px, 2.8vw, 12px);
+    font-size: 14px;
   }
   .key {
-    font-size: 12px;
+    font-size: 14px;
   }
 }
 :root {
@@ -825,7 +822,7 @@ label {
     gap: 0;
     background: var(--paper);
     border-block: 1px solid var(--ink);
-    box-shadow: 0 14px 20px #142f2a18;
+    box-shadow: 0 14px 20px #102f2a18;
   }
   .mast nav a,
   .mast nav a[aria-current] {
@@ -842,7 +839,6 @@ label {
     display: flex;
   }
   .spot .tag {
-    letter-spacing: 0.65px;
   }
 }
 @media (max-width: 580px) {
@@ -861,7 +857,7 @@ label {
   }
   .toggle a {
     padding: 10px 9px;
-    font-size: 13px;
+    font-size: 14px;
   }
   .page {
     margin-top: 22px;
@@ -875,7 +871,7 @@ label {
   .tableScroll th,
   .tableScroll td {
     padding: 10px 8px;
-    font-size: 13px;
+    font-size: 14px;
   }
   .readerNote {
     padding: 15px 16px;
@@ -902,7 +898,7 @@ label {
     width: 22px;
   }
   .menu {
-    font-size: 13px;
+    font-size: 14px;
   }
   .menu span {
     font-size: 20px;
@@ -1021,7 +1017,7 @@ label {
 @media (max-width: 560px) {
   .top.studyScope .meta {
     gap: 2px 1em;
-    font-size: 13px;
+    font-size: 14px;
   }
   .studyScope .meta:has(:nth-child(3)) span:first-child {
     width: 100%;
@@ -1048,23 +1044,46 @@ label {
 .squares div {
   grid-auto-rows: minmax(24px, auto);
 }
-@container (min-width: 856px) { .row {grid-template-columns: 24% minmax(0, 1fr) 9%; gap: 10px;} }
+@container (min-width: 856px) {
+  .row {
+    grid-template-columns: 24% minmax(0, 1fr) 9%;
+    gap: 10px;
+  }
+}
 @container (max-width: 855px) {
-  .row.axis { display: none; }
+  .row.axis {
+    display: none;
+  }
   .row:not(.axis) {
     grid-template-columns: minmax(0, 1fr) auto;
     gap: 10px;
     padding-block: 14px;
   }
-  .row .squares, .row > .small {grid-area: 2 / 1 / 3 / 3;}
-  .count {grid-area: 1 / 2;}
+  .row .squares,
+  .row > .small {
+    grid-area: 2 / 1 / 3 / 3;
+  }
+  .count {
+    grid-area: 1 / 2;
+  }
 }
 @container (max-width: 560px) {
-  .row .squares {grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px;}
-  .squares div {gap: 2px;}
-  .squares .dot {min-height: 26px;}
+  .row .squares {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+  .squares div {
+    gap: 2px;
+  }
+  .squares .dot {
+    min-height: 26px;
+  }
 }
 @container (max-width: 267px) {
-  .row .squares {grid-template-columns: 1fr;}
-  .squares div {grid-template-columns: repeat(5,minmax(0,1fr));}
+  .row .squares {
+    grid-template-columns: 1fr;
+  }
+  .squares div {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
 }

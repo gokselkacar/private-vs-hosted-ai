@@ -10,7 +10,7 @@ import {
   type Observation,
   type Measurement,
 } from "./data";
-import { Arrow, Scope, SectionTitle, Note } from "./ui";
+import { Arrow, Fold, Icon, SectionTitle, Note } from "./ui";
 import "./method.css";
 
 const p = data.pilot;
@@ -306,22 +306,19 @@ function History() {
 export function Method() {
   return (
     <>
-      <Scope label="05　 /　 Method">
-        Study v1 · 60 synthetic products · Never published
-      </Scope>
       <div className="page">
         <h1>
           Same listing. <em>Different check.</em>
         </h1>
         <p className="lede">
-          The unit is a listing check. The question is whether a small local
-          model can spot unsupported statements without rejecting sound work.
-          Testing the same input isolates the verifier from the writer.
+          Can a small local model spot unsupported statements without rejecting
+          sound work? All 60 products are fictional, and no listing was ever
+          published.
         </p>
         <div className="methodIntro">
           <div>
-            <div className="tag">01　/　Controlled edits</div>
             <h2>40 pairs</h2>
+            <p className="subtle">Controlled edits</p>
             <p>
               One original and one altered twin per sheet. Ten changes each to
               material, measurement, wording and required fields. Labels
@@ -330,8 +327,8 @@ export function Method() {
             </p>
           </div>
           <div>
-            <div className="tag">02　/　Generated listings</div>
             <h2>60 drafts</h2>
+            <p className="subtle">Generated listings</p>
             <p>
               The same first drafts across verifiers. Many of their products
               also appear in the pairs. A separate model graded them against a
@@ -339,8 +336,8 @@ export function Method() {
             </p>
           </div>
           <div>
-            <div className="tag">03　/　Separate decisions</div>
-            <h2>Rules + verifier</h2>
+            <h2>Rules and models</h2>
+            <p className="subtle">Separate decisions</p>
             <p>
               Code checks required fields and wording. A verifier flags
               unsupported or contradicted claims. Failed requests get their own
@@ -357,61 +354,6 @@ export function Method() {
           also requires a pass on the original.{" "}
           <a href="#findings?view=compare">Compare the denominators</a>.
         </Note>
-        <Trials />
-        <History />
-        <SectionTitle note="Offline, reproducible evidence">
-          How to check the work
-        </SectionTitle>
-        <p className="methodLine">
-          We regenerated the fixtures, reran the rules and reproduced the three
-          saved reports byte for byte on isolated copies. All 140 input messages
-          matched the historical serializer. The archives lack wire-level
-          request hashes. We preserved the supplier ID and hid the alteration,
-          key, model answers and scores from the local runner.
-        </p>
-        <details className="readout">
-          <summary>Read the actual verifier prompt and output schema</summary>
-          <pre>{data.protocol.prompt}</pre>
-          <pre>{JSON.stringify(data.protocol.schema, null, 2)}</pre>
-          <p>
-            Both inputs include the supplier sheet and the listing as JSON. The
-            local schema constrains syntax. A second parser rejects empty
-            claims, blank fields, duplicate keys, unknown values, unexpected
-            fields and incomplete responses.
-          </p>
-        </details>
-        <details className="readout">
-          <summary>Study identifiers, hashes and commands</summary>
-          <dl className="hashes">
-            {Object.entries(data.provenance).map(([name, digest]) => (
-              <div key={name}>
-                <dt>{name}</dt>
-                <dd>{digest}</dd>
-              </div>
-            ))}
-          </dl>
-          <p>
-            On an isolated checkout with the frozen inputs and local records,
-            validate and rebuild without calling a model.
-          </p>
-          <pre>
-            {[
-              ".venv/bin/python -B -m study.run validate",
-              ".venv/bin/python -B -m study.report",
-              ".venv/bin/python -IB audit/verify_pilot.py",
-              "cd viewer && pnpm run build",
-            ].join("\n")}
-          </pre>
-          <p>
-            Use the viewer’s CSV export for one arm, or the full synthetic
-            evidence below. The export excludes private runtime logs, keys,
-            process IDs and the grading key. With the project’s Python checker,
-            recount the finished download without the local database.
-          </p>
-          <pre>
-            python3 -IB audit/verify_pilot.py --export synthetic-study-v1.json
-          </pre>
-        </details>
         <SectionTitle>Where the evidence stops</SectionTitle>
         <p className="methodLine">
           Synthetic retail templates are narrow. The study is a pilot with no
@@ -427,6 +369,67 @@ export function Method() {
           and review time. Never use the same cases to tune and to claim
           generalization.
         </p>
+        <Fold title="What ran locally?">
+          <Trials />
+        </Fold>
+        <Fold title="What happened after a rewrite?">
+          <History />
+        </Fold>
+        <Fold title="How to check the work">
+          <SectionTitle note="Offline, reproducible evidence">
+            How to check the work
+          </SectionTitle>
+          <p className="methodLine">
+            We regenerated the fixtures, reran the rules and reproduced the
+            three saved reports byte for byte on isolated copies. All 140 input
+            messages matched the historical serializer. The archives lack
+            wire-level request hashes. We preserved the supplier ID and hid the
+            alteration, key, model answers and scores from the local runner.
+          </p>
+          <details className="readout">
+            <summary>Read the actual verifier prompt and output schema</summary>
+            <pre>{data.protocol.prompt}</pre>
+            <pre>{JSON.stringify(data.protocol.schema, null, 2)}</pre>
+            <p>
+              Both inputs include the supplier sheet and the listing as JSON.
+              The local schema constrains syntax. A second parser rejects empty
+              claims, blank fields, duplicate keys, unknown values, unexpected
+              fields and incomplete responses.
+            </p>
+          </details>
+          <details className="readout">
+            <summary>Study identifiers, hashes and commands</summary>
+            <dl className="hashes">
+              {Object.entries(data.provenance).map(([name, digest]) => (
+                <div key={name}>
+                  <dt>{name}</dt>
+                  <dd>{digest}</dd>
+                </div>
+              ))}
+            </dl>
+            <p>
+              On an isolated checkout with the frozen inputs and local records,
+              validate and rebuild without calling a model.
+            </p>
+            <pre>
+              {[
+                ".venv/bin/python -B -m study.run validate",
+                ".venv/bin/python -B -m study.report",
+                ".venv/bin/python -IB audit/verify_pilot.py",
+                "cd viewer && pnpm run build",
+              ].join("\n")}
+            </pre>
+            <p>
+              Use the viewer’s CSV export for one arm, or the full synthetic
+              evidence below. The export excludes private runtime logs, keys,
+              process IDs and the grading key. With the project’s Python
+              checker, recount the finished download without the local database.
+            </p>
+            <pre>
+              python3 -IB audit/verify_pilot.py --export synthetic-study-v1.json
+            </pre>
+          </details>
+        </Fold>
         <div className="homeLinks">
           <button
             className="fileBtn"
@@ -438,7 +441,7 @@ export function Method() {
               )
             }
           >
-            Download synthetic evidence ↓
+            Download synthetic evidence <Icon name="save" />
           </button>
           <a href="#findings?view=compare">
             Compare models <Arrow />

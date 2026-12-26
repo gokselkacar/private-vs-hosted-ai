@@ -1,6 +1,6 @@
 # Local and hosted AI on the same cases
 
-I tested four projects on December 23, 2026. I used saved, fictional inputs and scored the first response to each request. No one received a customer reply or a refund. I used the same grading rules as the earlier local runs.
+I tested five jobs from four projects on December 23, 2026. I used saved, fictional inputs and scored the first response to each request. No one received a customer reply or a refund. I used the same grading rules as the earlier local runs.
 
 [Open the comparison](Portfolio.html) or [inspect the 40 Returns Desk tickets](Returns-Desk.html). Both pages work offline. Keep them together so links between them work.
 
@@ -12,8 +12,8 @@ I tested four projects on December 23, 2026. I used saved, fictional inputs and 
 | Guide Checker, strict score with saved checks | 32/32 | 32/32 | 32/32 |
 | Recall, right decision and exact sources | 36/40 | 39/40 | 39/40 |
 | Listings, accepted the original and caught the change | 20/20 | 16/20 | 20/20 |
-| Listings, same measure on undisputed pairs | 16/16 | 16/16 | 16/16 |
-| Returns Desk, correct final route | 33/34 | 29/34 | 33/34 |
+| Listings, same measure on the 16 undisputed pairs | 16/16 | 16/16 | 16/16 |
+| Returns Desk, completed reviews with the right route | 33/34 | 29/34 | 33/34 |
 | Returns Desk, correct risk decision on variations | 64/64 | 64/64 | 63/64 |
 
 These scores measure different things. I would keep the file check in Guide Checker, keep a person in the loop for customer replies and test how well a model reads dated rules before relying on it. The results give me no single winner across projects.
@@ -32,7 +32,9 @@ All models received the same fictional questions, dates and invented search resu
 
 Both hosted models matched the key on all six questions that needed history. Qwen4 matched five. H36 shows why dates matter. A temporary rule limited the telescope room to five visitors on May 2, overriding the usual eight.
 
-All three missed H39 under the saved key. A flashlight is available until closing. The notes omit the closing time. I would review the phrase “after sunset” before reusing that label. Removing H39 as a sensitivity check gives Qwen4 36/39 and each hosted model 39/39. The main scores keep the case.
+Two fictional places can ask the same question on the same day. H30 is City Observatory and H33 is Ridge Observatory. Both ask on June 12 where to collect admission wristbands. The answers are the South gate and the Ticket office.
+
+All three missed H39 under the saved key. A flashlight is available until closing. The notes omit the closing time. I would review the phrase "after sunset" before reusing that label. Removing H39 as a sensitivity check gives Qwen4 36/39 and each hosted model 39/39. The main scores keep the case.
 
 ### Listings
 
@@ -48,7 +50,7 @@ The [listing key](Listing-requests.csv) connects each listing ID to its request 
 
 The results below use the first AI review of the drafts. A [separate masked AI review](https://github.com/gokselkacar/bilingual-ai-returns-desk/tree/main/evaluation/second-review) changed some wording grades. Both reviews are preliminary. The routing labels stayed fixed.
 
-I kept the Qwen3.5 writer’s drafts, policy and routing rules fixed. For each of 40 fictional tickets, each model read the incoming risk and checked the proposed reply in two separate calls. The main group has 17 English and 17 Turkish tickets. I report the six disputed cases separately.
+I kept the Qwen3.5 writer's drafts, policy and routing rules fixed. For each of 40 fictional tickets, each model read the incoming risk and checked the proposed reply in two separate calls. The main group has 17 English and 17 Turkish tickets. I report the six disputed cases separately.
 
 A preliminary AI review flagged 25 drafts and rated nine usable. Passing a flagged draft and holding a usable one are both errors under that rating. An incomplete check holds the draft and earns no credit for routing or for detecting an error.
 
@@ -62,7 +64,7 @@ A preliminary AI review flagged 25 drafts and rated nine usable. Passing a flagg
 
 The last row excludes the five cases where DeepSeek reached the output limit. It helps explain the difference in the first row. It does not replace the full result.
 
-Of the 22 routine tickets, one reached a person with Qwen4, four with DeepSeek and one with GLM. All four extra DeepSeek handovers followed unfinished checks. One more unfinished check concerned a ticket that needed a person. It reached a person too, but earned no routing credit. I used `operational` for who got the ticket and `correct` for scoring. The `unnecessary` field counts only completed decisions.
+Of the 22 routine tickets, one reached a person with Qwen4, four with DeepSeek and one with GLM. All four extra DeepSeek handovers followed unfinished checks. One more unfinished check concerned a ticket that needed a person. That ticket is S28. It reached a person too, but earned no routing credit. So DeepSeek has 29 completed reviews with the right route, and 30 of 34 tickets reached the right place. I used `operational` for who got the ticket and `correct` for scoring. The `unnecessary` field counts only completed decisions.
 
 The 64 variations test the risk decision alone. I compared four versions of each of eight situations in English and Turkish. In one English refund case GLM sent the polite version to a person and the angry version to the routine queue. Both described day five. Both versions on day six needed a person. Qwen4 and DeepSeek matched every label. I would test more messages before drawing a conclusion about tone.
 
@@ -88,7 +90,7 @@ All eight incomplete hosted responses came from DeepSeek. Five draft reviews and
 | 512 scored requests | 0.054530744 | 0.038524706 | 0.093055450 |
 | All 516 | 0.054911816 | 0.038818096 | 0.093729912 |
 
-These costs cover the two hosted models in this follow-up. They exclude earlier studies, local hardware and electricity.
+These costs cover the two hosted models in this follow-up. They exclude earlier studies, local hardware and electricity. I did not measure what the Mac cost.
 
 I pinned US inference endpoints and disabled fallback. I required zero data retention. The receipts identify the provider and model revisions. They list a global gateway region and cannot verify the physical location of every step.
 

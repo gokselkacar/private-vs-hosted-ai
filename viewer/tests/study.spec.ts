@@ -5,12 +5,24 @@ import { execFileSync } from "node:child_process";
 
 const proof = path.join(process.env.E ?? path.resolve("../state"), "render");
 mkdirSync(proof, { recursive: true });
-const data = JSON.parse(readFileSync("../evidence/synthetic-study-v1.json", "utf8"));
+const data = JSON.parse(
+  readFileSync("../evidence/synthetic-study-v1.json", "utf8"),
+);
 const complete = data.pilot.first === 140;
 const compare = "#findings?view=compare";
 const cost = "#costs";
 const fixture = "http://127.0.0.1:7631/";
 const ids = Object.keys(data.cases);
+
+// Long sections are closed at first. Open them before reading inside.
+async function unfold(page: Page) {
+  const closed = page.locator("details.fold, .costResults details");
+  // The new view may still be drawing after a link was clicked.
+  await closed.first().waitFor({ state: "attached" });
+  await closed.evaluateAll((items) =>
+    items.forEach((n) => n.setAttribute("open", "")),
+  );
+}
 
 async function geometry(page: Page, context: string) {
   const v = await page.evaluate(() => ({
@@ -37,11 +49,16 @@ test("compare isolates rules and the actual population, including the observed c
   await page.goto("/#findings");
   await page.getByRole("link", { name: "Model comparison" }).click();
   const table = page.getByRole("table", { name: "Decision rates" });
+  await unfold(page);
   const sonnet = table.locator("tbody tr").filter({ hasText: "Sonnet" });
   await expect(sonnet.locator("td").nth(1).locator("strong")).toHaveText(
     "40 / 40",
   );
-  await page.getByRole("link", { name: "Verifier only" }).click();
+  await expect(sonnet.locator(".parts")).toHaveText(
+    "30 by the model,10 added by rules",
+  );
+  await page.getByRole("link", { name: "Model only" }).click();
+  await expect(sonnet.locator(".parts")).toHaveCount(0);
   await expect(sonnet.locator("td").nth(1).locator("strong")).toHaveText(
     "30 / 40",
   );
@@ -97,6 +114,7 @@ test("supplier alerts link to the right population and show the actual notes", a
         ),
     );
     await page.goto("/" + compare + (arm === "drafts" ? "&set=drafts" : ""));
+    await unfold(page);
     const group = arm === "planted" ? "sources" : "sourceDrafts";
     const link = page.locator('a[href*="list=' + group + '&"]');
     if (!examples.length) {
@@ -133,6 +151,11 @@ test("costs reflect CAD, actual capacity edges, operations and human corrections
   page,
 }) => {
   await page.goto("/" + cost);
+  await unfold(page);
+  await page
+    .locator(".assumptions summary")
+    .filter({ hasText: "Manual review" })
+    .click();
   const table = page.getByRole("table", { name: "Monthly scenario costs" });
   const api = table.locator("tbody tr").first();
   const mac = table.locator("tbody tr").nth(2);
@@ -156,6 +179,7 @@ test("costs reflect CAD, actual capacity edges, operations and human corrections
   await expect(page.getByRole("alert")).toBeVisible();
   await expect(table).toHaveCount(0);
   await page.getByRole("button", { name: /Reset assumptions/ }).click();
+  await unfold(page);
   await expect(api.locator("td").nth(3)).toHaveText("US$75.80");
   await page
     .locator(".assumptions summary")
@@ -245,6 +269,7 @@ test("method shows all reserved local attempts, exports only the reviewed eviden
   page,
 }) => {
   await page.goto("/#method");
+  await unfold(page);
   await page
     .locator(".readout summary")
     .filter({ hasText: /timing exclusions/ })
@@ -311,7 +336,7 @@ test("no network dependencies or missing cases across desktop, tablet, phone and
   const pages = [
     ["home", "#findings", ".hero"],
     ["models", compare, ".matrix"],
-    ["drafts", compare + "&set=drafts", ".ruler"],
+    ["drafts", compare + "&set=drafts", ".tableScroll"],
     ["example", "#cases?id=P027&list=flags", ".caseName"],
     ["change", "#cases?id=P038&list=altered", ".caseName"],
     ["costs", "#costs", ".costResults"],
@@ -327,7 +352,7 @@ test("no network dependencies or missing cases across desktop, tablet, phone and
       await expect(page.locator(".mast nav")).toHaveCount(1);
       if (name === "change")
         await expect(page.locator(".caseName")).toContainText("P038");
-      if (name === "method" || name === "costs")
+      if (["method", "costs", "models", "drafts"].includes(name))
         await page
           .locator("details:not([open])")
           .evaluateAll((items) =>
@@ -429,11 +454,16 @@ test("changing a sensitivity population preserves the complete result and expose
   const original = page.getByRole("table", { name: "Decision rates" });
   const archived = await original.textContent();
   const slice = page.getByRole("table", { name: "Original label sensitivity" });
+  await unfold(page);
   await page.locator(".uncertaintyControl select").selectOption("other");
   const n = data.diagnostics.sensitivity.other.products;
   await expect(slice.locator("tbody tr").first()).toContainText(n + " / " + n);
   expect(await original.textContent()).toBe(archived);
   await page.getByRole("link", { name: "60 first drafts" }).click();
+  await expect(page.locator(".uncertaintyControl")).toContainText(
+    "Human labels",
+  );
+  await unfold(page);
   const human = page.getByRole("table", { name: "Human agreement" });
   await expect(human.locator("tbody tr").first()).toContainText("10 / 13");
   await page.locator(".uncertaintyControl select").selectOption("final");
@@ -449,6 +479,7 @@ test("the local replay shows only real provider disclosures and navigates to the
     ).toHaveCount(0);
     return;
   }
+  await unfold(page);
   await page.locator(".routeRead summary").click();
   await page.locator(".routeSelect select").nth(1).selectOption("exit");
   const api = data.routes.planted.escalate.remote;

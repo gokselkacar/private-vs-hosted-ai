@@ -47,12 +47,12 @@
 .estimate span,
 .rowDetail {
   display: block;
-  font: 12px/1.5 var(--mono);
+  font: 14px/1.5 var(--sans);
   color: #445b4e;
 }
 .rowDetail {
   margin-top: 5px;
-  font: 13px/1.4 var(--sans);
+  font: 14px/1.4 var(--sans);
 }
 .localRow {
   background: #e8ecdf;
@@ -93,7 +93,7 @@
   border-color: var(--green);
 }
 .faultRow b {
-  font: 13px var(--mono);
+  font: 14px var(--sans);
 }
 .faultColumn .textBtn {
   margin: 7px 0 0;
@@ -178,7 +178,7 @@
   bottom: 0;
   height: 73%;
   width: 2px;
-  background: #99412177;
+  background: #a33c1677;
   transform: translateX(-50%);
 }
 .timeStrip b {
@@ -187,7 +187,7 @@
   width: 4px;
 }
 .axisTimes {
-  font: 12px var(--mono);
+  font: 14px var(--sans);
   padding-block: 8px;
 }
 .axisTimes > div:nth-child(2) {
@@ -300,7 +300,7 @@
     font-size: 20px;
   }
   .estimate span {
-    font-size: 11px;
+    font-size: 14px;
   }
   .ruler {
     display: grid;
@@ -347,7 +347,7 @@
     margin-inline: -8px;
   }
   .axisTimes {
-    font-size: 11px;
+    font-size: 14px;
   }
 }
 @media (max-width: 590px) {
@@ -399,7 +399,7 @@
     padding-top: 10px;
   }
   .times button span:not(.timeStrip) {
-    font-size: 13px;
+    font-size: 14px;
   }
   .timeStrip i {
     width: 1.5px;

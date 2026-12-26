@@ -1,13 +1,15 @@
 import { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
-import { ready, routeCase } from "./data";
+import { routeCase } from "./data";
 import { Cases } from "./Cases";
 import { Method } from "./Method";
 import { Flow } from "./Flow";
 import { Costs } from "./Costs";
 import { Compare } from "./Compare";
 import { Findings } from "./Findings";
+import { Icon, site } from "./ui";
 import "./styles.css";
+import "./theme.css";
 
 function readRoute() {
   const [path, q] = location.hash.substring(1).split("?");
@@ -33,13 +35,17 @@ function Header({ path }: { path: string }) {
         }
       }}
     >
-      <a className="brand" href="#findings" onClick={() => setOpen(false)}>
-        <svg viewBox="0 0 42 40" aria-hidden="true">
-          <path d="M0 4h20v32H0zM23 4a16 16 0 1 1 0 32Z" fill="#185942" />
-          <path d="M4 4v32M10 4v32M16 4v32" stroke="#fbf9f1" strokeWidth="2" />
+      <a className="home" href={site}>
+        <Icon name="left" />
+        <span>All projects</span>
+      </a>
+      <a className="brand" href={site + "listings/"}>
+        <svg viewBox="0 0 36 32" aria-hidden="true" fill="currentColor">
+          <path d="M0 1h2v30H0zm4 0h3v30H4zm5 0h4v30H9zm6 0h4v30h-4zm6 0a15 15 0 0 1 0 30z" />
         </svg>
         Private vs. Hosted AI
       </a>
+      <span className="where">The original study</span>
       <nav aria-label="Study" id="menu" className={open ? "open" : ""}>
         {links.map(([name, url]) => (
           <a
@@ -54,9 +60,6 @@ function Header({ path }: { path: string }) {
           </a>
         ))}
       </nav>
-      <div className="date">
-        {ready ? "Recorded results" : "Historical results"}
-      </div>
       <button
         type="button"
         className="menu"
@@ -107,7 +110,8 @@ function App() {
       )
     ) : (
       <div className="fallback">
-        <h1>Page unavailable</h1>
+        <h1>This page is not here</h1>
+        <p>The link may be old. All the results are still in the study.</p>
         <a href="#findings">Back to the findings</a>
       </div>
     );
@@ -127,12 +131,44 @@ function App() {
       <main id="content" tabIndex={-1}>
         {page}
       </main>
+      <nav className="more" aria-labelledby="moreTitle">
+        <h2 id="moreTitle">More from this project</h2>
+        <p>
+          Start with the listings. This original study came before them and
+          supplied the products. The other two pages cover more tasks and more
+          local models.
+        </p>
+        <a href={site + "listings/"}>
+          <b>The listings</b>
+          <span>
+            Read this first. Seven AIs checked 20 pairs of product listings.
+          </span>
+        </a>
+        <a href={site + "comparison/"}>
+          <b>Five tasks</b>
+          <span>
+            I gave the same five tasks to one model running on my computer and
+            two running elsewhere.
+          </span>
+        </a>
+        <a href={site + "local-models/"}>
+          <b>On my own Mac</b>
+          <span>
+            What the AIs running on my Mac got right and how long they took.
+          </span>
+        </a>
+      </nav>
       <footer>
-        <span>Checked listings &nbsp; / &nbsp; Synthetic study</span>
         <span>
-          Saved responses &nbsp; · &nbsp; No live inference &nbsp; · &nbsp;{" "}
-          <a href="#method">Method</a>
+          Saved answers only. This page runs no models. All products are
+          fictional.
         </span>
+        <div>
+          <a href={site}>All projects</a>
+          <a href="https://github.com/gokselkacar/private-vs-hosted-ai">
+            Code on GitHub
+          </a>
+        </div>
       </footer>
     </div>
   );

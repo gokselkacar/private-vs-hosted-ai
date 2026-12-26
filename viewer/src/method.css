@@ -67,7 +67,7 @@
   margin-top: 17px;
 }
 .readout pre {
-  font: 13px/1.6 var(--mono);
+  font: 14px/1.6 var(--sans);
   padding: 18px;
   background: #e9ecdf;
   white-space: pre-wrap;
@@ -86,7 +86,7 @@
 .hashes dd {
   margin: 0;
   overflow-wrap: anywhere;
-  font: 13px/1.6 var(--mono);
+  font: 14px/1.6 var(--mono);
 }
 @media (max-width: 850px) {
   .methodIntro,
@@ -116,7 +116,7 @@
   }
   .readout pre {
     padding: 12px;
-    font-size: 12px;
+    font-size: 14px;
   }
   .exception {
     font-size: 14px;
