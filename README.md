@@ -8,6 +8,8 @@ I asked seven AI models to check 20 pairs of invented product listings against t
 
 All products, messages and notes are invented. The pages show saved answers and run no models.
 
+**My part.** I wanted to compare AI on my own Mac with models that run on company servers. I chose Qwen4 for the Mac, and DeepSeek and GLM for the servers. For the original study, I labelled the claims in 13 draft listings by hand. I chose the design and approved the test runs. I direct the AI agents that built the pages, ran the tests and counted the results.
+
 ## What I found
 
 Sol, DeepSeek and Qwen4 passed all 16 clear pairs. The other four originals are disputed, because the supplier's wording leaves room for doubt. The page shows these three models first. **Show all 7** adds the others.
@@ -24,7 +26,7 @@ I would let an AI do the first check and ask a person to settle cases like those
 
 - 20 pairs of invented listings cannot say which AI is best, or how much time a shop would save.
 - I used different models on my Mac and on company servers. The scores can't tell us how much difference the choice of computer made.
-- I marked the four pairs as disputed because Sol questioned them. The score on the clear pairs therefore favours Sol.
+- The four pairs count as disputed because Sol questioned them. The score on the clear pairs therefore favours Sol.
 
 ## Four pages, in reading order
 

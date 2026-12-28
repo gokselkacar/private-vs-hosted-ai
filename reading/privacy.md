@@ -28,7 +28,7 @@ In the new test, each model received instructions for its role and a required an
 
 ## Provider checks
 
-I checked these public policies on 23 December 2026. They don't establish any account's settings, contract exceptions or past retention. Opting out of training still leaves questions about storage, abuse reviews, processing locations and support access.
+I had my AI agent check these public policies on 23 December 2026. They don't establish any account's settings, contract exceptions or past retention. Opting out of training still leaves questions about storage, abuse reviews, processing locations and support access.
 
 | Route | What official documentation says | Before a real deployment |
 |---|---|---|

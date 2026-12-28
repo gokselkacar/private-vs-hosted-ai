@@ -118,7 +118,7 @@ Qwen cited all four parts of the listing in 58 of 80 checks on paired listings a
 
 [Mug P012](../index.html#cases?id=P012&list=altered&stage=check&focus=qwen) illustrates the counting problem. The capacity changed from 1,000 ml to 1,250 ml. Qwen flagged it four times. It also raised four alerts about the screw cap and height. The supplier explicitly lists a screw cap and gives the height as 0.12 m, equivalent to the listing's 12 cm. Only four of the eight alerts concerned the planted change. Counting them as separate catches would overstate what Qwen found.
 
-**A verifier can name a changed fact and give the wrong reason.** The supplier sheet can be silent about a claim (unsupported) or say something that conflicts with it (contradicted). After scoring, I read Qwen's matched claims for all 20 factual edits. On four of the ten wrong numbers (P012, P020, P068 and P076), Qwen labelled the edited value unsupported even though the supplier gave a different value. Both hosted verifiers classified all ten as contradictions.
+**A verifier can name a changed fact and give the wrong reason.** The supplier sheet can be silent about a claim (unsupported) or say something that conflicts with it (contradicted). After scoring, I had my AI agent go through Qwen's matched claims for all 20 factual edits. On four of the ten wrong numbers (P012, P020, P068 and P076), Qwen labelled the edited value unsupported even though the supplier gave a different value. Both hosted verifiers classified all ten as contradictions.
 
 The distinction cuts the other way for materials. In [P002](../index.html#cases?id=P002&list=altered&stage=check&focus=qwen), a screw cap describes a mechanism. Bamboo describes a material. A screw cap could be made of bamboo. The sheet leaves that material unspecified. Sonnet called the added material a contradiction on four of ten material edits, Qwen on two, and Sol on none. The [standalone recount](../evidence/verify_pilot.py) prints the exact IDs grouped by verdict. This is an exploratory reading of the reasons. It changes no primary metric and adds no human labels.
 
@@ -190,7 +190,7 @@ The local ledger contains 168 attempts, including four smoke checks, 140 primary
 
 ### Did Qwen make the same decision twice?
 
-I chose 12 cases before running Qwen. I repeated eight twice and four once. The four replacement timings used the remaining slots. All 20 repeat checks kept the original pass or flag decision. Where the factual match test applied, its result also stayed the same.
+The 12 cases were fixed before Qwen ran. I repeated eight twice and four once. The four replacement timings used the remaining slots. All 20 repeat checks kept the original pass or flag decision. Where the factual match test applied, its result also stayed the same.
 
 Only 15 of 20 repeated the entire ordered claim list exactly. The five changes affected [P001](../index.html#cases?id=P001&list=repeats&stage=check&focus=qwen), [P002](../index.html#cases?id=P002&list=repeats&stage=check&focus=qwen) and [LMP-015](../index.html#cases?id=LMP-015&list=repeats&stage=check&focus=qwen). Comparing parsed lists includes wording, evidence and order. A difference does not automatically mean a change of meaning. A fixed seed and temperature zero did not guarantee the same explanation. The repeats do not increase the number of independent products.
 

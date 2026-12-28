@@ -423,7 +423,7 @@ function Sources() {
   return (
     <div className="references">
       <p>
-        I checked prices on 23 Dec 2026.{" "}
+        Prices are from 23 Dec 2026.{" "}
         <a href="https://developers.openai.com/api/docs/pricing/">
           OpenAI's standard rates
         </a>{" "}
@@ -491,7 +491,7 @@ export function Costs() {
         <p className="lede">
           Choose how many listings to check each month. Compare two online AI
           services (APIs), a Mac and a rented graphics processor (GPU). I
-          estimated the costs using prices I checked on 23 Dec 2026. These
+          estimated the costs using prices from 23 Dec 2026. These
           aren't actual bills.
         </p>
         <div className="calculator">
