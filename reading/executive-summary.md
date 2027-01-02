@@ -32,4 +32,4 @@ Across 80 checks per model, median response times were **21.5 seconds** on the M
 
 Only 13 of 60 first drafts have human ratings for every claim Sonnet listed. That review could still miss claims Sonnet overlooked. Some ratings changed after model feedback. No one independently reviewed every listing that passed. Test unfamiliar products, record review minutes and agree how costly a missed error would be before automating release.
 
-[Open the study](https://gokselkacar.github.io/how-i-work/private-vs-hosted/) · [Change the cost assumptions](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#costs) · [See where data travels](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#flow) · [Read the case study](case-study.md)
+[Open the study](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#findings) · [Change the cost assumptions](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#costs) · [See where data travels](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#flow) · [Read the case study](case-study.md)

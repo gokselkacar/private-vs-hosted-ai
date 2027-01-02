@@ -6,7 +6,7 @@ I ran a small model called Qwen on a Mac and compared its results with saved che
 
 I'd keep store rules in code and use Qwen to help a person decide what to publish. A hosted writer had already seen the fictional supplier sheets. To keep the whole process on site, I'd also test local writing, corrections, storage, logging and human review.
 
-[Explore the recorded study](https://gokselkacar.github.io/how-i-work/private-vs-hosted/) · [Executive summary](executive-summary.md)
+[Explore the recorded study](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#findings) · [Executive summary](executive-summary.md)
 
 [Slides with speaker notes](../briefing.pptx) cover this study of 40 original listings and 40 changed copies. I made them on 23 December 2026 with an earlier design. The results are unchanged. The [video](../walkthrough.mp4), recorded on 26 December 2026, shows the current page and a separate test with 20 pairs of listings.
 
@@ -230,4 +230,4 @@ The local requests went to a dedicated service on the Mac. A hosted writer had a
 
 Freeze the prompts, labels and acceptable error and review costs before another comparison. Use fresh sheets with different wording, negatives, conversions and claims missing from the source. Have reviewers inventory claims before seeing a model verdict. Measure correction time and sample passes as well as flags. Then repeat the same roles on the intended platform under peak load. A new hosted call, model or private deployment needs its own budget.
 
-[Interactive evidence](https://gokselkacar.github.io/how-i-work/private-vs-hosted/) · [Run the checks](../README.md#check-the-evidence) · [Review protocol](review-protocol.md) · [Downloadable tables](../evidence/manifest.json)
+[Interactive evidence](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#findings) · [Run the checks](../README.md#check-the-evidence) · [Review protocol](review-protocol.md) · [Downloadable tables](../evidence/manifest.json)
