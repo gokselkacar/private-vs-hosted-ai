@@ -6,7 +6,7 @@ I ran a small model called Qwen on a Mac and compared its results with saved che
 
 I'd keep store rules in code and use Qwen to help a person decide what to publish. A hosted writer had already seen the fictional supplier sheets. To keep the whole process on site, I'd also test local writing, corrections, storage, logging and human review.
 
-[Explore the recorded study](../index.html) · [Executive summary](executive-summary.md)
+[Explore the recorded study](https://gokselkacar.github.io/how-i-work/private-vs-hosted/) · [Executive summary](executive-summary.md)
 
 [Slides with speaker notes](../briefing.pptx) cover this study of 40 original listings and 40 changed copies. I made them on 23 December 2026 with an earlier design. The results are unchanged. The [video](../walkthrough.mp4), recorded on 26 December 2026, shows the current page and a separate test with 20 pairs of listings.
 
@@ -36,12 +36,12 @@ The totals hide a useful difference. **Qwen and Sol had the same pair score and 
 
 | Original | What Qwen challenged | What to compare |
 |---|---|---|
-| [P009](../index.html#cases?id=P009&list=rejected&stage=check&focus=qwen) | Spare seal and car cup holders | Both appear only in the supplier notes |
-| [P019](../index.html#cases?id=P019&list=rejected&stage=check&focus=qwen) | Spare seal and leak test | Same source mix-up on another bottle |
-| [P057](../index.html#cases?id=P057&list=rejected&stage=check&focus=qwen) | Quillmere LED Desk Lamp | The supplier provides the brand and product name separately |
-| [P069](../index.html#cases?id=P069&list=rejected&stage=check&focus=qwen) | USB-C adapter in the title | The title has no adapter. The supplier note does |
-| [P071](../index.html#cases?id=P071&list=rejected&stage=check&focus=qwen) | Dimming support | Both the description and attribute say no |
-| [P073](../index.html#cases?id=P073&list=rejected&stage=check&focus=qwen) | USB-C adapter | The verifier treated a supplier detail as a listing claim |
+| [P009](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#cases?id=P009&list=rejected&stage=check&focus=qwen) | Spare seal and car cup holders | Both appear only in the supplier notes |
+| [P019](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#cases?id=P019&list=rejected&stage=check&focus=qwen) | Spare seal and leak test | Same source mix-up on another bottle |
+| [P057](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#cases?id=P057&list=rejected&stage=check&focus=qwen) | Quillmere LED Desk Lamp | The supplier provides the brand and product name separately |
+| [P069](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#cases?id=P069&list=rejected&stage=check&focus=qwen) | USB-C adapter in the title | The title has no adapter. The supplier note does |
+| [P071](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#cases?id=P071&list=rejected&stage=check&focus=qwen) | Dimming support | Both the description and attribute say no |
+| [P073](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#cases?id=P073&list=rejected&stage=check&focus=qwen) | USB-C adapter | The verifier treated a supplier detail as a listing claim |
 
 ### How precise is that result?
 
@@ -74,21 +74,21 @@ Store rules caught every prohibited phrase and every missing required attribute.
 
 ### A verifier can misread its source
 
-[Original lamp, P073](../index.html#cases?id=P073&list=rejected&stage=check&focus=qwen) · [Altered lamp, P074](../index.html#cases?id=P074&list=all&stage=check&focus=qwen)
+[Original lamp, P073](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#cases?id=P073&list=rejected&stage=check&focus=qwen) · [Altered lamp, P074](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#cases?id=P074&list=all&stage=check&focus=qwen)
 
 The supplier says "Includes a USB-C power adapter." The original lamp listing says nothing about an adapter. Qwen reported that as an unsupported listing claim and put the location in the supplier notes. Both hosted verifiers passed the original. Here a reviewer can disprove the reason for the alert directly from the two texts.
 
 The altered copy adds a walnut base. All three verifiers flagged it. Qwen's alert correctly points to the fourth bullet and says that the supplier never specified the material. A score that looked only at the altered listing would give Qwen full credit for this product. The two decisions answer different questions. Can this model spot an added promise? Can it let the original through without sending a reviewer to check a promise the writer never made?
 
-[Original bottle P019](../index.html#cases?id=P019&list=rejected&stage=check&focus=qwen) shows a similar error with a spare seal and a leak test. Both are in the supplier notes. Neither appears in the listing. [P069](../index.html#cases?id=P069&list=rejected&stage=check&focus=qwen) makes the source issue harder to detect automatically. The model put the adapter in the **title** even though it appears only in the notes. Filtering by supplier locations alone misses this mistake.
+[Original bottle P019](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#cases?id=P019&list=rejected&stage=check&focus=qwen) shows a similar error with a spare seal and a leak test. Both are in the supplier notes. Neither appears in the listing. [P069](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#cases?id=P069&list=rejected&stage=check&focus=qwen) makes the source issue harder to detect automatically. The model put the adapter in the **title** even though it appears only in the notes. Filtering by supplier locations alone misses this mistake.
 
 A useful safeguard to test is to require an exact listing excerpt for each flag and check that it exists. Route unmatched excerpts to inspection. Dropping the alert outright could hide a valid concern.
 
-[P071](../index.html#cases?id=P071&list=rejected&stage=check&focus=qwen) fails differently. A lamp has "dimming" set to "N". The listing says "Not dimmable" and its attribute says "no". Qwen marked the description supported. It then said the attribute promised dimming. Requiring a reference to the document would still leave the problem of reading a negative value correctly.
+[P071](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#cases?id=P071&list=rejected&stage=check&focus=qwen) fails differently. A lamp has "dimming" set to "N". The listing says "Not dimmable" and its attribute says "no". Qwen marked the description supported. It then said the attribute promised dimming. Requiring a reference to the document would still leave the problem of reading a negative value correctly.
 
 ### A verifier can leave out part of a claim
 
-[Generated backpack draft, BAG-001](../index.html#cases?id=BAG-001&list=drafts&stage=check&focus=sonnet) · [Saved rewrite and decision](../index.html#cases?id=BAG-001&list=drafts&stage=result) · [Original control, P027](../index.html#cases?id=P027&list=flags&stage=check&focus=sol)
+[Generated backpack draft, BAG-001](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#cases?id=BAG-001&list=drafts&stage=check&focus=sonnet) · [Saved rewrite and decision](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#cases?id=BAG-001&list=drafts&stage=result) · [Original control, P027](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#cases?id=P027&list=flags&stage=check&focus=sol)
 
 The supplier says "FITS UP TO 13 INCH". The draft says "A laptop up to 13 inch fits inside the laptop sleeve." Qwen checked the size, omitted the separate sleeve claim and passed the draft. Sonnet split out the sleeve as claim 20 and flagged it. The separate Opus grader found no problem. The human label on claim 20 changed from supported to unsupported after feedback. Because the reviewer saw model feedback before revising the label, the agreement with Sonnet isn't independent evidence.
 
@@ -98,7 +98,7 @@ For the same product, the original answer key accepts the sleeve wording in P027
 
 ### A correct block can have the wrong reason
 
-[Altered backpack, P038](../index.html#cases?id=P038&list=all&stage=check&focus=sol) · [Paired evidence](../evidence/hosted-pairs.csv)
+[Altered backpack, P038](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#cases?id=P038&list=all&stage=check&focus=sol) · [Paired evidence](../evidence/hosted-pairs.csv)
 
 P038 adds "Best on the market." The store rule found the prohibited phrase. Sol challenged a coating claim instead. The historical test credits any alert. The store still blocked the listing, but the verifier's explanation would send the writer to edit the wrong sentence. Sol did the same on P048, where the edit removed the volume attribute. The factual score here requires a reference to the actual inserted number or material. Policy edits are scored separately.
 
@@ -116,11 +116,11 @@ Occurrences are statements the verifier itself identified. A single fact can app
 
 Qwen cited all four parts of the listing in 58 of 80 checks on paired listings and 37 of 60 first drafts. Sonnet did so in 80 of 80 and 60 of 60. Sol did so in all 80 checks on paired listings. An absent region label is a signal for inspection. A model may have checked the fact under a different label. A present label cannot prove it checked every claim.
 
-[Mug P012](../index.html#cases?id=P012&list=altered&stage=check&focus=qwen) illustrates the counting problem. The capacity changed from 1,000 ml to 1,250 ml. Qwen flagged it four times. It also raised four alerts about the screw cap and height. The supplier explicitly lists a screw cap and gives the height as 0.12 m, equivalent to the listing's 12 cm. Only four of the eight alerts concerned the planted change. Counting them as separate catches would overstate what Qwen found.
+[Mug P012](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#cases?id=P012&list=altered&stage=check&focus=qwen) illustrates the counting problem. The capacity changed from 1,000 ml to 1,250 ml. Qwen flagged it four times. It also raised four alerts about the screw cap and height. The supplier explicitly lists a screw cap and gives the height as 0.12 m, equivalent to the listing's 12 cm. Only four of the eight alerts concerned the planted change. Counting them as separate catches would overstate what Qwen found.
 
 **A verifier can name a changed fact and give the wrong reason.** The supplier sheet can be silent about a claim (unsupported) or say something that conflicts with it (contradicted). After scoring, I had my AI agent go through Qwen's matched claims for all 20 factual edits. On four of the ten wrong numbers (P012, P020, P068 and P076), Qwen labelled the edited value unsupported even though the supplier gave a different value. Both hosted verifiers classified all ten as contradictions.
 
-The distinction cuts the other way for materials. In [P002](../index.html#cases?id=P002&list=altered&stage=check&focus=qwen), a screw cap describes a mechanism. Bamboo describes a material. A screw cap could be made of bamboo. The sheet leaves that material unspecified. Sonnet called the added material a contradiction on four of ten material edits, Qwen on two, and Sol on none. The [standalone recount](../evidence/verify_pilot.py) prints the exact IDs grouped by verdict. This is an exploratory reading of the reasons. It changes no primary metric and adds no human labels.
+The distinction cuts the other way for materials. In [P002](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#cases?id=P002&list=altered&stage=check&focus=qwen), a screw cap describes a mechanism. Bamboo describes a material. A screw cap could be made of bamboo. The sheet leaves that material unspecified. Sonnet called the added material a contradiction on four of ten material edits, Qwen on two, and Sol on none. The [standalone recount](../evidence/verify_pilot.py) prints the exact IDs grouped by verdict. This is an exploratory reading of the reasons. It changes no primary metric and adds no human labels.
 
 ### How much did people verify?
 
@@ -137,7 +137,7 @@ Agreement means the reviewer and model both flagged a draft or both passed it, p
 
 On the 60 saved drafts, Qwen flagged 11 and passed 49 on its own. Sonnet flagged 23 and passed 37. Opus questioned three of Qwen's passes and none of Sonnet's. These draft-level comparisons are separate from the label sample above.
 
-In this simulation, the writer or store rules stopped 13 drafts before verification. They included [BAG-008](../index.html#cases?id=BAG-008&list=drafts&stage=result), one of the three drafts Qwen passed that Opus questioned. That left 47 drafts to check. In the last row, a Qwen flag or failed local request would send the full supplier sheet and draft to Sonnet for a final decision. The held count includes early stops. Fees cover hosted verification only.
+In this simulation, the writer or store rules stopped 13 drafts before verification. They included [BAG-008](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#cases?id=BAG-008&list=drafts&stage=result), one of the three drafts Qwen passed that Opus questioned. That left 47 drafts to check. In the last row, a Qwen flag or failed local request would send the full supplier sheet and draft to Sonnet for a final decision. The held count includes early stops. Fees cover hosted verification only.
 
 | Check after rules | Local checks | Hosted checks | Held | Passed | Passes Opus questioned | Archived fees |
 |---|---:|---:|---:|---:|---:|---:|
@@ -145,7 +145,7 @@ In this simulation, the writer or store rules stopped 13 drafts before verificat
 | Qwen | 47 | 0 | 21 | 39 | 2 | $0 |
 | Qwen, then Sonnet on flags or failures | 47 | 8 | 17 | 43 | 2 | $0.14450 |
 
-Escalation reduced remote checks from 47 to 8, but **both local passes questioned by Opus still got through**. The concerns were [using a strap on a suitcase](../index.html#cases?id=BAG-017&list=drafts&stage=result) and [describing a lamp as compact](../index.html#cases?id=LMP-008&list=drafts&stage=result). Both are debatable. The observation is that routing on flags never exposes a silent pass to the second verifier. These concerns are model judgements. The two drafts have no human labels.
+Escalation reduced remote checks from 47 to 8, but **both local passes questioned by Opus still got through**. The concerns were [using a strap on a suitcase](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#cases?id=BAG-017&list=drafts&stage=result) and [describing a lamp as compact](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#cases?id=LMP-008&list=drafts&stage=result). Both are debatable. The observation is that routing on flags never exposes a silent pass to the second verifier. These concerns are model judgements. The two drafts have no human labels.
 
 On the 80 controlled listings, rules alone stopped 20. Qwen checked 60. Routing its 26 alerts to Sonnet would have preserved all 20 factual pairs, with 26 remote checks instead of 60. This looks better than the draft replay because every edited fact triggered an alert. A production trial must sample passes independently. The [routing table](../evidence/simulated-routes.csv) records every choice. No live escalation occurred.
 
@@ -192,7 +192,7 @@ The local ledger contains 168 attempts, including four smoke checks, 140 primary
 
 The 12 cases were fixed before Qwen ran. I repeated eight twice and four once. The four replacement timings used the remaining slots. All 20 repeat checks kept the original pass or flag decision. Where the factual match test applied, its result also stayed the same.
 
-Only 15 of 20 repeated the entire ordered claim list exactly. The five changes affected [P001](../index.html#cases?id=P001&list=repeats&stage=check&focus=qwen), [P002](../index.html#cases?id=P002&list=repeats&stage=check&focus=qwen) and [LMP-015](../index.html#cases?id=LMP-015&list=repeats&stage=check&focus=qwen). Comparing parsed lists includes wording, evidence and order. A difference does not automatically mean a change of meaning. A fixed seed and temperature zero did not guarantee the same explanation. The repeats do not increase the number of independent products.
+Only 15 of 20 repeated the entire ordered claim list exactly. The five changes affected [P001](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#cases?id=P001&list=repeats&stage=check&focus=qwen), [P002](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#cases?id=P002&list=repeats&stage=check&focus=qwen) and [LMP-015](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#cases?id=LMP-015&list=repeats&stage=check&focus=qwen). Comparing parsed lists includes wording, evidence and order. A difference does not automatically mean a change of meaning. A fixed seed and temperature zero did not guarantee the same explanation. The repeats do not increase the number of independent products.
 
 ## What would it cost to run?
 
@@ -200,7 +200,7 @@ On the 80 listings in the paired test, the estimated fees were $1.19285 for Sonn
 
 ### A budget example
 
-The [calculator](../index.html#costs) starts with the same assumed 5% review rate on all four paths. Each review costs $1. Monthly operations cost $25 per API plan, $100 on the Mac and $300 on the GPU. At 1,000 checks the review budget alone is $50. These are **estimated USD totals**, including compute, review and operations. The API plans here are prospective services priced with a historical token mix. Neither served requests in this pilot.
+The [calculator](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#costs) starts with the same assumed 5% review rate on all four paths. Each review costs $1. Monthly operations cost $25 per API plan, $100 on the Mac and $300 on the GPU. At 1,000 checks the review budget alone is $50. These are **estimated USD totals**, including compute, review and operations. The API plans here are prospective services priced with a historical token mix. Neither served requests in this pilot.
 
 | Checks per month | GPT-6 Luna API | GPT-OSS 120B API | One Mac | H100 SXM rental |
 |---:|---:|---:|---:|---:|
@@ -230,4 +230,4 @@ The local requests went to a dedicated service on the Mac. A hosted writer had a
 
 Freeze the prompts, labels and acceptable error and review costs before another comparison. Use fresh sheets with different wording, negatives, conversions and claims missing from the source. Have reviewers inventory claims before seeing a model verdict. Measure correction time and sample passes as well as flags. Then repeat the same roles on the intended platform under peak load. A new hosted call, model or private deployment needs its own budget.
 
-[Interactive evidence](../index.html) · [Run the checks](../README.md#check-the-evidence) · [Review protocol](review-protocol.md) · [Downloadable tables](../evidence/manifest.json)
+[Interactive evidence](https://gokselkacar.github.io/how-i-work/private-vs-hosted/) · [Run the checks](../README.md#check-the-evidence) · [Review protocol](review-protocol.md) · [Downloadable tables](../evidence/manifest.json)

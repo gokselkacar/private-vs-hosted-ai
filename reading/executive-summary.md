@@ -14,7 +14,7 @@ Three models checked the same 40 original listings for fictional products and 40
 | Hosted GPT-6.2 Sol | 20/20 | 7/40 | 16/20 |
 | Local Qwen3.5 4B | 20/20 | 6/40 | 16/20 |
 
-**Qwen and Sol flagged different originals.** Sol questioned backpack wording that could be misleading. Qwen flagged drinkware and lamps. On [one lamp](../index.html#cases?id=P073&list=rejected&stage=check&focus=qwen), only the supplier mentioned a USB-C adapter. Qwen reported that the listing had promised one.
+**Qwen and Sol flagged different originals.** Sol questioned backpack wording that could be misleading. Qwen flagged drinkware and lamps. On [one lamp](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#cases?id=P073&list=rejected&stage=check&focus=qwen), only the supplier mentioned a USB-C adapter. Qwen reported that the listing had promised one.
 
 Sonnet flagged 30 of the 40 altered listings, Sol 31 and Qwen 26. Store rules flagged another 10 for Sonnet, 9 for Sol and 14 for Qwen. Each combination flagged all 40. A flag could concern the wrong claim, as Sol's did on P038 and P048.
 
@@ -32,4 +32,4 @@ Across 80 checks per model, median response times were **21.5 seconds** on the M
 
 Only 13 of 60 first drafts have human ratings for every claim Sonnet listed. That review could still miss claims Sonnet overlooked. Some ratings changed after model feedback. No one independently reviewed every listing that passed. Test unfamiliar products, record review minutes and agree how costly a missed error would be before automating release.
 
-[Open the study](../index.html) · [Change the cost assumptions](../index.html#costs) · [See where data travels](../index.html#flow) · [Read the case study](case-study.md)
+[Open the study](https://gokselkacar.github.io/how-i-work/private-vs-hosted/) · [Change the cost assumptions](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#costs) · [See where data travels](https://gokselkacar.github.io/how-i-work/private-vs-hosted/#flow) · [Read the case study](case-study.md)
