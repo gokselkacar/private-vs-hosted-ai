@@ -48,7 +48,7 @@ The [listing key](Listing-requests.csv) connects each listing ID to its request 
 
 ### Returns Desk
 
-The results below use the first AI review of the drafts. A [separate masked AI review](https://github.com/gokselkacar/bilingual-ai-returns-desk/tree/main/evaluation/second-review) changed some wording grades. Both reviews are preliminary. The routing labels stayed fixed.
+The results below use the first AI review of the drafts. A separate masked AI review changed some wording grades. Both reviews are preliminary. The routing labels stayed fixed.
 
 I kept the Qwen3.5 writer's drafts, policy and routing rules fixed. For each of 40 fictional tickets, each model read the incoming risk and checked the proposed reply in two separate calls. The main group has 17 English and 17 Turkish tickets. I report the six disputed cases separately.
 
